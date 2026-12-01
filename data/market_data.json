@@ -1,88 +1,174 @@
 {
-  "updated_at": "2026-11-30T23:14:51Z",
+  "updated_at": "2026-12-01T12:04:21Z",
   "crypto": {
     "fear_greed": {
-      "value": 19,
+      "value": 12,
       "label": "Extreme Fear",
-      "previous_value": 11,
+      "previous_value": 19,
       "previous_label": "Extreme Fear"
     },
     "prices": [
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price_usd": 59525,
-        "change_24h": 1.07,
-        "market_cap": 1197357956427,
-        "volume_24h": 30845070551
+        "price_usd": 61197,
+        "change_24h": 3.24,
+        "market_cap": 1231322992606,
+        "volume_24h": 36240625142
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price_usd": 1666.62,
-        "change_24h": 2.56,
-        "market_cap": 203707434139,
-        "volume_24h": 11289835315
+        "price_usd": 1708.44,
+        "change_24h": 3.35,
+        "market_cap": 208905378705,
+        "volume_24h": 13653322609
       },
       {
         "symbol": "BNB",
         "name": "BNB",
-        "price_usd": 554.32,
-        "change_24h": 1.43,
-        "market_cap": 72890891546,
-        "volume_24h": 680838959
+        "price_usd": 564.46,
+        "change_24h": 2.42,
+        "market_cap": 74240565865,
+        "volume_24h": 792713612
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price_usd": 0.942264,
-        "change_24h": 2.06,
-        "market_cap": 59835943294,
-        "volume_24h": 1206638785
+        "price_usd": 0.955721,
+        "change_24h": 2.13,
+        "market_cap": 60719630994,
+        "volume_24h": 1385684243
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price_usd": 72.16,
-        "change_24h": 3.35,
-        "market_cap": 42747435824,
-        "volume_24h": 2206339524
+        "price_usd": 73.6,
+        "change_24h": 3.79,
+        "market_cap": 43624280370,
+        "volume_24h": 2554124014
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price_usd": 0.059105,
-        "change_24h": 5.32,
-        "market_cap": 9274544428,
-        "volume_24h": 460802392
+        "price_usd": 0.059355,
+        "change_24h": 2.57,
+        "market_cap": 9316639190,
+        "volume_24h": 515076386
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price_usd": 9.21,
-        "change_24h": 2.59,
-        "market_cap": 7065267561,
-        "volume_24h": 251544641
+        "price_usd": 9.27,
+        "change_24h": 2.52,
+        "market_cap": 7107192907,
+        "volume_24h": 277876893
       },
       {
         "symbol": "ADA",
         "name": "Cardano",
-        "price_usd": 0.146783,
-        "change_24h": 3.93,
-        "market_cap": 5515500954,
-        "volume_24h": 209240463
+        "price_usd": 0.151026,
+        "change_24h": 5.12,
+        "market_cap": 5677672878,
+        "volume_24h": 251250053
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
-        "price_usd": 6.58,
-        "change_24h": 5.15,
-        "market_cap": 2937858612,
-        "volume_24h": 154202046
+        "price_usd": 6.64,
+        "change_24h": 3.86,
+        "market_cap": 2965897610,
+        "volume_24h": 165179578
       }
     ],
     "top_mentioned": [],
     "news": [
+      {
+        "title": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
+        "published": "Tue, 01 Dec 2026 11:43:15 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
+        "published": "Tue, 01 Dec 2026 10:46:47 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
+        "published": "Tue, 01 Dec 2026 09:56:03 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+        "published": "Tue, 01 Dec 2026 06:35:42 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
+      {
+        "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
+        "published": "Tue, 01 Dec 2026 05:41:39 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
+        "published": "Tue, 01 Dec 2026 04:24:06 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
+      {
+        "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+        "published": "Mon, 30 Nov 2026 23:29:27 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "U.S. Senate committee advances CFTC nominees to final vote",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+        "published": "Mon, 30 Nov 2026 23:14:31 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
       {
         "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
         "source": "CoinDesk",
@@ -107,10 +193,10 @@
         "color": "yellow"
       },
       {
-        "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
-        "published": "Mon, 30 Nov 2026 17:02:15 +0000",
+        "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 01 Dec 2026 10:40:06 +0000",
         "assets": [
           "BTC"
         ],
@@ -119,128 +205,46 @@
         "color": "yellow"
       },
       {
-        "title": "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits",
-        "published": "Mon, 30 Nov 2026 16:50:00 +0000",
-        "assets": [],
+        "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 01 Dec 2026 09:49:59 +0000",
+        "assets": [
+          "LINK"
+        ],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
-        "published": "Mon, 30 Nov 2026 16:47:12 +0000",
-        "assets": [],
+        "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 01 Dec 2026 08:49:40 +0000",
+        "assets": [
+          "BTC"
+        ],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "DATs are attracting activist investors. Here’s what shareholders can expect",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
-        "published": "Mon, 30 Nov 2026 15:53:47 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
-        "published": "Mon, 30 Nov 2026 15:25:16 +0000",
+        "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 01 Dec 2026 08:25:07 +0000",
         "assets": [
           "BTC"
         ],
         "sentiment": "Bullish",
         "score": 1.0,
         "color": "green"
-      },
-      {
-        "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
-        "published": "Mon, 30 Nov 2026 15:08:11 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
-        "published": "Mon, 30 Nov 2026 13:11:34 +0000",
-        "assets": [
-          "BTC"
-        ],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
-        "published": "Mon, 30 Nov 2026 12:37:47 +0000",
-        "assets": [
-          "BTC"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
       },
       {
         "title": "Here’s what happened in crypto today",
         "source": "Cointelegraph",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 30 Nov 2026 22:54:35 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 30 Nov 2026 22:42:35 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Mercado Bitcoin restores more trading services after $49M hack",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 30 Nov 2026 22:37:43 +0000",
-        "assets": [
-          "BTC"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 30 Nov 2026 22:16:24 +0000",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 30 Nov 2026 21:08:37 +0000",
+        "published": "Tue, 01 Dec 2026 06:00:00 +0000",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -255,50 +259,50 @@
     "polymarket": [
       {
         "title": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-        "volume_24h": 1597403,
-        "yes_price": 0.31,
-        "category": "crypto"
-      },
-      {
-        "title": "AI lab announces Riemann Hypothesis solution in 2026?",
-        "volume_24h": 164645,
-        "yes_price": 0.6,
-        "category": "crypto"
-      },
-      {
-        "title": "Will the average Ornn B300 rental price in January 2027 be above $12.50?",
-        "volume_24h": 123825,
-        "yes_price": 0.27,
+        "volume_24h": 1654506,
+        "yes_price": 0.22,
         "category": "crypto"
       },
       {
         "title": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-        "volume_24h": 107141,
-        "yes_price": 0.11,
+        "volume_24h": 249923,
+        "yes_price": 0.08,
         "category": "crypto"
       },
       {
-        "title": "Will Bitcoin dip to $57,500 in November?",
-        "volume_24h": 102395,
-        "yes_price": 0.04,
-        "category": "crypto"
-      },
-      {
-        "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-        "volume_24h": 101196,
-        "yes_price": 0.06,
-        "category": "crypto"
-      },
-      {
-        "title": "Will Bitcoin dip to $57,000 on November 30?",
-        "volume_24h": 95509,
+        "title": "Will Bitcoin reach $90,000 by December 31, 2026?",
+        "volume_24h": 156547,
         "yes_price": 0.03,
         "category": "crypto"
       },
       {
-        "title": "Will the average Ornn B200 rental price in March 2027 be above $8.00?",
-        "volume_24h": 93314,
-        "yes_price": 0.67,
+        "title": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+        "volume_24h": 140361,
+        "yes_price": 0.41,
+        "category": "crypto"
+      },
+      {
+        "title": "Will the average Ornn B300 rental price in January 2027 be above $12.50?",
+        "volume_24h": 118359,
+        "yes_price": 0.26,
+        "category": "crypto"
+      },
+      {
+        "title": "Will the price of Bitcoin be above $58,000 on December 1?",
+        "volume_24h": 116260,
+        "yes_price": 0.98,
+        "category": "crypto"
+      },
+      {
+        "title": "Will the average Ornn H200 rental price in December 2026 be above $6.75?",
+        "volume_24h": 111297,
+        "yes_price": 0.51,
+        "category": "crypto"
+      },
+      {
+        "title": "Will the price of Bitcoin be above $60,000 on December 1?",
+        "volume_24h": 103923,
+        "yes_price": 0.88,
         "category": "crypto"
       }
     ],
@@ -313,70 +317,70 @@
     },
     "news_summary": {
       "outlook": "Bullish",
-      "summary": "Bullish: 2 bullish vs 0 bearish signals detected across crypto news data."
+      "summary": "Bullish: 4 bullish vs 0 bearish signals detected across crypto news data."
     },
     "fourchain": {
-      "thread_count": 201,
-      "active_threads": 138,
+      "thread_count": 200,
+      "active_threads": 144,
       "mentions": {
-        "BTC": 31,
-        "ETH": 1,
-        "SOL": 0
+        "BTC": 36,
+        "XRP": 5,
+        "DOGE": 3
       },
-      "bullish_hits": 77,
-      "bearish_hits": 47,
+      "bullish_hits": 85,
+      "bearish_hits": 51,
       "bullish_pct": 62,
       "top_coin": "BTC"
     },
     "cg_trending": [
       {
-        "symbol": "PUMPCHAN",
-        "name": "PumpChan",
-        "rank": 690,
-        "score": 0,
-        "change_24h": 12.98
-      },
-      {
         "symbol": "WLFI",
         "name": "World Liberty Financial",
-        "rank": 107,
-        "score": 1,
-        "change_24h": -17.63
-      },
-      {
-        "symbol": "PENGU",
-        "name": "Pudgy Penguins",
-        "rank": 126,
-        "score": 2,
-        "change_24h": 3.45
-      },
-      {
-        "symbol": "EVAA",
-        "name": "EVAA Protocol",
-        "rank": 235,
-        "score": 3,
-        "change_24h": 97.71
+        "rank": 106,
+        "score": 0,
+        "change_24h": -1.07
       },
       {
         "symbol": "XTEN",
         "name": "Extended",
-        "rank": 410,
+        "rank": 395,
+        "score": 1,
+        "change_24h": 17.31
+      },
+      {
+        "symbol": "PENGU",
+        "name": "Pudgy Penguins",
+        "rank": 125,
+        "score": 2,
+        "change_24h": 3.76
+      },
+      {
+        "symbol": "DRV",
+        "name": "Derive",
+        "rank": 104,
+        "score": 3,
+        "change_24h": 11.29
+      },
+      {
+        "symbol": "EVAA",
+        "name": "EVAA Protocol",
+        "rank": 259,
         "score": 4,
-        "change_24h": 0
+        "change_24h": 28.62
       },
       {
-        "symbol": "LINK",
-        "name": "Chainlink",
-        "rank": 16,
+        "symbol": "LIT",
+        "name": "Lighter",
+        "rank": 82,
         "score": 5,
-        "change_24h": 1.95
+        "change_24h": 1.78
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "rank": 61,
+        "symbol": "KNTQ",
+        "name": "Kinetiq",
+        "rank": 224,
         "score": 6,
-        "change_24h": -5.17
+        "change_24h": 28.16
       }
     ]
   },
@@ -395,8 +399,8 @@
         "change_24h": 0.1
       },
       "vix": {
-        "value": 21.96,
-        "change_24h": -7.77
+        "value": 20.38,
+        "change_24h": -7.19
       }
     },
     "market_mood": {
@@ -459,10 +463,76 @@
     "top_mentioned": [],
     "news": [
       {
-        "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+        "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-        "published": "Mon, 30 Nov 2026 22:34:10 GMT",
+        "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+        "published": "Tue, 01 Dec 2026 10:00:01 GMT",
+        "assets": [
+          "NVDA"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+        "published": "Tue, 01 Dec 2026 08:30:14 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html",
+        "published": "Tue, 01 Dec 2026 11:00:01 GMT",
+        "assets": [
+          "SPY"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Firm blamed for U.S. air-traffic stoppage last month points to router failure",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
+        "published": "Tue, 01 Dec 2026 05:50:51 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
+        "published": "Tue, 01 Dec 2026 08:33:20 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
+        "published": "Tue, 01 Dec 2026 11:53:11 GMT",
+        "assets": [
+          "SPY"
+        ],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
+        "title": "NATO member Estonia closes road border with Russia, says other countries may follow",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html",
+        "published": "Tue, 01 Dec 2026 11:08:58 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -472,21 +542,11 @@
         "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
         "source": "CNBC",
         "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
-        "published": "Mon, 30 Nov 2026 22:02:52 GMT",
+        "published": "Tue, 01 Dec 2026 09:32:00 GMT",
         "assets": [],
         "sentiment": "Bearish",
         "score": -1.0,
         "color": "red"
-      },
-      {
-        "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-        "published": "Mon, 30 Nov 2026 21:16:20 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
       },
       {
         "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
@@ -499,113 +559,64 @@
         "color": "green"
       },
       {
-        "title": "Netflix taps seasoned WBD execs for new film label",
+        "title": "China restricts exports of humanoid robots — and underlying tech",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
-        "published": "Mon, 30 Nov 2026 20:58:36 GMT",
+        "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+        "published": "Tue, 01 Dec 2026 02:56:04 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-        "published": "Mon, 30 Nov 2026 19:55:38 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
-        "published": "Mon, 30 Nov 2026 15:26:52 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
-        "published": "Mon, 30 Nov 2026 11:00:01 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Bill Ackman sees a ‘bull run’ to end 2026",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
-        "published": "Mon, 30 Nov 2026 13:39:19 GMT",
+        "title": "Stock-market rebounds are a trap, says strategist who warns the bull run has already peaked",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/stock-market-rebounds-are-a-trap-says-strategist-who-warns-the-bull-run-has-already-peaked-d9c36335?mod=mw_rss_topstories",
+        "published": "Tue, 01 Dec 2026 11:39:00 GMT",
         "assets": [],
         "sentiment": "Bullish",
         "score": 1.0,
         "color": "green"
       },
       {
-        "title": "Obamacare subsidies could return in 2027 as Democrats take Congress",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/11/30/obamacare-aca-subsidies-democrats-trump-republicans-2027.html",
-        "published": "Mon, 30 Nov 2026 18:26:38 GMT",
+        "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+        "published": "Tue, 01 Dec 2026 11:15:00 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+        "title": "One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-        "published": "Mon, 30 Nov 2026 22:30:00 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-        "published": "Mon, 30 Nov 2026 22:29:00 GMT",
+        "url": "https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories",
+        "published": "Tue, 01 Dec 2026 11:11:00 GMT",
         "assets": [
-          "SPY",
-          "QQQ"
+          "SPY"
         ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-        "published": "Mon, 30 Nov 2026 22:08:00 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-        "published": "Mon, 30 Nov 2026 22:00:00 GMT",
-        "assets": [],
         "sentiment": "Bearish",
         "score": -1.0,
         "color": "red"
       },
       {
-        "title": "These were the worst-performing stocks during a November marked by market mood swings",
+        "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
-        "published": "Mon, 30 Nov 2026 21:56:00 GMT",
+        "url": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
+        "published": "Tue, 01 Dec 2026 10:50:00 GMT",
+        "assets": [
+          "SPY"
+        ],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
+      {
+        "title": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it.",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+        "published": "Tue, 01 Dec 2026 10:15:00 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -613,57 +624,57 @@
       }
     ],
     "news_sentiment": {
-      "score": 0.133,
+      "score": 0.0,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
-        "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-        "volume_24h": 1901554,
-        "yes_price": 0.95,
-        "category": "finance"
-      },
-      {
         "title": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-        "volume_24h": 1831009,
-        "yes_price": 0.02,
+        "volume_24h": 2001252,
+        "yes_price": 0.03,
         "category": "finance"
       },
       {
         "title": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-        "volume_24h": 1124265,
+        "volume_24h": 1687671,
         "yes_price": 0.02,
         "category": "finance"
       },
       {
-        "title": "Israel x Iran ceasefire continues through December 15?",
-        "volume_24h": 165451,
-        "yes_price": 0.84,
-        "category": "finance"
-      },
-      {
-        "title": "Will David Lisnard win the 2027 French presidential election?",
-        "volume_24h": 155171,
-        "yes_price": 0.22,
-        "category": "finance"
-      },
-      {
-        "title": "Will Chuck Schumer be the next Senate Majority Leader?",
-        "volume_24h": 151208,
-        "yes_price": 0.97,
+        "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+        "volume_24h": 1371789,
+        "yes_price": 0.95,
         "category": "finance"
       },
       {
         "title": "Will Donald Trump be TIME Person of the Year 2026?",
-        "volume_24h": 130966,
+        "volume_24h": 174482,
         "yes_price": 0.07,
         "category": "finance"
       },
       {
-        "title": "Israel x Iran ceasefire continues through December 31?",
-        "volume_24h": 124286,
-        "yes_price": 0.72,
+        "title": "Israel x Iran ceasefire continues through December 15?",
+        "volume_24h": 171243,
+        "yes_price": 0.86,
+        "category": "finance"
+      },
+      {
+        "title": "Kim Jong Un visits China by December 31, 2026?",
+        "volume_24h": 148711,
+        "yes_price": 0.41,
+        "category": "finance"
+      },
+      {
+        "title": "Will Chuck Schumer be the next Senate Majority Leader?",
+        "volume_24h": 124839,
+        "yes_price": 0.96,
+        "category": "finance"
+      },
+      {
+        "title": "US x Iran Effective Ceasefire by November 22?",
+        "volume_24h": 121079,
+        "yes_price": 0.9,
         "category": "finance"
       }
     ],
@@ -677,8 +688,8 @@
       "summary": "Mixed: 0 bullish vs 0 bearish signals detected across stock Reddit discussion data."
     },
     "news_summary": {
-      "outlook": "Mixed",
-      "summary": "Mixed: 3 bullish vs 2 bearish signals detected across stock/finance news data."
+      "outlook": "Bearish",
+      "summary": "Bearish: 0 bullish vs 3 bearish signals detected across stock/finance news data."
     }
   },
   "portfolio": [
