@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:05:45Z",
+  "updated_at": "2026-12-05T08:18:35Z",
   "crypto": {
     "fear_greed": {
       "value": 9,
@@ -11,78 +11,102 @@
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price_usd": 45270,
-        "change_24h": -14.34,
-        "market_cap": 911667711855,
-        "volume_24h": 94049930114
+        "price_usd": 44882,
+        "change_24h": -10.85,
+        "market_cap": 903294832669,
+        "volume_24h": 106544556208
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price_usd": 1413.61,
-        "change_24h": -12.33,
-        "market_cap": 172895642557,
-        "volume_24h": 30238851034
+        "price_usd": 1407.15,
+        "change_24h": -8.64,
+        "market_cap": 172090638596,
+        "volume_24h": 37043479350
       },
       {
         "symbol": "BNB",
         "name": "BNB",
-        "price_usd": 428.88,
-        "change_24h": -17.33,
-        "market_cap": 56460414406,
-        "volume_24h": 1743023312
+        "price_usd": 443.74,
+        "change_24h": -11.44,
+        "market_cap": 58371337763,
+        "volume_24h": 2405482543
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price_usd": 0.73103,
-        "change_24h": -13.99,
-        "market_cap": 46437763682,
-        "volume_24h": 4161173740
+        "price_usd": 0.749757,
+        "change_24h": -9.03,
+        "market_cap": 47632671540,
+        "volume_24h": 4860540072
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price_usd": 57.11,
-        "change_24h": -17.02,
-        "market_cap": 33896724790,
-        "volume_24h": 7894241679
+        "price_usd": 57.59,
+        "change_24h": -13.32,
+        "market_cap": 34160387639,
+        "volume_24h": 9910155714
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price_usd": 0.04655075,
-        "change_24h": -17.66,
-        "market_cap": 7309527784,
-        "volume_24h": 1008303711
+        "price_usd": 0.04633422,
+        "change_24h": -15.8,
+        "market_cap": 7275637851,
+        "volume_24h": 1424553774
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price_usd": 7.52,
-        "change_24h": -12.6,
-        "market_cap": 5773450540,
-        "volume_24h": 473098928
+        "price_usd": 7.57,
+        "change_24h": -10.01,
+        "market_cap": 5807627805,
+        "volume_24h": 643753932
       },
       {
         "symbol": "ADA",
         "name": "Cardano",
-        "price_usd": 0.120301,
-        "change_24h": -14.68,
-        "market_cap": 4525050480,
-        "volume_24h": 501092796
+        "price_usd": 0.12275,
+        "change_24h": -10.56,
+        "market_cap": 4615739559,
+        "volume_24h": 624288489
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
-        "price_usd": 5.41,
-        "change_24h": -13.33,
-        "market_cap": 2419551392,
-        "volume_24h": 322512222
+        "price_usd": 5.49,
+        "change_24h": -8.59,
+        "market_cap": 2455979678,
+        "volume_24h": 386591640
       }
     ],
     "top_mentioned": [],
     "news": [
+      {
+        "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+        "published": "Sat, 05 Dec 2026 02:11:09 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
+        "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+        "published": "Sat, 05 Dec 2026 01:33:03 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
       {
         "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
         "source": "CoinDesk",
@@ -174,26 +198,16 @@
         "color": "red"
       },
       {
-        "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
-        "published": "Fri, 04 Dec 2026 12:17:26 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
-        "published": "Fri, 04 Dec 2026 11:55:07 +0000",
+        "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sat, 05 Dec 2026 07:46:00 +0000",
         "assets": [
           "BTC"
         ],
-        "sentiment": "Bearish",
-        "score": -0.5,
-        "color": "red"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
         "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
@@ -238,72 +252,60 @@
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
-      },
-      {
-        "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 04 Dec 2026 20:39:45 +0000",
-        "assets": [
-          "SOL"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": -0.233,
+      "score": -0.267,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
-        "title": "Will Satoshi move any Bitcoin in 2026?",
-        "volume_24h": 396233,
-        "yes_price": 0.05,
+        "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+        "volume_24h": 540125,
+        "yes_price": 0.3,
         "category": "crypto"
       },
       {
         "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-        "volume_24h": 327569,
-        "yes_price": 0.61,
-        "category": "crypto"
-      },
-      {
-        "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-        "volume_24h": 282489,
-        "yes_price": 0.33,
-        "category": "crypto"
-      },
-      {
-        "title": "Will Bitcoin reach $90,000 by December 31, 2026?",
-        "volume_24h": 187066,
-        "yes_price": 0.03,
-        "category": "crypto"
-      },
-      {
-        "title": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-        "volume_24h": 134700,
-        "yes_price": 0.2,
-        "category": "crypto"
-      },
-      {
-        "title": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
-        "volume_24h": 127144,
-        "yes_price": 0.41,
-        "category": "crypto"
-      },
-      {
-        "title": "Will the price of Ethereum be above $1,400 on December 5?",
-        "volume_24h": 121958,
+        "volume_24h": 453871,
         "yes_price": 0.59,
         "category": "crypto"
       },
       {
-        "title": "Will the price of Bitcoin be above $50,000 on December 5?",
-        "volume_24h": 119158,
-        "yes_price": 0.11,
+        "title": "Will Satoshi move any Bitcoin in 2026?",
+        "volume_24h": 413510,
+        "yes_price": 0.05,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Bitcoin dip to $30,000 by December 31, 2026?",
+        "volume_24h": 307727,
+        "yes_price": 0.16,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Bitcoin dip to $25,000 by December 31, 2026?",
+        "volume_24h": 207523,
+        "yes_price": 0.1,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Bitcoin dip to $40,000 November 30-December 6?",
+        "volume_24h": 167606,
+        "yes_price": 0.22,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Bitcoin dip to $20,000 by December 31, 2026?",
+        "volume_24h": 140857,
+        "yes_price": 0.06,
+        "category": "crypto"
+      },
+      {
+        "title": "Will the price of Ethereum be above $1,400 on December 5?",
+        "volume_24h": 127726,
+        "yes_price": 0.62,
         "category": "crypto"
       }
     ],
@@ -318,19 +320,19 @@
     },
     "news_summary": {
       "outlook": "Bearish",
-      "summary": "Bearish: 0 bullish vs 5 bearish signals detected across crypto news data."
+      "summary": "Bearish: 0 bullish vs 4 bearish signals detected across crypto news data."
     },
     "fourchain": {
       "thread_count": 202,
-      "active_threads": 71,
+      "active_threads": 87,
       "mentions": {
-        "BTC": 47,
-        "ETH": 6,
-        "XRP": 5
+        "BTC": 56,
+        "XRP": 5,
+        "ETH": 4
       },
       "bullish_hits": 68,
-      "bearish_hits": 51,
-      "bullish_pct": 57,
+      "bearish_hits": 75,
+      "bullish_pct": 48,
       "top_coin": "BTC"
     },
     "cg_trending": [
@@ -339,49 +341,49 @@
         "name": "Bitcoin",
         "rank": 1,
         "score": 0,
-        "change_24h": -14.9
+        "change_24h": -11.04
       },
       {
         "symbol": "SOL",
         "name": "Solana",
         "rank": 7,
         "score": 1,
-        "change_24h": -16.5
+        "change_24h": -13.6
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "rank": 11,
         "score": 2,
-        "change_24h": -6.36
+        "change_24h": -6.02
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "rank": 22,
+        "score": 3,
+        "change_24h": -13.43
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "rank": 2,
-        "score": 3,
-        "change_24h": -12.44
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "rank": 10,
+        "rank": 3,
         "score": 4,
-        "change_24h": -4.15
+        "change_24h": -8.75
       },
       {
-        "symbol": "XRP",
-        "name": "XRP",
-        "rank": 6,
+        "symbol": "SUI",
+        "name": "Sui",
+        "rank": 32,
         "score": 5,
-        "change_24h": -13.89
+        "change_24h": -10.84
       },
       {
-        "symbol": "QTC",
-        "name": "Quantus",
-        "rank": 703,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "rank": 63,
         "score": 6,
-        "change_24h": 44.78
+        "change_24h": 9.28
       }
     ]
   },
@@ -494,6 +496,16 @@
         "color": "yellow"
       },
       {
+        "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+        "published": "Sat, 05 Dec 2026 06:00:01 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
         "title": "10-year Treasury yield slides after unexpected November decline in jobs",
         "source": "CNBC",
         "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
@@ -514,24 +526,14 @@
         "color": "yellow"
       },
       {
-        "title": "How cryptography guards what matters most: Visualization",
+        "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
-        "published": "Fri, 04 Dec 2026 17:38:35 GMT",
+        "url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
+        "published": "Sat, 05 Dec 2026 06:00:01 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
-      },
-      {
-        "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-        "published": "Fri, 04 Dec 2026 20:52:36 GMT",
-        "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
       },
       {
         "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
@@ -564,14 +566,36 @@
         "color": "yellow"
       },
       {
+        "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+        "published": "Sat, 05 Dec 2026 03:07:00 GMT",
+        "assets": [
+          "NVDA"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
         "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
         "source": "MarketWatch",
         "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-        "published": "Fri, 04 Dec 2026 23:55:00 GMT",
+        "published": "Sat, 05 Dec 2026 02:02:00 GMT",
         "assets": [],
         "sentiment": "Bullish",
         "score": 1.0,
         "color": "green"
+      },
+      {
+        "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+        "published": "Sat, 05 Dec 2026 01:45:00 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
       },
       {
         "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
@@ -594,82 +618,60 @@
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
-      },
-      {
-        "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-        "published": "Fri, 04 Dec 2026 23:08:00 GMT",
-        "assets": [
-          "NVDA"
-        ],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
-      },
-      {
-        "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-        "published": "Fri, 04 Dec 2026 23:07:00 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
       }
     ],
     "news_sentiment": {
-      "score": 0.0,
+      "score": -0.067,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
         "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-        "volume_24h": 2347477,
+        "volume_24h": 2398128,
         "yes_price": 0.97,
         "category": "finance"
       },
       {
-        "title": "Will the U.S. invade Iran before 2027?",
-        "volume_24h": 225339,
-        "yes_price": 0.04,
+        "title": "Will David Lisnard win the 2027 French presidential election?",
+        "volume_24h": 255084,
+        "yes_price": 0.31,
         "category": "finance"
       },
       {
-        "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-        "volume_24h": 188455,
-        "yes_price": 0.55,
+        "title": "Will the U.S. invade Iran before 2027?",
+        "volume_24h": 199863,
+        "yes_price": 0.03,
         "category": "finance"
       },
       {
         "title": "Russia military action against an EU country by December 31, 2026?",
-        "volume_24h": 180713,
-        "yes_price": 0.36,
-        "category": "finance"
-      },
-      {
-        "title": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
-        "volume_24h": 119313,
-        "yes_price": 0.04,
-        "category": "finance"
-      },
-      {
-        "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-        "volume_24h": 115287,
-        "yes_price": 0.42,
+        "volume_24h": 189810,
+        "yes_price": 0.34,
         "category": "finance"
       },
       {
         "title": "Israel x Iran ceasefire continues through December 6?",
-        "volume_24h": 96026,
-        "yes_price": 0.94,
+        "volume_24h": 127863,
+        "yes_price": 0.98,
+        "category": "finance"
+      },
+      {
+        "title": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
+        "volume_24h": 119833,
+        "yes_price": 0.04,
         "category": "finance"
       },
       {
         "title": "Will Marine Le Pen win the 2027 French presidential election?",
-        "volume_24h": 90698,
+        "volume_24h": 101656,
         "yes_price": 0.46,
+        "category": "finance"
+      },
+      {
+        "title": "Will Édouard Philippe win the 2027 French presidential election?",
+        "volume_24h": 95475,
+        "yes_price": 0.02,
         "category": "finance"
       }
     ],
@@ -683,8 +685,8 @@
       "summary": "Mixed: 0 bullish vs 0 bearish signals detected across stock Reddit discussion data."
     },
     "news_summary": {
-      "outlook": "Bearish",
-      "summary": "Bearish: 2 bullish vs 4 bearish signals detected across stock/finance news data."
+      "outlook": "Mixed",
+      "summary": "Mixed: 2 bullish vs 3 bearish signals detected across stock/finance news data."
     }
   },
   "portfolio": [
