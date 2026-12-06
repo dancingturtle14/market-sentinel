@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:51:51Z",
+  "updated_at": "2026-12-06T21:43:38Z",
   "crypto": {
     "fear_greed": {
       "value": 8,
@@ -11,80 +11,102 @@
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price_usd": 45787,
-        "change_24h": 8.64,
-        "market_cap": 921287119669,
-        "volume_24h": 56959669427
+        "price_usd": 46617,
+        "change_24h": 6.7,
+        "market_cap": 937926882891,
+        "volume_24h": 46537487480
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price_usd": 1410.83,
-        "change_24h": 9.11,
-        "market_cap": 172508475153,
-        "volume_24h": 23048259507
+        "price_usd": 1442.69,
+        "change_24h": 7.71,
+        "market_cap": 176411309824,
+        "volume_24h": 16406676086
       },
       {
         "symbol": "BNB",
         "name": "BNB",
-        "price_usd": 448.53,
-        "change_24h": 7.29,
-        "market_cap": 58984461992,
-        "volume_24h": 1071598476
+        "price_usd": 461.76,
+        "change_24h": 7.63,
+        "market_cap": 60725329214,
+        "volume_24h": 843151557
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price_usd": 0.766119,
-        "change_24h": 6.23,
-        "market_cap": 48673741136,
-        "volume_24h": 2659840957
+        "price_usd": 0.776488,
+        "change_24h": 4.68,
+        "market_cap": 49319894987,
+        "volume_24h": 2085567880
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price_usd": 60.37,
-        "change_24h": 10.22,
-        "market_cap": 35808199633,
-        "volume_24h": 5485327679
+        "price_usd": 61.8,
+        "change_24h": 7.98,
+        "market_cap": 36652468623,
+        "volume_24h": 4548308553
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price_usd": 0.04764388,
-        "change_24h": 9.8,
-        "market_cap": 7481377421,
-        "volume_24h": 771936911
+        "price_usd": 0.04929257,
+        "change_24h": 9.88,
+        "market_cap": 7740764958,
+        "volume_24h": 625961111
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price_usd": 7.43,
-        "change_24h": 4.07,
-        "market_cap": 5701003231,
-        "volume_24h": 321551120
+        "price_usd": 7.58,
+        "change_24h": 2.74,
+        "market_cap": 5814541499,
+        "volume_24h": 255816116
       },
       {
         "symbol": "ADA",
         "name": "Cardano",
-        "price_usd": 0.126033,
-        "change_24h": 7.82,
-        "market_cap": 4739224760,
-        "volume_24h": 408600304
+        "price_usd": 0.128857,
+        "change_24h": 5.51,
+        "market_cap": 4844664935,
+        "volume_24h": 293708827
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
-        "price_usd": 5.58,
-        "change_24h": 7.2,
-        "market_cap": 2495825716,
-        "volume_24h": 209611066
+        "price_usd": 5.69,
+        "change_24h": 5.67,
+        "market_cap": 2541807955,
+        "volume_24h": 155310350
       }
     ],
     "top_mentioned": [],
     "news": [
       {
-        "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+        "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+        "published": "Sun, 06 Dec 2026 19:30:00 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+        "published": "Sun, 06 Dec 2026 16:31:23 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Bearish",
+        "score": -0.333,
+        "color": "red"
+      },
+      {
+        "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
         "source": "CoinDesk",
         "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
         "published": "Sat, 05 Dec 2026 17:56:00 +0000",
@@ -172,22 +194,30 @@
         "color": "yellow"
       },
       {
-        "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-        "published": "Fri, 04 Dec 2026 23:51:40 +0000",
-        "assets": [
-          "BTC"
-        ],
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sun, 06 Dec 2026 14:20:00 +0000",
+        "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
-        "published": "Fri, 04 Dec 2026 23:08:22 +0000",
+        "title": "Payward wins conditional OCC approval for US national trust bank",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sun, 06 Dec 2026 14:08:00 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "France’s DeFi liability proposal could leave platforms paying",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sun, 06 Dec 2026 14:00:00 +0000",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -212,89 +242,59 @@
         "sentiment": "Bearish",
         "score": -1.0,
         "color": "red"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Sat, 05 Dec 2026 14:31:00 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Binance announces post-quantum upgrade for blockchain security",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Sat, 05 Dec 2026 14:23:00 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Sat, 05 Dec 2026 10:23:00 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": -0.133,
+      "score": -0.156,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
         "title": "Will Satoshi move any Bitcoin in 2026?",
-        "volume_24h": 8402256,
+        "volume_24h": 5597188,
         "yes_price": 0.05,
         "category": "crypto"
       },
       {
-        "title": "Will Bitcoin dip to $40,000 November 30-December 6?",
-        "volume_24h": 270585,
-        "yes_price": 0.07,
-        "category": "crypto"
-      },
-      {
-        "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-        "volume_24h": 241107,
-        "yes_price": 0.23,
-        "category": "crypto"
-      },
-      {
         "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-        "volume_24h": 232725,
-        "yes_price": 0.54,
+        "volume_24h": 228693,
+        "yes_price": 0.5,
         "category": "crypto"
       },
       {
         "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
-        "volume_24h": 219397,
-        "yes_price": 0.17,
-        "category": "crypto"
-      },
-      {
-        "title": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-        "volume_24h": 172177,
+        "volume_24h": 193317,
         "yes_price": 0.12,
         "category": "crypto"
       },
       {
-        "title": "Will Satoshi move any Bitcoin by December 31, 2027?",
-        "volume_24h": 160899,
-        "yes_price": 0.19,
+        "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+        "volume_24h": 170562,
+        "yes_price": 0.26,
         "category": "crypto"
       },
       {
-        "title": "Will Bitcoin dip to $25,000 by December 31, 2026?",
-        "volume_24h": 132055,
+        "title": "Will Bitcoin dip to $30,000 by December 31, 2026?",
+        "volume_24h": 148928,
+        "yes_price": 0.13,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Satoshi move any Bitcoin by December 31, 2027?",
+        "volume_24h": 132569,
+        "yes_price": 0.15,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Bitcoin dip to $35,000 in December?",
+        "volume_24h": 103477,
+        "yes_price": 0.28,
+        "category": "crypto"
+      },
+      {
+        "title": "Will the average Ornn B300 rental price in December 2026 be above $12.00?",
+        "volume_24h": 101313,
         "yes_price": 0.07,
         "category": "crypto"
       }
@@ -310,19 +310,19 @@
     },
     "news_summary": {
       "outlook": "Bearish",
-      "summary": "Bearish: 2 bullish vs 4 bearish signals detected across crypto news data."
+      "summary": "Bearish: 3 bullish vs 6 bearish signals detected across crypto news data."
     },
     "fourchain": {
-      "thread_count": 202,
-      "active_threads": 113,
+      "thread_count": 201,
+      "active_threads": 108,
       "mentions": {
-        "BTC": 55,
-        "XRP": 7,
-        "ETH": 5
+        "BTC": 64,
+        "ETH": 10,
+        "XRP": 7
       },
-      "bullish_hits": 100,
-      "bearish_hits": 48,
-      "bullish_pct": 68,
+      "bullish_hits": 81,
+      "bearish_hits": 50,
+      "bullish_pct": 62,
       "top_coin": "BTC"
     },
     "cg_trending": [
@@ -331,49 +331,49 @@
         "name": "Bitcoin",
         "rank": 1,
         "score": 0,
-        "change_24h": 8.48
+        "change_24h": 6.62
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "rank": 89,
+        "rank": 94,
         "score": 1,
-        "change_24h": 67.88
+        "change_24h": 23.2
       },
       {
         "symbol": "PENGU",
         "name": "Pudgy Penguins",
-        "rank": 136,
+        "rank": 134,
         "score": 2,
-        "change_24h": 7.52
+        "change_24h": 3.26
+      },
+      {
+        "symbol": "TRUMP",
+        "name": "Official Trump",
+        "rank": 136,
+        "score": 3,
+        "change_24h": -2.03
+      },
+      {
+        "symbol": "QTC",
+        "name": "Quantus",
+        "rank": 812,
+        "score": 4,
+        "change_24h": -36.6
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "rank": 59,
-        "score": 3,
-        "change_24h": 20.21
+        "rank": 56,
+        "score": 5,
+        "change_24h": -2.45
       },
       {
         "symbol": "SOL",
         "name": "Solana",
         "rank": 7,
-        "score": 4,
-        "change_24h": 10.02
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "rank": 10,
-        "score": 5,
-        "change_24h": 8.51
-      },
-      {
-        "symbol": "QTC",
-        "name": "Quantus",
-        "rank": 790,
         "score": 6,
-        "change_24h": -26.27
+        "change_24h": 8.47
       }
     ]
   },
@@ -456,11 +456,33 @@
     "top_mentioned": [],
     "news": [
       {
-        "title": "AI is changing the labor market — even if it’s not killing jobs",
+        "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-        "published": "Sat, 05 Dec 2026 13:00:01 GMT",
+        "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+        "published": "Sun, 06 Dec 2026 14:19:33 GMT",
         "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+        "published": "Sun, 06 Dec 2026 17:21:36 GMT",
+        "assets": [],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
+      {
+        "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+        "published": "Sun, 06 Dec 2026 20:23:06 GMT",
+        "assets": [
+          "NVDA"
+        ],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
@@ -498,44 +520,14 @@
         "color": "yellow"
       },
       {
-        "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+        "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-        "published": "Sat, 05 Dec 2026 12:00:01 GMT",
+        "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+        "published": "Sun, 06 Dec 2026 06:00:01 GMT",
         "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-        "published": "Sat, 05 Dec 2026 16:58:33 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
-        "published": "Sat, 05 Dec 2026 21:33:46 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "The Path: A mother's fight to treat Angelman Syndrome",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/04/the-path-a-mothers-fight-to-treat-angelman-syndrome.html",
-        "published": "Sat, 05 Dec 2026 00:25:32 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
       },
       {
         "title": "How new student loan limits could upend a growing healthcare profession",
@@ -548,20 +540,20 @@
         "color": "yellow"
       },
       {
-        "title": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
+        "title": "First student loan bills are coming due for recent college grads. Here are 5 steps to prepare",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/make-it/2026/12/05/rural-japan-akiya-house-kira-bella.html",
-        "published": "Sat, 05 Dec 2026 13:06:29 GMT",
+        "url": "https://www.cnbc.com/2026/12/06/student-loan-repayment-new-graduates.html",
+        "published": "Sun, 06 Dec 2026 14:30:02 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
-        "published": "Sun, 06 Dec 2026 13:00:00 GMT",
+        "title": "AI is changing the labor market — even if it’s not killing jobs",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+        "published": "Sun, 06 Dec 2026 15:06:45 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -571,91 +563,81 @@
         "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
         "source": "MarketWatch",
         "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-        "published": "Sun, 06 Dec 2026 12:30:00 GMT",
+        "published": "Sun, 06 Dec 2026 19:15:00 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+        "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
-        "published": "Sun, 06 Dec 2026 12:00:00 GMT",
-        "assets": [
-          "SPY"
-        ],
+        "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+        "published": "Sun, 06 Dec 2026 18:41:00 GMT",
+        "assets": [],
         "sentiment": "Bullish",
         "score": 1.0,
         "color": "green"
       },
       {
-        "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+        "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-        "published": "Sat, 05 Dec 2026 20:00:00 GMT",
+        "url": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
+        "published": "Sun, 06 Dec 2026 18:39:00 GMT",
         "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
-        "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+        "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-        "published": "Sat, 05 Dec 2026 19:00:00 GMT",
+        "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+        "published": "Sun, 06 Dec 2026 18:30:00 GMT",
         "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+        "published": "Sun, 06 Dec 2026 18:00:00 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": 0.067,
+      "score": 0.0,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
+        "title": "Russia military action against an EU country by December 31, 2026?",
+        "volume_24h": 697077,
+        "yes_price": 0.31,
+        "category": "finance"
+      },
+      {
         "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-        "volume_24h": 279265,
+        "volume_24h": 402402,
         "yes_price": 0.97,
         "category": "finance"
       },
       {
-        "title": "Russia military action against an EU country by December 31, 2026?",
-        "volume_24h": 218516,
-        "yes_price": 0.51,
-        "category": "finance"
-      },
-      {
-        "title": "Will Anthropic announce bankruptcy by December 31, 2027?",
-        "volume_24h": 143049,
-        "yes_price": 0.07,
-        "category": "finance"
-      },
-      {
-        "title": "Will Marine Le Pen win the 2027 French presidential election?",
-        "volume_24h": 84206,
-        "yes_price": 0.41,
+        "title": "Will the U.S. invade Iran before 2027?",
+        "volume_24h": 120859,
+        "yes_price": 0.05,
         "category": "finance"
       },
       {
         "title": "Will David Lisnard win the 2027 French presidential election?",
-        "volume_24h": 71870,
-        "yes_price": 0.33,
-        "category": "finance"
-      },
-      {
-        "title": "Will JD Vance win the 2028 US Presidential Election?",
-        "volume_24h": 62129,
-        "yes_price": 0.09,
-        "category": "finance"
-      },
-      {
-        "title": "Will the U.S. invade Iran before 2027?",
-        "volume_24h": 61432,
-        "yes_price": 0.05,
+        "volume_24h": 88479,
+        "yes_price": 0.34,
         "category": "finance"
       }
     ],
@@ -670,7 +652,7 @@
     },
     "news_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: 2 bullish vs 2 bearish signals detected across stock/finance news data."
+      "summary": "Mixed: 2 bullish vs 3 bearish signals detected across stock/finance news data."
     }
   },
   "portfolio": [
