@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T03:43:56Z",
+  "updated_at": "2026-12-08T15:20:42Z",
   "crypto": {
     "fear_greed": {
       "value": 7,
@@ -11,215 +11,173 @@
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price_usd": 47032,
-        "change_24h": 0.09,
-        "market_cap": 946409723669,
-        "volume_24h": 48031745101
+        "price_usd": 46773,
+        "change_24h": -0.86,
+        "market_cap": 941023744221,
+        "volume_24h": 34652079400
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price_usd": 1437.64,
-        "change_24h": -1.82,
-        "market_cap": 175802439297,
-        "volume_24h": 14302947225
+        "price_usd": 1421.34,
+        "change_24h": -2.41,
+        "market_cap": 173815503930,
+        "volume_24h": 11326397339
       },
       {
         "symbol": "BNB",
         "name": "BNB",
-        "price_usd": 448.91,
-        "change_24h": -2.26,
-        "market_cap": 59035751244,
-        "volume_24h": 905654275
+        "price_usd": 440.16,
+        "change_24h": -2.49,
+        "market_cap": 57882254993,
+        "volume_24h": 734479813
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price_usd": 0.788952,
-        "change_24h": 1.63,
-        "market_cap": 50111584340,
-        "volume_24h": 2140446481
+        "price_usd": 0.78816,
+        "change_24h": 0.12,
+        "market_cap": 50066110255,
+        "volume_24h": 1507140702
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price_usd": 59.34,
-        "change_24h": -3.29,
-        "market_cap": 35238400809,
-        "volume_24h": 4020002290
+        "price_usd": 59.02,
+        "change_24h": -3.55,
+        "market_cap": 35041392353,
+        "volume_24h": 3085683343
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price_usd": 0.0482925,
-        "change_24h": -2.03,
-        "market_cap": 7585101154,
-        "volume_24h": 508775089
+        "price_usd": 0.04821149,
+        "change_24h": -2.14,
+        "market_cap": 7572635078,
+        "volume_24h": 388017055
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price_usd": 7.42,
-        "change_24h": -2.54,
-        "market_cap": 5690645673,
-        "volume_24h": 219273268
+        "price_usd": 7.33,
+        "change_24h": -1.97,
+        "market_cap": 5622756577,
+        "volume_24h": 172375045
       },
       {
         "symbol": "ADA",
         "name": "Cardano",
-        "price_usd": 0.128545,
-        "change_24h": -0.35,
-        "market_cap": 4832948173,
-        "volume_24h": 229636400
+        "price_usd": 0.128872,
+        "change_24h": -0.88,
+        "market_cap": 4845219672,
+        "volume_24h": 192211862
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
-        "price_usd": 5.61,
-        "change_24h": -2.02,
-        "market_cap": 2507299826,
-        "volume_24h": 146954234
+        "price_usd": 5.66,
+        "change_24h": 0.27,
+        "market_cap": 2530037465,
+        "volume_24h": 145265100
       }
     ],
     "top_mentioned": [],
     "news": [
       {
-        "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+        "title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
         "source": "CoinDesk",
-        "url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
-        "published": "Tue, 08 Dec 2026 01:27:08 +0000",
-        "assets": [
-          "BTC"
-        ],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
-      },
-      {
-        "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
-        "published": "Mon, 07 Dec 2026 23:21:40 +0000",
-        "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
-      },
-      {
-        "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
-        "published": "Mon, 07 Dec 2026 19:09:10 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/business/2026/11/24/crypto-m-and-a-in-2027-will-be-a-race-for-scale-as-wall-street-joins-the-hunt",
-        "published": "Mon, 07 Dec 2026 18:54:56 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
-        "published": "Mon, 07 Dec 2026 18:23:11 +0000",
-        "assets": [
-          "BTC"
-        ],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
-      },
-      {
-        "title": "NYSE owner ICE turns to Circle’s USDC for futures collateral as Wall Street embraces longer hours",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours",
-        "published": "Mon, 07 Dec 2026 17:02:30 +0000",
+        "url": "https://www.coindesk.com/policy/2026/12/08/the-crypto-congress-honeymoon-is-over-next-up-in-2027-scrutiny",
+        "published": "Tue, 08 Dec 2026 14:21:33 +0000",
         "assets": [],
         "sentiment": "Bullish",
         "score": 1.0,
         "color": "green"
       },
       {
-        "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
+        "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
         "source": "CoinDesk",
-        "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
-        "published": "Mon, 07 Dec 2026 16:47:27 +0000",
-        "assets": [
-          "BTC"
-        ],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
-      },
-      {
-        "title": "From Wall Street's trading floors to collateral: 3 tokenization trends for 2027",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/business/2026/12/07/from-wall-street-s-trading-floors-to-collateral-3-tokenization-trends-for-2027",
-        "published": "Mon, 07 Dec 2026 16:37:24 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/business/2026/12/07/chainalysis-acquires-ai-agent-crypto-payments-startup-gen-labs-in-usd100-million-deal",
-        "published": "Mon, 07 Dec 2026 16:32:51 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Bitcoin’s extreme moves probably aren't going away. Here's why it matters",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters",
-        "published": "Mon, 07 Dec 2026 16:04:35 +0000",
-        "assets": [
-          "BTC"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Tue, 08 Dec 2026 03:22:43 +0000",
-        "assets": [
-          "UNI"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Tue, 08 Dec 2026 00:57:41 +0000",
+        "url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
+        "published": "Tue, 08 Dec 2026 13:56:53 +0000",
         "assets": [
           "ETH"
         ],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
-        "title": "Bitcoin treasury firms split on strategy amid market downturn",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 07 Dec 2026 22:18:21 +0000",
+        "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
+        "published": "Tue, 08 Dec 2026 13:15:42 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/12/08/inside-bitcoin-developers-new-plan-to-protect-btc-if-its-signatures-are-broken",
+        "published": "Tue, 08 Dec 2026 12:49:16 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Live updates: Bitcoin holding near $47,000 as quantum upgrade proposal gets debated",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
+        "published": "Tue, 08 Dec 2026 12:44:07 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "UBS taps Galaxy to help wealth clients shift crypto holdings into ETPs",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/business/2026/12/08/ubs-taps-galaxy-to-help-wealth-clients-shift-crypto-holdings-into-etps",
+        "published": "Tue, 08 Dec 2026 12:30:00 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks",
+        "published": "Tue, 08 Dec 2026 12:15:00 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "XRP Ledger's quantum-security push reaches third signature system in five days",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/12/08/xrp-ledger-s-quantum-security-push-reaches-third-signature-system-in-five-days",
+        "published": "Tue, 08 Dec 2026 11:39:43 +0000",
+        "assets": [
+          "XRP"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+        "published": "Tue, 08 Dec 2026 11:37:00 +0000",
         "assets": [
           "BTC"
         ],
@@ -228,22 +186,66 @@
         "color": "red"
       },
       {
-        "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+        "title": "While bitcoin races to address quantum risk , only 8% of European banks have a plan in motion",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/08/while-bitcoin-races-to-address-quantum-risk-only-8-of-european-banks-have-a-plan-in-motion",
+        "published": "Tue, 08 Dec 2026 11:15:07 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
+        "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
         "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 07 Dec 2026 22:05:31 +0000",
+        "url": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 08 Dec 2026 14:20:01 +0000",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+        "title": "Here’s what happened in crypto today",
         "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 07 Dec 2026 21:21:48 +0000",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 08 Dec 2026 14:18:07 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Zcash poll sees near-unanimous support for quantum security measures",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 08 Dec 2026 13:43:40 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 08 Dec 2026 13:30:00 +0000",
         "assets": [
           "BTC"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 08 Dec 2026 12:33:11 +0000",
+        "assets": [
+          "ETH"
         ],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -251,57 +253,57 @@
       }
     ],
     "news_sentiment": {
-      "score": -0.333,
-      "label": "Bearish",
-      "color": "red"
+      "score": -0.067,
+      "label": "Neutral",
+      "color": "yellow"
     },
     "polymarket": [
       {
-        "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-        "volume_24h": 507313,
-        "yes_price": 0.43,
-        "category": "crypto"
-      },
-      {
         "title": "Will Satoshi move any Bitcoin in 2026?",
-        "volume_24h": 455952,
+        "volume_24h": 422098,
         "yes_price": 0.03,
         "category": "crypto"
       },
       {
         "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-        "volume_24h": 330865,
+        "volume_24h": 217109,
         "yes_price": 0.2,
         "category": "crypto"
       },
       {
-        "title": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-        "volume_24h": 139336,
-        "yes_price": 0.1,
-        "category": "crypto"
-      },
-      {
         "title": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
-        "volume_24h": 134526,
-        "yes_price": 0.59,
+        "volume_24h": 148975,
+        "yes_price": 0.62,
         "category": "crypto"
       },
       {
-        "title": "Will Bitcoin dip to $46,000 on December 7?",
-        "volume_24h": 98993,
-        "yes_price": 0.05,
+        "title": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
+        "volume_24h": 124369,
+        "yes_price": 0.2,
         "category": "crypto"
       },
       {
-        "title": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
-        "volume_24h": 87941,
-        "yes_price": 0.55,
+        "title": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
+        "volume_24h": 118573,
+        "yes_price": 0.12,
         "category": "crypto"
       },
       {
-        "title": "Will the average Ornn H100 rental price in February 2027 be above $2.80?",
-        "volume_24h": 86653,
-        "yes_price": 0.58,
+        "title": "Will Ethereum reach $2,000 December 7-13?",
+        "volume_24h": 109121,
+        "yes_price": 0.02,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+        "volume_24h": 107406,
+        "yes_price": 0.42,
+        "category": "crypto"
+      },
+      {
+        "title": "Pete Hegseth out as Secretary of Defense by December 31?",
+        "volume_24h": 94680,
+        "yes_price": 0.09,
         "category": "crypto"
       }
     ],
@@ -315,213 +317,210 @@
       "summary": "Mixed: 0 bullish vs 0 bearish signals detected across crypto Reddit discussion data."
     },
     "news_summary": {
-      "outlook": "Bearish",
-      "summary": "Bearish: 2 bullish vs 7 bearish signals detected across crypto news data."
+      "outlook": "Bullish",
+      "summary": "Bullish: 2 bullish vs 0 bearish signals detected across crypto news data."
     },
     "fourchain": {
       "thread_count": 201,
-      "active_threads": 140,
+      "active_threads": 147,
       "mentions": {
-        "BTC": 61,
-        "XRP": 9,
-        "ETH": 6
+        "BTC": 43,
+        "XRP": 11,
+        "ETH": 5
       },
-      "bullish_hits": 94,
+      "bullish_hits": 88,
       "bearish_hits": 64,
-      "bullish_pct": 59,
+      "bullish_pct": 58,
       "top_coin": "BTC"
     },
     "cg_trending": [
       {
-        "symbol": "CASHCAT",
-        "name": "Cash Cat",
-        "rank": 372,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
         "score": 0,
-        "change_24h": 0.85
+        "change_24h": -0.17
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "rank": 99,
+        "rank": 100,
         "score": 1,
-        "change_24h": 6.45
+        "change_24h": 1.06
       },
       {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
+        "symbol": "TRUMP",
+        "name": "Official Trump",
+        "rank": 132,
         "score": 2,
-        "change_24h": 0.1
+        "change_24h": -0.6
       },
       {
-        "symbol": "PENGU",
-        "name": "Pudgy Penguins",
-        "rank": 138,
+        "symbol": "ZETA",
+        "name": "ZetaChain",
+        "rank": 213,
         "score": 3,
-        "change_24h": -3.33
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "rank": 11,
-        "score": 4,
-        "change_24h": -4.04
+        "change_24h": 43.38
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "rank": 87,
-        "score": 5,
-        "change_24h": 1.16
+        "rank": 90,
+        "score": 4,
+        "change_24h": -7.06
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "rank": 58,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "rank": 56,
+        "score": 5,
+        "change_24h": 2.24
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "rank": 7,
         "score": 6,
-        "change_24h": -0.81
+        "change_24h": -3.32
       }
     ]
   },
   "stocks": {
     "indices": {
       "sp500": {
-        "value": 7222.54,
-        "change_24h": -1.02
+        "value": 7243.96,
+        "change_24h": 0.3
       },
       "nasdaq": {
-        "value": 23826.04,
-        "change_24h": -1.49
+        "value": 23951.5,
+        "change_24h": 0.53
       },
       "dow": {
-        "value": 50420.61,
-        "change_24h": -0.67
+        "value": 50518.8,
+        "change_24h": 0.19
       },
       "vix": {
-        "value": 23.26,
-        "change_24h": 7.34
+        "value": 22.74,
+        "change_24h": -2.24
       }
     },
     "market_mood": {
-      "score": -0.647,
-      "label": "Bearish",
-      "color": "red"
+      "score": 0.24,
+      "label": "Neutral",
+      "color": "yellow"
     },
     "prices": [
       {
-        "symbol": "NVDA",
-        "price_usd": 130.87,
-        "change_24h": -5.72
-      },
-      {
         "symbol": "TSLA",
-        "price_usd": 368.12,
-        "change_24h": -10.36
+        "price_usd": 358.25,
+        "change_24h": -2.68
       },
       {
         "symbol": "AAPL",
-        "price_usd": 349.46,
-        "change_24h": 1.04
+        "price_usd": 352.17,
+        "change_24h": 0.77
       },
       {
         "symbol": "MSFT",
-        "price_usd": 458.57,
-        "change_24h": 1.9
+        "price_usd": 468.82,
+        "change_24h": 2.24
       },
       {
         "symbol": "GOOGL",
-        "price_usd": 287.75,
-        "change_24h": 0.9
+        "price_usd": 287.01,
+        "change_24h": -0.26
       },
       {
         "symbol": "AMZN",
-        "price_usd": 255.26,
-        "change_24h": 0.29
+        "price_usd": 257.41,
+        "change_24h": 0.84
       },
       {
         "symbol": "META",
-        "price_usd": 650.6,
-        "change_24h": 3.98
+        "price_usd": 662.69,
+        "change_24h": 1.86
       },
       {
         "symbol": "AMD",
-        "price_usd": 428.69,
-        "change_24h": -4.98
+        "price_usd": 420.0,
+        "change_24h": -2.03
       },
       {
         "symbol": "PLTR",
-        "price_usd": 177.56,
-        "change_24h": -0.2
+        "price_usd": 184.65,
+        "change_24h": 3.99
       },
       {
         "symbol": "COIN",
-        "price_usd": 98.55,
-        "change_24h": 7.92
+        "price_usd": 96.92,
+        "change_24h": -1.65
       }
     ],
     "top_mentioned": [],
     "news": [
       {
-        "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+        "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-        "published": "Tue, 08 Dec 2026 00:00:31 GMT",
+        "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+        "published": "Tue, 08 Dec 2026 15:16:12 GMT",
         "assets": [
           "NVDA"
+        ],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
+        "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+        "published": "Tue, 08 Dec 2026 15:12:30 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
+        "title": "Peterson: Why this could be the last boring Fed meeting",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+        "published": "Tue, 08 Dec 2026 13:44:05 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+        "published": "Tue, 08 Dec 2026 15:07:35 GMT",
+        "assets": [
+          "MSFT"
         ],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
+        "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-        "published": "Tue, 08 Dec 2026 03:33:40 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "U.S. State Department payment system hacked, shut down: NBC",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
-        "published": "Tue, 08 Dec 2026 02:33:29 GMT",
+        "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+        "published": "Tue, 08 Dec 2026 15:03:57 GMT",
         "assets": [],
         "sentiment": "Bearish",
         "score": -1.0,
         "color": "red"
       },
       {
-        "title": "Australia charges man over alleged China foreign interference",
+        "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
-        "published": "Tue, 08 Dec 2026 03:23:27 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
-        "published": "Tue, 08 Dec 2026 02:14:58 GMT",
+        "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+        "published": "Tue, 08 Dec 2026 14:40:10 GMT",
         "assets": [],
         "sentiment": "Bearish",
         "score": -1.0,
         "color": "red"
-      },
-      {
-        "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
-        "published": "Tue, 08 Dec 2026 03:39:10 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
       },
       {
         "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
@@ -534,55 +533,43 @@
         "color": "yellow"
       },
       {
-        "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
+        "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
-        "published": "Tue, 08 Dec 2026 00:55:47 GMT",
+        "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+        "published": "Tue, 08 Dec 2026 00:07:59 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Bitcoin volatility surpasses FTX collapse turmoil",
+        "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
-        "published": "Mon, 07 Dec 2026 19:53:26 GMT",
-        "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
-      },
-      {
-        "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-        "published": "Mon, 07 Dec 2026 18:39:32 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
-        "published": "Tue, 08 Dec 2026 00:38:00 GMT",
+        "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
+        "published": "Tue, 08 Dec 2026 14:00:01 GMT",
         "assets": [
-          "AAPL"
+          "AMZN"
         ],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+        "title": "Congress eyes first farm bill passage since 2018",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html",
+        "published": "Tue, 08 Dec 2026 13:51:48 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-        "published": "Tue, 08 Dec 2026 00:27:00 GMT",
-        "assets": [
-          "QQQ"
-        ],
+        "url": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
+        "published": "Tue, 08 Dec 2026 15:18:00 GMT",
+        "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
@@ -591,27 +578,37 @@
         "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
         "source": "MarketWatch",
         "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-        "published": "Mon, 07 Dec 2026 23:15:00 GMT",
+        "published": "Tue, 08 Dec 2026 15:01:00 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+        "title": "Watch out: That letter warning you’re about to lose Medicare coverage may not be a scam",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
-        "published": "Mon, 07 Dec 2026 21:51:00 GMT",
+        "url": "https://www.marketwatch.com/story/watch-out-that-letter-warning-youre-about-to-lose-medicare-coverage-may-not-be-a-scam-ddfad3f0?mod=mw_rss_topstories",
+        "published": "Tue, 08 Dec 2026 15:01:00 GMT",
         "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
       },
       {
-        "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+        "title": "A growing share of retirees say they saved far too little — and rising costs are hitting hard",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-        "published": "Mon, 07 Dec 2026 21:45:00 GMT",
+        "url": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
+        "published": "Tue, 08 Dec 2026 15:00:00 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "I’m 70, on Social Security and working some, but it isn’t enough. What now?",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074?mod=mw_rss_topstories",
+        "published": "Tue, 08 Dec 2026 15:00:00 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -619,63 +616,63 @@
       }
     ],
     "news_sentiment": {
-      "score": -0.067,
-      "label": "Neutral",
-      "color": "yellow"
+      "score": -0.333,
+      "label": "Bearish",
+      "color": "red"
     },
     "polymarket": [
       {
         "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-        "volume_24h": 1883411,
+        "volume_24h": 2151009,
         "yes_price": 0.98,
         "category": "finance"
       },
       {
-        "title": "Russia military action against an EU country by December 31, 2026?",
-        "volume_24h": 460266,
-        "yes_price": 0.09,
-        "category": "finance"
-      },
-      {
         "title": "US announces end of Iranian blockade by December 31, 2026?",
-        "volume_24h": 400555,
-        "yes_price": 0.09,
+        "volume_24h": 405959,
+        "yes_price": 0.08,
         "category": "finance"
       },
       {
-        "title": "Tesla and SpaceX merger officially announced by December 31?",
-        "volume_24h": 215783,
-        "yes_price": 0.06,
-        "category": "finance"
-      },
-      {
-        "title": "Will David Lisnard win the 2027 French presidential election?",
-        "volume_24h": 163955,
-        "yes_price": 0.36,
-        "category": "finance"
-      },
-      {
-        "title": "Will Marine Le Pen win the 2027 French presidential election?",
-        "volume_24h": 130222,
-        "yes_price": 0.38,
-        "category": "finance"
-      },
-      {
-        "title": "Will Anthropic announce bankruptcy by December 31, 2027?",
-        "volume_24h": 107249,
+        "title": "Russia military action against an EU country by December 31, 2026?",
+        "volume_24h": 240305,
         "yes_price": 0.07,
         "category": "finance"
       },
       {
+        "title": "Will David Lisnard win the 2027 French presidential election?",
+        "volume_24h": 171487,
+        "yes_price": 0.36,
+        "category": "finance"
+      },
+      {
         "title": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
-        "volume_24h": 95624,
-        "yes_price": 0.86,
+        "volume_24h": 147562,
+        "yes_price": 0.85,
+        "category": "finance"
+      },
+      {
+        "title": "Tesla and SpaceX merger officially announced by December 31?",
+        "volume_24h": 122592,
+        "yes_price": 0.04,
+        "category": "finance"
+      },
+      {
+        "title": "Will Abdul El-Sayed win the 2028 US Presidential Election?",
+        "volume_24h": 118810,
+        "yes_price": 0.02,
+        "category": "finance"
+      },
+      {
+        "title": "Government shutdown by December 12?",
+        "volume_24h": 85996,
+        "yes_price": 0.3,
         "category": "finance"
       }
     ],
     "polymarket_summary": {
-      "outlook": "Bullish",
-      "summary": "Bullish: 1 bullish vs 0 bearish signals detected across finance prediction markets data."
+      "outlook": "Mixed",
+      "summary": "Mixed: 1 bullish vs 1 bearish signals detected across finance prediction markets data."
     },
     "reddit": [],
     "reddit_summary": {
@@ -683,8 +680,8 @@
       "summary": "Mixed: 0 bullish vs 0 bearish signals detected across stock Reddit discussion data."
     },
     "news_summary": {
-      "outlook": "Mixed",
-      "summary": "Mixed: 3 bullish vs 4 bearish signals detected across stock/finance news data."
+      "outlook": "Bearish",
+      "summary": "Bearish: 0 bullish vs 4 bearish signals detected across stock/finance news data."
     }
   },
   "portfolio": [
@@ -692,15 +689,15 @@
       "symbol": "BKHY",
       "name": "BlackRock High Yield Bond",
       "type": "Bond Income",
-      "price_usd": 45.03,
-      "change_1d": -0.2,
-      "change_1w": -0.56,
-      "change_1m": -1.59,
+      "price_usd": 45.09,
+      "change_1d": 0.12,
+      "change_1w": 0.02,
+      "change_1m": -1.33,
       "high_3m": 46.74,
       "low_3m": 45.03,
       "week52_high": 48.53,
       "week52_low": 44.9,
-      "rsi": 30.5,
+      "rsi": 36.3,
       "div_yield": 7.62,
       "last_div": null,
       "outlook": {
@@ -714,9 +711,9 @@
         "reasons": [
           "Price below 20-day moving average ↓",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 30.5 — Below neutral, mild downward pressure ↓",
-          "5-day momentum -0.6% — consolidating sideways →",
-          "1-month return -1.6% — range-bound"
+          "RSI 36.3 — Below neutral, mild downward pressure ↓",
+          "5-day momentum +0.0% — consolidating sideways →",
+          "1-month return -1.3% — range-bound"
         ]
       }
     },
@@ -724,15 +721,15 @@
       "symbol": "XYLD",
       "name": "Global X S&P 500 Covered Call",
       "type": "Covered Call Income",
-      "price_usd": 38.94,
-      "change_1d": -0.18,
-      "change_1w": 0.03,
-      "change_1m": -1.8,
+      "price_usd": 38.99,
+      "change_1d": 0.12,
+      "change_1w": -0.29,
+      "change_1m": -2.03,
       "high_3m": 41.27,
       "low_3m": 37.52,
       "week52_high": 42.0,
       "week52_low": 37.68,
-      "rsi": 37.9,
+      "rsi": 42.1,
       "div_yield": 6.56,
       "last_div": null,
       "outlook": {
@@ -746,9 +743,9 @@
         "reasons": [
           "Price below 20-day moving average ↓",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 37.9 — Below neutral, mild downward pressure ↓",
-          "5-day momentum +0.0% — consolidating sideways →",
-          "1-month return -1.8% — range-bound"
+          "RSI 42.1 — Below neutral, mild downward pressure ↓",
+          "5-day momentum -0.3% — consolidating sideways →",
+          "1-month return -2.0% — range-bound"
         ]
       }
     },
@@ -756,31 +753,31 @@
       "symbol": "JEPQ",
       "name": "JPMorgan Nasdaq Equity Premium",
       "type": "Equity Income",
-      "price_usd": 53.02,
-      "change_1d": -1.32,
-      "change_1w": -2.8,
-      "change_1m": -1.28,
+      "price_usd": 53.31,
+      "change_1d": 0.54,
+      "change_1w": -2.57,
+      "change_1m": -1.9,
       "high_3m": 60.7,
       "low_3m": 50.84,
       "week52_high": 61.72,
       "week52_low": 50.525,
-      "rsi": 43.1,
+      "rsi": 45.7,
       "div_yield": 12.73,
       "last_div": null,
       "outlook": {
         "label": "Bearish",
         "color": "red",
-        "score": -4,
+        "score": -3,
         "bull_count": 0,
-        "bear_count": 4,
+        "bear_count": 3,
         "total": 5,
-        "confidence": "High",
+        "confidence": "Medium",
         "reasons": [
           "Price below 20-day moving average ↓",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 43.1 — Below neutral, mild downward pressure ↓",
-          "5-day momentum -2.8% — short-term selling pressure ↓",
-          "1-month return -1.3% — range-bound"
+          "RSI 45.7 — In neutral range (45–55)",
+          "5-day momentum -2.6% — short-term selling pressure ↓",
+          "1-month return -1.9% — range-bound"
         ]
       }
     },
@@ -788,15 +785,15 @@
       "symbol": "SCHD",
       "name": "Schwab US Dividend Equity",
       "type": "Dividend Growth",
-      "price_usd": 35.47,
-      "change_1d": -0.67,
-      "change_1w": 0.08,
-      "change_1m": 0.14,
+      "price_usd": 35.57,
+      "change_1d": 0.28,
+      "change_1w": 0.68,
+      "change_1m": 1.13,
       "high_3m": 36.21,
       "low_3m": 32.53,
       "week52_high": 36.38,
       "week52_low": 27.21,
-      "rsi": 45.8,
+      "rsi": 53.1,
       "div_yield": 2.98,
       "last_div": null,
       "outlook": {
@@ -810,9 +807,9 @@
         "reasons": [
           "Price above 20-day moving average ↑",
           "Short-term trend above long-term (bullish cross) ↑",
-          "RSI 45.8 — In neutral range (45–55)",
-          "5-day momentum +0.1% — consolidating sideways →",
-          "1-month return +0.1% — range-bound"
+          "RSI 53.1 — In neutral range (45–55)",
+          "5-day momentum +0.7% — consolidating sideways →",
+          "1-month return +1.1% — range-bound"
         ]
       }
     },
@@ -820,15 +817,15 @@
       "symbol": "QQQM",
       "name": "Invesco Nasdaq 100",
       "type": "Growth",
-      "price_usd": 265.27,
-      "change_1d": -1.58,
-      "change_1w": -2.06,
-      "change_1m": -0.59,
+      "price_usd": 266.86,
+      "change_1d": 0.6,
+      "change_1w": -3.26,
+      "change_1m": -1.24,
       "high_3m": 312.76,
       "low_3m": 251.23,
       "week52_high": 314.115,
       "week52_low": 228.75,
-      "rsi": 45.3,
+      "rsi": 47.7,
       "div_yield": 49.0,
       "last_div": null,
       "outlook": {
@@ -842,9 +839,9 @@
         "reasons": [
           "Price below 20-day moving average ↓",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 45.3 — In neutral range (45–55)",
-          "5-day momentum -2.1% — short-term selling pressure ↓",
-          "1-month return -0.6% — range-bound"
+          "RSI 47.7 — In neutral range (45–55)",
+          "5-day momentum -3.3% — short-term selling pressure ↓",
+          "1-month return -1.2% — range-bound"
         ]
       }
     }
