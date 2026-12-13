@@ -1,84 +1,84 @@
 {
-  "updated_at": "2026-12-12T19:59:28Z",
+  "updated_at": "2026-12-13T08:29:10Z",
   "crypto": {
     "fear_greed": {
       "value": 7,
       "label": "Extreme Fear",
-      "previous_value": 5,
+      "previous_value": 7,
       "previous_label": "Extreme Fear"
     },
     "prices": [
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price_usd": 47782,
-        "change_24h": 2.49,
-        "market_cap": 961637136612,
-        "volume_24h": 18959013680
+        "price_usd": 48410,
+        "change_24h": 1.95,
+        "market_cap": 974429784887,
+        "volume_24h": 16859961961
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price_usd": 1463.7,
-        "change_24h": 1.54,
-        "market_cap": 179008631409,
-        "volume_24h": 5104458542
+        "price_usd": 1487.27,
+        "change_24h": 1.85,
+        "market_cap": 181951151956,
+        "volume_24h": 5452346722
       },
       {
         "symbol": "BNB",
         "name": "BNB",
-        "price_usd": 450.28,
-        "change_24h": 1.63,
-        "market_cap": 59216611525,
-        "volume_24h": 396890263
+        "price_usd": 455.53,
+        "change_24h": 1.44,
+        "market_cap": 59917071291,
+        "volume_24h": 338938303
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price_usd": 0.781383,
-        "change_24h": 1.83,
-        "market_cap": 49812060058,
-        "volume_24h": 873001520
+        "price_usd": 0.790796,
+        "change_24h": 1.47,
+        "market_cap": 50418459550,
+        "volume_24h": 705537529
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price_usd": 57.65,
-        "change_24h": 2.69,
-        "market_cap": 34255031642,
-        "volume_24h": 2297844757
+        "price_usd": 57.99,
+        "change_24h": 0.27,
+        "market_cap": 34472967004,
+        "volume_24h": 1711295129
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price_usd": 0.0477015,
-        "change_24h": 1.37,
-        "market_cap": 7494789592,
-        "volume_24h": 268172788
+        "price_usd": 0.04891755,
+        "change_24h": 2.43,
+        "market_cap": 7689214644,
+        "volume_24h": 272149906
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price_usd": 7.18,
-        "change_24h": 0.39,
-        "market_cap": 5503059767,
-        "volume_24h": 141839337
+        "price_usd": 7.26,
+        "change_24h": -0.11,
+        "market_cap": 5568884759,
+        "volume_24h": 122673846
       },
       {
         "symbol": "ADA",
         "name": "Cardano",
-        "price_usd": 0.124184,
-        "change_24h": -0.49,
-        "market_cap": 4670498155,
-        "volume_24h": 123079550
+        "price_usd": 0.125304,
+        "change_24h": -0.32,
+        "market_cap": 4712829166,
+        "volume_24h": 125532675
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
-        "price_usd": 5.74,
-        "change_24h": 1.59,
-        "market_cap": 2565350107,
-        "volume_24h": 139543420
+        "price_usd": 5.85,
+        "change_24h": -0.03,
+        "market_cap": 2614000069,
+        "volume_24h": 99231555
       }
     ],
     "top_mentioned": [],
@@ -193,6 +193,18 @@
         "color": "green"
       },
       {
+        "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sun, 13 Dec 2026 07:07:00 +0000",
+        "assets": [
+          "SOL"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
         "title": "Here’s what happened in crypto today",
         "source": "Cointelegraph",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -235,16 +247,6 @@
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
-      },
-      {
-        "title": "US lawmaker moves to block CFTC’s prediction market framework",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 11 Dec 2026 21:52:25 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
       }
     ],
     "news_sentiment": {
@@ -254,51 +256,51 @@
     },
     "polymarket": [
       {
+        "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+        "volume_24h": 136239,
+        "yes_price": 0.09,
+        "category": "crypto"
+      },
+      {
         "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
-        "volume_24h": 115274,
+        "volume_24h": 100621,
         "yes_price": 0.14,
         "category": "crypto"
       },
       {
-        "title": "Will Bitcoin dip to $44,000 December 7-13?",
-        "volume_24h": 112801,
+        "title": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
+        "volume_24h": 94084,
+        "yes_price": 0.48,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Bitcoin dip to $46,000 December 7-13?",
+        "volume_24h": 85911,
+        "yes_price": 0.09,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Anthropic (ANT) 2027 revenue be above $100B?",
+        "volume_24h": 67723,
+        "yes_price": 0.89,
+        "category": "crypto"
+      },
+      {
+        "title": "Will the price of Bitcoin be above $48,000 on December 13?",
+        "volume_24h": 67528,
+        "yes_price": 0.74,
+        "category": "crypto"
+      },
+      {
+        "title": "Will the price of Bitcoin be above $50,000 on December 13?",
+        "volume_24h": 67417,
         "yes_price": 0.03,
         "category": "crypto"
       },
       {
-        "title": "Will the price of Ethereum be above $1,500 on December 13?",
-        "volume_24h": 112671,
-        "yes_price": 0.13,
-        "category": "crypto"
-      },
-      {
-        "title": "Predict.fun FDV above $1B one day after launch?",
-        "volume_24h": 109164,
-        "yes_price": 0.04,
-        "category": "crypto"
-      },
-      {
-        "title": "Will Ethereum reach $1,500 December 7-13?",
-        "volume_24h": 85965,
-        "yes_price": 0.35,
-        "category": "crypto"
-      },
-      {
-        "title": "Predict.fun FDV above $800M one day after launch?",
-        "volume_24h": 85801,
-        "yes_price": 0.88,
-        "category": "crypto"
-      },
-      {
-        "title": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
-        "volume_24h": 82013,
-        "yes_price": 0.6,
-        "category": "crypto"
-      },
-      {
-        "title": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-        "volume_24h": 78537,
-        "yes_price": 0.69,
+        "title": "Will the average Ornn H100 rental price in March 2027 be above $2.40?",
+        "volume_24h": 67256,
+        "yes_price": 0.76,
         "category": "crypto"
       }
     ],
@@ -317,66 +319,66 @@
     },
     "fourchain": {
       "thread_count": 201,
-      "active_threads": 146,
+      "active_threads": 153,
       "mentions": {
-        "BTC": 27,
-        "ETH": 15,
-        "XRP": 6
+        "BTC": 21,
+        "ETH": 10,
+        "XRP": 5
       },
-      "bullish_hits": 74,
-      "bearish_hits": 68,
-      "bullish_pct": 52,
+      "bullish_hits": 76,
+      "bearish_hits": 65,
+      "bullish_pct": 54,
       "top_coin": "BTC"
     },
     "cg_trending": [
       {
-        "symbol": "PONS",
-        "name": "Pons",
-        "rank": 227,
+        "symbol": "PENGU",
+        "name": "Pudgy Penguins",
+        "rank": 138,
         "score": 0,
-        "change_24h": 29.82
+        "change_24h": 1.7
       },
       {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "rank": 25,
         "score": 1,
-        "change_24h": 2.48
+        "change_24h": 10.86
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "rank": 23,
+        "score": 2,
+        "change_24h": -1.14
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "rank": 10,
-        "score": 2,
-        "change_24h": 1.01
-      },
-      {
-        "symbol": "XRP",
-        "name": "XRP",
-        "rank": 6,
         "score": 3,
-        "change_24h": 1.78
+        "change_24h": 2.17
       },
       {
-        "symbol": "ETH",
-        "name": "Ethereum",
-        "rank": 2,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
         "score": 4,
-        "change_24h": 1.55
+        "change_24h": 1.96
       },
       {
-        "symbol": "AVAX",
-        "name": "Avalanche",
-        "rank": 29,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "rank": 53,
         "score": 5,
-        "change_24h": 1.43
+        "change_24h": 0.51
       },
       {
-        "symbol": "EVAA",
-        "name": "EVAA Protocol",
-        "rank": 881,
+        "symbol": "PONS",
+        "name": "Pons",
+        "rank": 229,
         "score": 6,
-        "change_24h": 2.39
+        "change_24h": 9.76
       }
     ]
   },
@@ -414,11 +416,6 @@
         "symbol": "TSLA",
         "price_usd": 349.17,
         "change_24h": 0.37
-      },
-      {
-        "symbol": "AAPL",
-        "price_usd": 338.65,
-        "change_24h": -0.81
       },
       {
         "symbol": "MSFT",
@@ -459,36 +456,34 @@
     "top_mentioned": [],
     "news": [
       {
-        "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+        "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-        "published": "Fri, 11 Dec 2026 22:29:18 GMT",
-        "assets": [
-          "NVDA"
-        ],
+        "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+        "published": "Sat, 12 Dec 2026 20:28:14 GMT",
+        "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+        "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-        "published": "Sat, 12 Dec 2026 02:05:02 GMT",
+        "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+        "published": "Sun, 13 Dec 2026 06:00:01 GMT",
         "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
-        "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+        "title": "Auto industry slump gives booming defense sector a hiring boost",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
-        "published": "Sat, 12 Dec 2026 13:01:01 GMT",
+        "url": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+        "published": "Sun, 13 Dec 2026 06:00:01 GMT",
         "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
       },
       {
         "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
@@ -501,6 +496,16 @@
         "color": "green"
       },
       {
+        "title": "Trump signs funding bill to avoid government shutdown",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+        "published": "Sat, 12 Dec 2026 22:01:53 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
         "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
         "source": "CNBC",
         "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
@@ -511,31 +516,25 @@
         "color": "yellow"
       },
       {
-        "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+        "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
-        "published": "Sat, 12 Dec 2026 12:00:01 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-        "published": "Sat, 12 Dec 2026 16:28:45 GMT",
-        "assets": [],
+        "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+        "published": "Fri, 11 Dec 2026 22:29:18 GMT",
+        "assets": [
+          "NVDA"
+        ],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+        "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-        "published": "Sat, 12 Dec 2026 16:00:01 GMT",
-        "assets": [],
+        "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+        "published": "Sat, 12 Dec 2026 13:00:01 GMT",
+        "assets": [
+          "AMZN"
+        ],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
@@ -561,6 +560,36 @@
         "color": "yellow"
       },
       {
+        "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+        "published": "Sat, 12 Dec 2026 23:00:00 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+        "published": "Sat, 12 Dec 2026 22:45:00 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+        "published": "Sat, 12 Dec 2026 22:30:00 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
         "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
         "source": "MarketWatch",
         "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
@@ -579,90 +608,60 @@
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
-      },
-      {
-        "title": "These investors didn’t blink when their retirement accounts fell 30%",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
-        "published": "Sat, 12 Dec 2026 18:41:00 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
-        "published": "Sat, 12 Dec 2026 18:28:00 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
-        "published": "Sat, 12 Dec 2026 17:57:00 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": -0.044,
+      "score": 0.022,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
         "title": "Iran full airspace closure by December 15, 2026?",
-        "volume_24h": 328118,
-        "yes_price": 0.49,
-        "category": "finance"
-      },
-      {
-        "title": "Iran full airspace closure by December 31?",
-        "volume_24h": 227878,
-        "yes_price": 0.52,
+        "volume_24h": 385454,
+        "yes_price": 0.31,
         "category": "finance"
       },
       {
         "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-        "volume_24h": 217152,
+        "volume_24h": 223990,
         "yes_price": 0.74,
         "category": "finance"
       },
       {
         "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-        "volume_24h": 162695,
+        "volume_24h": 171807,
         "yes_price": 0.23,
         "category": "finance"
       },
       {
-        "title": "Russia x Ukraine ceasefire by December 31, 2026?",
-        "volume_24h": 120046,
-        "yes_price": 0.04,
-        "category": "finance"
-      },
-      {
-        "title": "Will David Lisnard win the 2027 French presidential election?",
-        "volume_24h": 104079,
+        "title": "Iran full airspace closure by December 31?",
+        "volume_24h": 166307,
         "yes_price": 0.34,
         "category": "finance"
       },
       {
-        "title": "US announces end of Iranian blockade by December 31, 2026?",
-        "volume_24h": 98157,
-        "yes_price": 0.05,
+        "title": "Will Raphaël Glucksmann win the 2027 French presidential election?",
+        "volume_24h": 132407,
+        "yes_price": 0.03,
         "category": "finance"
       },
       {
-        "title": "Will Dominique de Villepin win the 2027 French presidential election?",
-        "volume_24h": 87922,
-        "yes_price": 0.02,
+        "title": "Will David Lisnard win the 2027 French presidential election?",
+        "volume_24h": 114757,
+        "yes_price": 0.36,
+        "category": "finance"
+      },
+      {
+        "title": "Russia x Ukraine ceasefire by December 31, 2026?",
+        "volume_24h": 92053,
+        "yes_price": 0.03,
+        "category": "finance"
+      },
+      {
+        "title": "US x Iran Effective Ceasefire by November 30?",
+        "volume_24h": 74848,
+        "yes_price": 0.89,
         "category": "finance"
       }
     ],
@@ -677,7 +676,7 @@
     },
     "news_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: 3 bullish vs 4 bearish signals detected across stock/finance news data."
+      "summary": "Mixed: 4 bullish vs 4 bearish signals detected across stock/finance news data."
     }
   },
   "portfolio": [
