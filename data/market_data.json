@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T00:04:28Z",
+  "updated_at": "2026-12-14T14:46:54Z",
   "crypto": {
     "fear_greed": {
       "value": 6,
@@ -11,128 +11,115 @@
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price_usd": 47592,
-        "change_24h": -0.04,
-        "market_cap": 957580861749,
-        "volume_24h": 16844173864
+        "price_usd": 46742,
+        "change_24h": -2.4,
+        "market_cap": 940653358784,
+        "volume_24h": 19366096105
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price_usd": 1469.57,
-        "change_24h": 0.8,
-        "market_cap": 179695032350,
-        "volume_24h": 7229119659
+        "price_usd": 1453.96,
+        "change_24h": -1.79,
+        "market_cap": 177823589347,
+        "volume_24h": 7325568558
       },
       {
         "symbol": "BNB",
         "name": "BNB",
-        "price_usd": 448.92,
-        "change_24h": -0.2,
-        "market_cap": 59033040569,
-        "volume_24h": 330673860
+        "price_usd": 446.16,
+        "change_24h": -0.98,
+        "market_cap": 58674414917,
+        "volume_24h": 408976682
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price_usd": 0.785561,
-        "change_24h": 1.06,
-        "market_cap": 50070603889,
-        "volume_24h": 680066674
+        "price_usd": 0.773992,
+        "change_24h": -1.3,
+        "market_cap": 49339365080,
+        "volume_24h": 820429619
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price_usd": 57.46,
-        "change_24h": 0.66,
-        "market_cap": 34143865957,
-        "volume_24h": 1654435323
+        "price_usd": 57.37,
+        "change_24h": -0.23,
+        "market_cap": 34096933302,
+        "volume_24h": 1747163623
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price_usd": 0.04789189,
-        "change_24h": 0.72,
-        "market_cap": 7525977812,
-        "volume_24h": 309752887
+        "price_usd": 0.04747081,
+        "change_24h": -0.89,
+        "market_cap": 7460102798,
+        "volume_24h": 321166509
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price_usd": 7.21,
-        "change_24h": 1.18,
-        "market_cap": 5528837496,
-        "volume_24h": 92809233
+        "price_usd": 7.22,
+        "change_24h": -0.13,
+        "market_cap": 5536669255,
+        "volume_24h": 114233852
       },
       {
         "symbol": "ADA",
         "name": "Cardano",
-        "price_usd": 0.123604,
-        "change_24h": 0.23,
-        "market_cap": 4647816616,
-        "volume_24h": 106879960
+        "price_usd": 0.123607,
+        "change_24h": -0.22,
+        "market_cap": 4648030619,
+        "volume_24h": 137460942
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
-        "price_usd": 5.74,
-        "change_24h": 0.48,
-        "market_cap": 2566652605,
-        "volume_24h": 84407593
+        "price_usd": 5.72,
+        "change_24h": -1.5,
+        "market_cap": 2558600316,
+        "volume_24h": 93720670
       }
     ],
     "top_mentioned": [],
     "news": [
       {
-        "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+        "title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
         "source": "CoinDesk",
-        "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
-        "published": "Sun, 13 Dec 2026 19:30:00 +0000",
+        "url": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
+        "published": "Mon, 14 Dec 2026 14:00:00 +0000",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
+        "title": "The bond market is trying to tell us something. Risk assets may not like it",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
+        "published": "Mon, 14 Dec 2026 12:15:00 +0000",
+        "assets": [
+          "ETH"
+        ],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
+        "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
+        "published": "Mon, 14 Dec 2026 12:14:44 +0000",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+        "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
         "source": "CoinDesk",
-        "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-        "published": "Sun, 13 Dec 2026 17:56:09 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
-        "published": "Sun, 13 Dec 2026 17:32:11 +0000",
-        "assets": [
-          "BTC"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
-        "published": "Sun, 13 Dec 2026 15:31:17 +0000",
-        "assets": [
-          "BTC",
-          "LINK"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-        "published": "Sun, 13 Dec 2026 15:29:42 +0000",
+        "url": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
+        "published": "Mon, 14 Dec 2026 10:54:44 +0000",
         "assets": [
           "ETH"
         ],
@@ -141,10 +128,56 @@
         "color": "yellow"
       },
       {
-        "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+        "title": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
         "source": "CoinDesk",
-        "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-        "published": "Sat, 12 Dec 2026 18:55:27 +0000",
+        "url": "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead",
+        "published": "Mon, 14 Dec 2026 10:16:02 +0000",
+        "assets": [
+          "ETH"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Live updates: Bitcoin back on defense after snapping 9-week losing streak",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+        "published": "Mon, 14 Dec 2026 10:09:04 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
+        "published": "Mon, 14 Dec 2026 09:14:58 +0000",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
+        "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
+        "published": "Mon, 14 Dec 2026 07:54:15 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
+        "published": "Mon, 14 Dec 2026 06:29:54 +0000",
         "assets": [
           "BTC"
         ],
@@ -153,10 +186,10 @@
         "color": "red"
       },
       {
-        "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+        "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
         "source": "CoinDesk",
-        "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
-        "published": "Sat, 12 Dec 2026 17:43:48 +0000",
+        "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
+        "published": "Mon, 14 Dec 2026 05:16:13 +0000",
         "assets": [
           "BTC"
         ],
@@ -165,150 +198,116 @@
         "color": "yellow"
       },
       {
-        "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
-        "published": "Sat, 12 Dec 2026 17:16:39 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
-        "published": "Sat, 12 Dec 2026 16:55:48 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "A 'Darwinian market' is coming, and Fed is the reason",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
-        "published": "Sat, 12 Dec 2026 15:00:00 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+        "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
         "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Sun, 13 Dec 2026 23:16:27 +0000",
+        "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Mon, 14 Dec 2026 13:22:54 +0000",
         "assets": [
           "BTC"
         ],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
       },
       {
-        "title": "Here’s what happened in crypto today",
+        "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
         "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Sun, 13 Dec 2026 14:25:00 +0000",
+        "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Mon, 14 Dec 2026 13:00:03 +0000",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+        "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
         "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Sun, 13 Dec 2026 12:15:00 +0000",
-        "assets": [
-          "LINK"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Sun, 13 Dec 2026 10:11:00 +0000",
+        "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Mon, 14 Dec 2026 11:49:54 +0000",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+        "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
         "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Sun, 13 Dec 2026 07:07:00 +0000",
-        "assets": [
-          "SOL"
-        ],
+        "url": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Mon, 14 Dec 2026 10:50:07 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Mon, 14 Dec 2026 10:25:49 +0000",
+        "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": -0.133,
+      "score": -0.2,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
-        "title": "Will Bitcoin dip to $46,000 December 7-13?",
-        "volume_24h": 150900,
-        "yes_price": 0.04,
+        "title": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+        "volume_24h": 76296,
+        "yes_price": 0.76,
         "category": "crypto"
       },
       {
-        "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-        "volume_24h": 88471,
-        "yes_price": 0.1,
+        "title": "Will the price of Bitcoin be above $46,000 on December 14?",
+        "volume_24h": 64611,
+        "yes_price": 0.85,
         "category": "crypto"
       },
       {
-        "title": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
-        "volume_24h": 68579,
-        "yes_price": 0.41,
+        "title": "Will the average Ornn B300 rental price in January 2027 be above $12.50?",
+        "volume_24h": 62575,
+        "yes_price": 0.12,
         "category": "crypto"
       },
       {
-        "title": "Will Anthropic (ANT) 2027 revenue be above $100B?",
-        "volume_24h": 66617,
-        "yes_price": 0.89,
+        "title": "Ethereum Up or Down on December 14?",
+        "volume_24h": 60867,
+        "yes_price": 0.23,
         "category": "crypto"
       },
       {
-        "title": "Will the average Ornn B200 rental price in January 2027 be above $8.50?",
-        "volume_24h": 65276,
-        "yes_price": 0.52,
+        "title": "Will the average Ornn H100 rental price in March 2027 be above $2.80?",
+        "volume_24h": 58656,
+        "yes_price": 0.56,
         "category": "crypto"
       },
       {
-        "title": "Will the average Ornn B300 rental price in February 2027 be above $12.00?",
-        "volume_24h": 60419,
-        "yes_price": 0.26,
+        "title": "Will Bitcoin dip to $30,000 by December 31, 2026?",
+        "volume_24h": 55110,
+        "yes_price": 0.05,
         "category": "crypto"
       },
       {
-        "title": "Will Ethereum reach $1,500 December 7-13?",
-        "volume_24h": 57049,
-        "yes_price": 0.15,
+        "title": "Will the price of Ethereum be above $1,500 on December 14?",
+        "volume_24h": 54257,
+        "yes_price": 0.05,
         "category": "crypto"
       },
       {
-        "title": "Will Bitcoin dip to $46,000 on December 13?",
-        "volume_24h": 56706,
-        "yes_price": 0.04,
+        "title": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
+        "volume_24h": 54073,
+        "yes_price": 0.47,
         "category": "crypto"
       }
     ],
     "polymarket_summary": {
-      "outlook": "Mixed",
-      "summary": "Mixed: 0 bullish vs 0 bearish signals detected across crypto prediction markets data."
+      "outlook": "Bearish",
+      "summary": "Bearish: 0 bullish vs 1 bearish signals detected across crypto prediction markets data."
     },
     "reddit": [],
     "reddit_summary": {
@@ -317,216 +316,198 @@
     },
     "news_summary": {
       "outlook": "Bearish",
-      "summary": "Bearish: 0 bullish vs 2 bearish signals detected across crypto news data."
+      "summary": "Bearish: 0 bullish vs 4 bearish signals detected across crypto news data."
     },
     "fourchain": {
       "thread_count": 201,
-      "active_threads": 154,
+      "active_threads": 153,
       "mentions": {
-        "BTC": 17,
-        "XRP": 6,
-        "ETH": 5
+        "BTC": 19,
+        "ETH": 6,
+        "XRP": 6
       },
-      "bullish_hits": 76,
-      "bearish_hits": 52,
-      "bullish_pct": 59,
+      "bullish_hits": 70,
+      "bearish_hits": 41,
+      "bullish_pct": 63,
       "top_coin": "BTC"
     },
     "cg_trending": [
       {
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "rank": 84,
+        "score": 0,
+        "change_24h": -5.93
+      },
+      {
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "score": 0,
-        "change_24h": -0.02
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "rank": 11,
         "score": 1,
-        "change_24h": 1.08
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "rank": 23,
-        "score": 2,
-        "change_24h": 1.55
-      },
-      {
-        "symbol": "PONS",
-        "name": "Pons",
-        "rank": 229,
-        "score": 3,
-        "change_24h": -2.55
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "rank": 80,
-        "score": 4,
-        "change_24h": 7.82
+        "change_24h": -2.08
       },
       {
         "symbol": "SOL",
         "name": "Solana",
         "rank": 7,
-        "score": 5,
-        "change_24h": 0.64
+        "score": 2,
+        "change_24h": 0.0
+      },
+      {
+        "symbol": "PENGU",
+        "name": "Pudgy Penguins",
+        "rank": 141,
+        "score": 3,
+        "change_24h": -0.53
+      },
+      {
+        "symbol": "WLFI",
+        "name": "World Liberty Financial",
+        "rank": 152,
+        "score": 4,
+        "change_24h": 2.88
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "rank": 10,
+        "score": 5,
+        "change_24h": 1.22
+      },
+      {
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "rank": 42,
         "score": 6,
-        "change_24h": 3.7
+        "change_24h": 5.86
       }
     ]
   },
   "stocks": {
     "indices": {
       "sp500": {
-        "value": 7066.17,
-        "change_24h": 0.28
+        "value": 7120.44,
+        "change_24h": 0.77
       },
       "nasdaq": {
-        "value": 23587.96,
-        "change_24h": 1.09
+        "value": 23883.66,
+        "change_24h": 1.25
       },
       "dow": {
-        "value": 48993.88,
-        "change_24h": -0.31
+        "value": 49053.16,
+        "change_24h": 0.12
       },
       "vix": {
-        "value": 23.25,
-        "change_24h": -11.36
+        "value": 23.01,
+        "change_24h": -1.03
       }
     },
     "market_mood": {
-      "score": 0.383,
+      "score": 0.319,
       "label": "Bullish",
       "color": "green"
     },
     "prices": [
       {
         "symbol": "NVDA",
-        "price_usd": 127.53,
-        "change_24h": 1.56
+        "price_usd": 129.12,
+        "change_24h": 1.24
       },
       {
         "symbol": "TSLA",
-        "price_usd": 349.17,
-        "change_24h": 0.37
+        "price_usd": 368.11,
+        "change_24h": 5.42
       },
       {
         "symbol": "AAPL",
-        "price_usd": 338.65,
-        "change_24h": -0.81
+        "price_usd": 338.59,
+        "change_24h": -0.02
       },
       {
         "symbol": "MSFT",
-        "price_usd": 439.91,
-        "change_24h": -0.38
+        "price_usd": 442.23,
+        "change_24h": 0.53
       },
       {
         "symbol": "GOOGL",
-        "price_usd": 268.85,
-        "change_24h": -1.15
+        "price_usd": 274.02,
+        "change_24h": 1.92
       },
       {
         "symbol": "AMZN",
-        "price_usd": 252.39,
-        "change_24h": 1.0
+        "price_usd": 254.63,
+        "change_24h": 0.89
       },
       {
         "symbol": "META",
-        "price_usd": 687.34,
-        "change_24h": 5.85
+        "price_usd": 687.77,
+        "change_24h": 0.06
       },
       {
         "symbol": "AMD",
-        "price_usd": 420.28,
-        "change_24h": 3.15
+        "price_usd": 433.92,
+        "change_24h": 3.25
       },
       {
         "symbol": "PLTR",
-        "price_usd": 179.83,
-        "change_24h": -0.57
+        "price_usd": 181.79,
+        "change_24h": 1.09
       },
       {
         "symbol": "COIN",
-        "price_usd": 97.53,
-        "change_24h": -3.04
+        "price_usd": 98.68,
+        "change_24h": 1.18
       }
     ],
     "top_mentioned": [],
     "news": [
       {
-        "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+        "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
-        "published": "Sun, 13 Dec 2026 23:00:01 GMT",
+        "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+        "published": "Mon, 14 Dec 2026 14:21:00 GMT",
         "assets": [],
         "sentiment": "Bullish",
         "score": 1.0,
         "color": "green"
       },
       {
-        "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+        "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-        "published": "Sun, 13 Dec 2026 22:47:31 GMT",
+        "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+        "published": "Mon, 14 Dec 2026 04:25:20 GMT",
         "assets": [],
         "sentiment": "Bullish",
         "score": 1.0,
         "color": "green"
       },
       {
-        "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+        "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
-        "published": "Sun, 13 Dec 2026 23:00:01 GMT",
+        "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+        "published": "Mon, 14 Dec 2026 13:08:19 GMT",
+        "assets": [
+          "META"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+        "published": "Mon, 14 Dec 2026 14:35:08 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+        "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
-        "published": "Sun, 13 Dec 2026 17:39:45 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-        "published": "Sun, 13 Dec 2026 15:46:31 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-        "published": "Sat, 12 Dec 2026 20:28:14 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
-        "published": "Sun, 13 Dec 2026 14:50:37 GMT",
+        "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+        "published": "Mon, 14 Dec 2026 08:57:27 GMT",
         "assets": [
           "MSFT"
         ],
@@ -535,144 +516,169 @@
         "color": "yellow"
       },
       {
-        "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+        "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-        "published": "Sun, 13 Dec 2026 21:13:06 GMT",
+        "url": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
+        "published": "Mon, 14 Dec 2026 13:14:07 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
+        "title": "Should you add gold to your portfolio in 2027?",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
-        "published": "Sun, 13 Dec 2026 15:00:07 GMT",
+        "url": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+        "published": "Mon, 14 Dec 2026 14:01:20 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+        "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-        "published": "Fri, 11 Dec 2026 21:41:41 GMT",
+        "url": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+        "published": "Mon, 14 Dec 2026 10:45:51 GMT",
         "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
       },
       {
-        "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-        "published": "Sun, 13 Dec 2026 18:15:00 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-        "published": "Sun, 13 Dec 2026 18:00:00 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-        "published": "Sun, 13 Dec 2026 17:30:00 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-        "published": "Sun, 13 Dec 2026 17:00:00 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-        "published": "Sun, 13 Dec 2026 16:25:00 GMT",
+        "title": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+        "published": "Mon, 14 Dec 2026 11:57:02 GMT",
         "assets": [],
         "sentiment": "Bullish",
         "score": 1.0,
         "color": "green"
+      },
+      {
+        "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+        "published": "Mon, 14 Dec 2026 14:40:55 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
+        "published": "Mon, 14 Dec 2026 14:38:00 GMT",
+        "assets": [
+          "AAPL",
+          "QQQ"
+        ],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
+        "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
+        "published": "Mon, 14 Dec 2026 13:42:00 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks.",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories",
+        "published": "Mon, 14 Dec 2026 13:11:00 GMT",
+        "assets": [
+          "SPY"
+        ],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
+      {
+        "title": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
+        "published": "Mon, 14 Dec 2026 12:15:00 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
+        "published": "Mon, 14 Dec 2026 12:07:00 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": 0.2,
+      "score": 0.133,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
-        "title": "Will the Iranian regime fall by June 30, 2027?",
-        "volume_24h": 278977,
-        "yes_price": 0.1,
-        "category": "finance"
-      },
-      {
-        "title": "Iran full airspace closure by December 15, 2026?",
-        "volume_24h": 245112,
-        "yes_price": 0.21,
-        "category": "finance"
-      },
-      {
-        "title": "Will David Lisnard win the 2027 French presidential election?",
-        "volume_24h": 127595,
-        "yes_price": 0.36,
-        "category": "finance"
-      },
-      {
-        "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-        "volume_24h": 116406,
-        "yes_price": 0.78,
-        "category": "finance"
-      },
-      {
-        "title": "Iran full airspace closure by December 31?",
-        "volume_24h": 105815,
-        "yes_price": 0.21,
-        "category": "finance"
-      },
-      {
         "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-        "volume_24h": 94456,
+        "volume_24h": 167454,
         "yes_price": 0.2,
         "category": "finance"
       },
       {
-        "title": "Will Raphaël Glucksmann win the 2027 French presidential election?",
-        "volume_24h": 78574,
-        "yes_price": 0.03,
+        "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+        "volume_24h": 155549,
+        "yes_price": 0.8,
         "category": "finance"
       },
       {
-        "title": "Will Marine Le Pen win the 2027 French presidential election?",
-        "volume_24h": 75767,
-        "yes_price": 0.42,
+        "title": "Israel x Iran ceasefire continues through December 31?",
+        "volume_24h": 146047,
+        "yes_price": 0.91,
+        "category": "finance"
+      },
+      {
+        "title": "Will David Lisnard win the 2027 French presidential election?",
+        "volume_24h": 98588,
+        "yes_price": 0.36,
+        "category": "finance"
+      },
+      {
+        "title": "Iran full airspace closure by December 15, 2026?",
+        "volume_24h": 84152,
+        "yes_price": 0.27,
+        "category": "finance"
+      },
+      {
+        "title": "Will Raphaël Glucksmann win the 2027 French presidential election?",
+        "volume_24h": 75027,
+        "yes_price": 0.04,
+        "category": "finance"
+      },
+      {
+        "title": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
+        "volume_24h": 67189,
+        "yes_price": 0.85,
+        "category": "finance"
+      },
+      {
+        "title": "US x Iran effective ceasefire continues through December 15, 2026?",
+        "volume_24h": 61657,
+        "yes_price": 0.76,
         "category": "finance"
       }
     ],
     "polymarket_summary": {
-      "outlook": "Bearish",
-      "summary": "Bearish: 0 bullish vs 1 bearish signals detected across finance prediction markets data."
+      "outlook": "Mixed",
+      "summary": "Mixed: 0 bullish vs 0 bearish signals detected across finance prediction markets data."
     },
     "reddit": [],
     "reddit_summary": {
@@ -680,8 +686,8 @@
       "summary": "Mixed: 0 bullish vs 0 bearish signals detected across stock Reddit discussion data."
     },
     "news_summary": {
-      "outlook": "Bullish",
-      "summary": "Bullish: 3 bullish vs 0 bearish signals detected across stock/finance news data."
+      "outlook": "Mixed",
+      "summary": "Mixed: 2 bullish vs 2 bearish signals detected across stock/finance news data."
     }
   },
   "portfolio": [
@@ -689,31 +695,31 @@
       "symbol": "BKHY",
       "name": "BlackRock High Yield Bond",
       "type": "Bond Income",
-      "price_usd": 44.99,
-      "change_1d": 0.11,
-      "change_1w": -0.3,
-      "change_1m": -1.18,
+      "price_usd": 44.94,
+      "change_1d": -0.11,
+      "change_1w": -0.21,
+      "change_1m": -0.85,
       "high_3m": 46.19,
       "low_3m": 44.91,
       "week52_high": 48.53,
       "week52_low": 44.9,
-      "rsi": 54.8,
+      "rsi": 43.5,
       "div_yield": 7.62,
       "last_div": null,
       "outlook": {
-        "label": "Mild Bearish",
+        "label": "Bearish",
         "color": "red",
-        "score": -2,
+        "score": -3,
         "bull_count": 0,
-        "bear_count": 2,
+        "bear_count": 3,
         "total": 5,
-        "confidence": "Low",
+        "confidence": "Medium",
         "reasons": [
           "Price below 20-day moving average ↓",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 54.8 — In neutral range (45–55)",
-          "5-day momentum -0.3% — consolidating sideways →",
-          "1-month return -1.2% — range-bound"
+          "RSI 43.5 — Below neutral, mild downward pressure ↓",
+          "5-day momentum -0.2% — consolidating sideways →",
+          "1-month return -0.9% — range-bound"
         ]
       }
     },
@@ -721,31 +727,31 @@
       "symbol": "XYLD",
       "name": "Global X S&P 500 Covered Call",
       "type": "Covered Call Income",
-      "price_usd": 38.78,
-      "change_1d": 0.47,
-      "change_1w": -0.59,
-      "change_1m": -5.46,
+      "price_usd": 38.99,
+      "change_1d": 0.55,
+      "change_1w": 0.13,
+      "change_1m": -4.71,
       "high_3m": 41.27,
       "low_3m": 37.52,
       "week52_high": 42.0,
       "week52_low": 37.68,
-      "rsi": 73.0,
+      "rsi": 61.7,
       "div_yield": 6.56,
       "last_div": null,
       "outlook": {
-        "label": "Bearish",
-        "color": "red",
-        "score": -5,
-        "bull_count": 0,
-        "bear_count": 5,
-        "total": 6,
-        "confidence": "High",
+        "label": "Neutral",
+        "color": "yellow",
+        "score": 0,
+        "bull_count": 2,
+        "bear_count": 2,
+        "total": 5,
+        "confidence": "Low",
         "reasons": [
-          "Price below 20-day moving average ↓",
+          "Price above 20-day moving average ↑",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 73.0 — Overbought zone, historically signals a pullback ↓",
-          "5-day momentum -0.6% — consolidating sideways →",
-          "1-month return -5.5% — sustained downtrend ↓"
+          "RSI 61.7 — Above neutral, mild upward momentum ↑",
+          "5-day momentum +0.1% — consolidating sideways →",
+          "1-month return -4.7% — sustained downtrend ↓"
         ]
       }
     },
@@ -753,31 +759,31 @@
       "symbol": "JEPQ",
       "name": "JPMorgan Nasdaq Equity Premium",
       "type": "Equity Income",
-      "price_usd": 52.86,
-      "change_1d": 1.24,
-      "change_1w": -1.62,
-      "change_1m": -6.05,
+      "price_usd": 53.52,
+      "change_1d": 1.25,
+      "change_1w": 0.94,
+      "change_1m": -4.62,
       "high_3m": 59.98,
       "low_3m": 50.24,
       "week52_high": 61.72,
       "week52_low": 50.525,
-      "rsi": 60.7,
+      "rsi": 50.6,
       "div_yield": 12.73,
       "last_div": null,
       "outlook": {
-        "label": "Bearish",
+        "label": "Mild Bearish",
         "color": "red",
-        "score": -3,
+        "score": -1,
         "bull_count": 1,
-        "bear_count": 4,
+        "bear_count": 2,
         "total": 5,
-        "confidence": "High",
+        "confidence": "Low",
         "reasons": [
-          "Price below 20-day moving average ↓",
+          "Price above 20-day moving average ↑",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 60.7 — Above neutral, mild upward momentum ↑",
-          "5-day momentum -1.6% — short-term selling pressure ↓",
-          "1-month return -6.0% — sustained downtrend ↓"
+          "RSI 50.6 — In neutral range (45–55)",
+          "5-day momentum +0.9% — consolidating sideways →",
+          "1-month return -4.6% — sustained downtrend ↓"
         ]
       }
     },
@@ -785,15 +791,15 @@
       "symbol": "SCHD",
       "name": "Schwab US Dividend Equity",
       "type": "Dividend Growth",
-      "price_usd": 34.02,
-      "change_1d": -0.96,
-      "change_1w": -3.98,
-      "change_1m": -4.8,
+      "price_usd": 33.9,
+      "change_1d": -0.37,
+      "change_1w": -3.68,
+      "change_1m": -4.92,
       "high_3m": 35.92,
       "low_3m": 32.27,
       "week52_high": 36.38,
       "week52_low": 27.28,
-      "rsi": 54.3,
+      "rsi": 47.0,
       "div_yield": 2.98,
       "last_div": null,
       "outlook": {
@@ -807,9 +813,9 @@
         "reasons": [
           "Price below 20-day moving average ↓",
           "Short-term trend above long-term (bullish cross) ↑",
-          "RSI 54.3 — In neutral range (45–55)",
-          "5-day momentum -4.0% — short-term selling pressure ↓",
-          "1-month return -4.8% — sustained downtrend ↓"
+          "RSI 47.0 — In neutral range (45–55)",
+          "5-day momentum -3.7% — short-term selling pressure ↓",
+          "1-month return -4.9% — sustained downtrend ↓"
         ]
       }
     },
@@ -817,31 +823,31 @@
       "symbol": "QQQM",
       "name": "Invesco Nasdaq 100",
       "type": "Growth",
-      "price_usd": 263.72,
-      "change_1d": 1.23,
-      "change_1w": -2.15,
-      "change_1m": -7.22,
+      "price_usd": 267.42,
+      "change_1d": 1.4,
+      "change_1w": 0.81,
+      "change_1m": -5.64,
       "high_3m": 312.76,
       "low_3m": 251.23,
       "week52_high": 314.115,
       "week52_low": 228.75,
-      "rsi": 59.0,
+      "rsi": 49.5,
       "div_yield": 49.0,
       "last_div": null,
       "outlook": {
         "label": "Bearish",
         "color": "red",
         "score": -3,
-        "bull_count": 1,
-        "bear_count": 4,
+        "bull_count": 0,
+        "bear_count": 3,
         "total": 5,
-        "confidence": "High",
+        "confidence": "Medium",
         "reasons": [
           "Price below 20-day moving average ↓",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 59.0 — Above neutral, mild upward momentum ↑",
-          "5-day momentum -2.2% — short-term selling pressure ↓",
-          "1-month return -7.2% — sustained downtrend ↓"
+          "RSI 49.5 — In neutral range (45–55)",
+          "5-day momentum +0.8% — consolidating sideways →",
+          "1-month return -5.6% — sustained downtrend ↓"
         ]
       }
     }
