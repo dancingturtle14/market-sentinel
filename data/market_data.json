@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:15:52Z",
+  "updated_at": "2026-12-22T18:10:41Z",
   "crypto": {
     "fear_greed": {
       "value": 12,
@@ -11,78 +11,140 @@
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price_usd": 45559,
-        "change_24h": 1.01,
-        "market_cap": 916847628855,
-        "volume_24h": 24293917360
+        "price_usd": 45004,
+        "change_24h": 0.37,
+        "market_cap": 905678394852,
+        "volume_24h": 23174993237
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price_usd": 1476.05,
-        "change_24h": -0.82,
-        "market_cap": 180559181536,
-        "volume_24h": 8357762486
+        "price_usd": 1461.12,
+        "change_24h": -1.26,
+        "market_cap": 178733785216,
+        "volume_24h": 8120861109
       },
       {
         "symbol": "BNB",
         "name": "BNB",
-        "price_usd": 444.67,
-        "change_24h": 0.97,
-        "market_cap": 58478131772,
-        "volume_24h": 336536552
+        "price_usd": 440.07,
+        "change_24h": 0.28,
+        "market_cap": 57872954215,
+        "volume_24h": 334728950
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price_usd": 0.748487,
-        "change_24h": -1.04,
-        "market_cap": 47713497595,
-        "volume_24h": 990789518
+        "price_usd": 0.736013,
+        "change_24h": -1.88,
+        "market_cap": 46918316179,
+        "volume_24h": 1010578674
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price_usd": 57.81,
-        "change_24h": -0.07,
-        "market_cap": 34454883983,
-        "volume_24h": 1966678144
+        "price_usd": 56.96,
+        "change_24h": -0.48,
+        "market_cap": 33946976633,
+        "volume_24h": 2248534241
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price_usd": 0.04796243,
-        "change_24h": 0.38,
-        "market_cap": 7539913345,
-        "volume_24h": 259894988
+        "price_usd": 0.047401,
+        "change_24h": -0.79,
+        "market_cap": 7451653452,
+        "volume_24h": 252615947
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price_usd": 7.66,
-        "change_24h": -0.65,
-        "market_cap": 5956414545,
-        "volume_24h": 116767330
+        "price_usd": 7.48,
+        "change_24h": -2.17,
+        "market_cap": 5822017837,
+        "volume_24h": 113026975
       },
       {
         "symbol": "ADA",
         "name": "Cardano",
-        "price_usd": 0.125767,
-        "change_24h": -0.94,
-        "market_cap": 4730752729,
-        "volume_24h": 196864309
+        "price_usd": 0.122059,
+        "change_24h": -2.88,
+        "market_cap": 4591277672,
+        "volume_24h": 196232459
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
-        "price_usd": 5.71,
-        "change_24h": -1.41,
-        "market_cap": 2552894398,
-        "volume_24h": 99087082
+        "price_usd": 5.54,
+        "change_24h": -3.54,
+        "market_cap": 2477207855,
+        "volume_24h": 108565190
       }
     ],
     "top_mentioned": [],
     "news": [
+      {
+        "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+        "published": "Tue, 22 Dec 2026 16:39:20 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+        "published": "Tue, 22 Dec 2026 16:28:39 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+        "published": "Tue, 22 Dec 2026 13:42:49 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+        "published": "Tue, 22 Dec 2026 12:58:36 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
+        "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+        "published": "Tue, 22 Dec 2026 12:23:21 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+        "published": "Tue, 22 Dec 2026 11:55:12 +0000",
+        "assets": [],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
       {
         "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
         "source": "CoinDesk",
@@ -128,113 +190,22 @@
         "color": "green"
       },
       {
-        "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
-        "published": "Tue, 22 Dec 2026 05:28:05 +0000",
-        "assets": [
-          "ETH"
-        ],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
-        "published": "Tue, 22 Dec 2026 05:21:53 +0000",
-        "assets": [
-          "BTC"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
-        "published": "Mon, 21 Dec 2026 20:52:58 +0000",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
-        "published": "Mon, 21 Dec 2026 20:34:32 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
-        "published": "Mon, 21 Dec 2026 16:45:59 +0000",
-        "assets": [
-          "ETH"
-        ],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
-        "published": "Mon, 21 Dec 2026 13:59:30 +0000",
-        "assets": [
-          "BTC"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Eclipse announces wind-down 2 years after mainnet launch",
+        "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
         "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Tue, 22 Dec 2026 10:53:12 +0000",
-        "assets": [],
+        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 22 Dec 2026 17:15:35 +0000",
+        "assets": [
+          "BTC"
+        ],
         "sentiment": "Bearish",
         "score": -1.0,
         "color": "red"
       },
       {
-        "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+        "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
         "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Tue, 22 Dec 2026 10:14:15 +0000",
-        "assets": [
-          "BTC"
-        ],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Tue, 22 Dec 2026 09:27:56 +0000",
-        "assets": [
-          "BTC",
-          "ETH"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Ondo founder’s mother plans to hire new CEO after court victory",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Tue, 22 Dec 2026 07:55:40 +0000",
+        "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 22 Dec 2026 14:04:58 +0000",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -244,65 +215,87 @@
         "title": "Here’s what happened in crypto today",
         "source": "Cointelegraph",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Tue, 22 Dec 2026 06:00:00 +0000",
+        "published": "Tue, 22 Dec 2026 13:37:09 +0000",
         "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 22 Dec 2026 13:32:19 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 22 Dec 2026 13:00:00 +0000",
+        "assets": [
+          "BTC"
+        ],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": 0.356,
-      "label": "Bullish",
-      "color": "green"
+      "score": 0.089,
+      "label": "Neutral",
+      "color": "yellow"
     },
     "polymarket": [
       {
-        "title": "Will the average Ornn H100 rental price in January 2027 be above $3.20?",
-        "volume_24h": 131724,
-        "yes_price": 0.12,
-        "category": "crypto"
-      },
-      {
-        "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-        "volume_24h": 119213,
-        "yes_price": 0.06,
-        "category": "crypto"
-      },
-      {
         "title": "Will Bitcoin dip to $35,000 in December?",
-        "volume_24h": 101181,
+        "volume_24h": 111404,
         "yes_price": 0.07,
         "category": "crypto"
       },
       {
-        "title": "Will the price of Bitcoin be above $48,000 on December 22?",
-        "volume_24h": 98181,
-        "yes_price": 0.02,
-        "category": "crypto"
-      },
-      {
-        "title": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-        "volume_24h": 96551,
-        "yes_price": 0.45,
+        "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+        "volume_24h": 107333,
+        "yes_price": 0.06,
         "category": "crypto"
       },
       {
         "title": "Will Bitcoin dip to $32,500 in December?",
-        "volume_24h": 75868,
+        "volume_24h": 83621,
         "yes_price": 0.04,
         "category": "crypto"
       },
       {
-        "title": "Will the average Ornn B300 rental price in January 2027 be above $12.50?",
-        "volume_24h": 71966,
-        "yes_price": 0.1,
+        "title": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+        "volume_24h": 77920,
+        "yes_price": 0.53,
         "category": "crypto"
       },
       {
         "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
-        "volume_24h": 68917,
+        "volume_24h": 76333,
         "yes_price": 0.17,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Bitcoin dip to $30,000 by December 31, 2026?",
+        "volume_24h": 70307,
+        "yes_price": 0.02,
+        "category": "crypto"
+      },
+      {
+        "title": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
+        "volume_24h": 53647,
+        "yes_price": 0.56,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Bitcoin reach $50,000 in December?",
+        "volume_24h": 46216,
+        "yes_price": 0.23,
         "category": "crypto"
       }
     ],
@@ -316,167 +309,189 @@
       "summary": "Mixed: 0 bullish vs 0 bearish signals detected across crypto Reddit discussion data."
     },
     "news_summary": {
-      "outlook": "Bullish",
-      "summary": "Bullish: 5 bullish vs 1 bearish signals detected across crypto news data."
+      "outlook": "Mixed",
+      "summary": "Mixed: 3 bullish vs 2 bearish signals detected across crypto news data."
     },
     "fourchain": {
-      "thread_count": 200,
-      "active_threads": 139,
+      "thread_count": 201,
+      "active_threads": 143,
       "mentions": {
-        "BTC": 13,
+        "BTC": 10,
         "XRP": 6,
         "SOL": 1
       },
-      "bullish_hits": 79,
-      "bearish_hits": 42,
-      "bullish_pct": 65,
+      "bullish_hits": 74,
+      "bearish_hits": 44,
+      "bullish_pct": 63,
       "top_coin": "BTC"
     },
     "cg_trending": [
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "rank": 72,
+        "rank": 73,
         "score": 0,
-        "change_24h": -11.5
-      },
-      {
-        "symbol": "SUI",
-        "name": "Sui",
-        "rank": 34,
-        "score": 1,
-        "change_24h": -1.31
-      },
-      {
-        "symbol": "FET",
-        "name": "Artificial Superintelligence Alliance",
-        "rank": 146,
-        "score": 2,
-        "change_24h": 3.85
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "rank": 10,
-        "score": 3,
-        "change_24h": 0.21
-      },
-      {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "score": 4,
-        "change_24h": 1.22
+        "change_24h": -3.01
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
         "rank": 11,
-        "score": 5,
-        "change_24h": -4.18
+        "score": 1,
+        "change_24h": -4.09
       },
       {
-        "symbol": "INIT",
-        "name": "Initia",
-        "rank": 355,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "rank": 40,
+        "score": 2,
+        "change_24h": -2.41
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "score": 3,
+        "change_24h": 0.43
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 101,
+        "score": 4,
+        "change_24h": -0.56
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "rank": 10,
+        "score": 5,
+        "change_24h": -1.02
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "rank": 27,
         "score": 6,
-        "change_24h": -29.99
+        "change_24h": -7.34
       }
     ]
   },
   "stocks": {
     "indices": {
       "sp500": {
-        "value": 7349.16,
-        "change_24h": 0.66
+        "value": 7293.83,
+        "change_24h": -0.75
       },
       "nasdaq": {
-        "value": 25017.28,
-        "change_24h": 0.52
+        "value": 24625.23,
+        "change_24h": -1.57
       },
       "dow": {
-        "value": 49799.83,
-        "change_24h": 0.45
+        "value": 49674.01,
+        "change_24h": -0.25
       },
       "vix": {
-        "value": 17.63,
-        "change_24h": 3.71
+        "value": 17.64,
+        "change_24h": 3.76
       }
     },
     "market_mood": {
-      "score": 0.018,
-      "label": "Neutral",
-      "color": "yellow"
+      "score": -0.509,
+      "label": "Bearish",
+      "color": "red"
     },
     "prices": [
       {
         "symbol": "NVDA",
-        "price_usd": 141.44,
-        "change_24h": 0.16
+        "price_usd": 134.6,
+        "change_24h": -4.83
       },
       {
         "symbol": "TSLA",
-        "price_usd": 391.54,
-        "change_24h": -0.46
+        "price_usd": 389.3,
+        "change_24h": -0.57
       },
       {
         "symbol": "AAPL",
-        "price_usd": 342.01,
-        "change_24h": 1.26
+        "price_usd": 341.3,
+        "change_24h": -0.21
       },
       {
         "symbol": "MSFT",
-        "price_usd": 458.76,
-        "change_24h": 1.46
+        "price_usd": 457.33,
+        "change_24h": -0.31
       },
       {
         "symbol": "GOOGL",
-        "price_usd": 290.16,
-        "change_24h": 2.72
+        "price_usd": 288.22,
+        "change_24h": -0.67
       },
       {
         "symbol": "AMZN",
-        "price_usd": 269.62,
-        "change_24h": 1.98
+        "price_usd": 271.14,
+        "change_24h": 0.56
       },
       {
         "symbol": "META",
-        "price_usd": 722.49,
-        "change_24h": 1.41
+        "price_usd": 734.59,
+        "change_24h": 1.67
       },
       {
         "symbol": "AMD",
-        "price_usd": 504.94,
-        "change_24h": -1.54
+        "price_usd": 466.91,
+        "change_24h": -7.53
       },
       {
         "symbol": "PLTR",
-        "price_usd": 207.04,
-        "change_24h": 1.36
+        "price_usd": 204.74,
+        "change_24h": -1.11
       },
       {
         "symbol": "COIN",
-        "price_usd": 96.83,
-        "change_24h": 3.37
+        "price_usd": 93.11,
+        "change_24h": -3.84
       }
     ],
     "top_mentioned": [],
     "news": [
       {
-        "title": "Chip stocks fall after House passes bill tightening AI export controls",
+        "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-        "published": "Tue, 22 Dec 2026 11:09:38 GMT",
-        "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
+        "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+        "published": "Tue, 22 Dec 2026 18:06:12 GMT",
+        "assets": [
+          "NVDA"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
-        "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+        "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-        "published": "Tue, 22 Dec 2026 04:04:18 GMT",
+        "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+        "published": "Tue, 22 Dec 2026 13:12:44 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+        "published": "Tue, 22 Dec 2026 17:55:44 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+        "published": "Tue, 22 Dec 2026 17:03:30 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -486,135 +501,109 @@
         "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
         "source": "CNBC",
         "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-        "published": "Tue, 22 Dec 2026 09:23:27 GMT",
+        "published": "Tue, 22 Dec 2026 17:22:19 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+        "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-        "published": "Tue, 22 Dec 2026 08:42:47 GMT",
-        "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
-      },
-      {
-        "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
-        "published": "Mon, 21 Dec 2026 23:25:01 GMT",
-        "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
-      },
-      {
-        "title": "Capital One to buy Cars.com for about $993 million",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-        "published": "Mon, 21 Dec 2026 21:05:55 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-        "published": "Mon, 21 Dec 2026 20:09:14 GMT",
-        "assets": [
-          "NVDA"
-        ],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-        "published": "Mon, 21 Dec 2026 21:04:44 GMT",
+        "url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
+        "published": "Tue, 22 Dec 2026 17:30:01 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+        "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-        "published": "Tue, 22 Dec 2026 08:03:00 GMT",
-        "assets": [
-          "GME"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-        "published": "Tue, 22 Dec 2026 03:10:35 GMT",
+        "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+        "published": "Tue, 22 Dec 2026 14:59:50 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+        "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+        "published": "Tue, 22 Dec 2026 17:02:55 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
+        "published": "Tue, 22 Dec 2026 16:46:50 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+        "published": "Tue, 22 Dec 2026 17:45:45 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "What ‘Trump accounts’ can teach children about investing",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
-        "published": "Tue, 22 Dec 2026 11:02:00 GMT",
-        "assets": [
-          "SPY"
-        ],
+        "url": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
+        "published": "Tue, 22 Dec 2026 18:05:00 GMT",
+        "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+        "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
         "source": "MarketWatch",
         "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-        "published": "Tue, 22 Dec 2026 10:57:00 GMT",
+        "published": "Tue, 22 Dec 2026 17:30:00 GMT",
         "assets": [
           "NVDA"
         ],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
-        "title": "Goldman’s economics team got more right than wrong — except the part that mattered most to your wallet",
+        "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
-        "published": "Tue, 22 Dec 2026 10:18:00 GMT",
+        "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+        "published": "Tue, 22 Dec 2026 17:29:00 GMT",
+        "assets": [],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
+      {
+        "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+        "published": "Tue, 22 Dec 2026 17:12:00 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "My friend of 35 years is obsessed with other people’s mortgages and house values. Is it time to end the friendship?",
+        "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-        "published": "Tue, 22 Dec 2026 10:15:00 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
-        "published": "Tue, 22 Dec 2026 10:13:00 GMT",
+        "url": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
+        "published": "Tue, 22 Dec 2026 17:02:00 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -622,57 +611,57 @@
       }
     ],
     "news_sentiment": {
-      "score": -0.133,
+      "score": 0.067,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
         "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-        "volume_24h": 249549,
+        "volume_24h": 264950,
         "yes_price": 0.14,
         "category": "finance"
       },
       {
+        "title": "US x Iran effective ceasefire continues through December 25, 2026?",
+        "volume_24h": 258237,
+        "yes_price": 0.84,
+        "category": "finance"
+      },
+      {
         "title": "Will John McEntee win the 2028 US Presidential Election?",
-        "volume_24h": 151307,
+        "volume_24h": 181021,
         "yes_price": 0.03,
         "category": "finance"
       },
       {
-        "title": "Will Google have the best AI model at the end of December 2026?",
-        "volume_24h": 110957,
-        "yes_price": 0.07,
-        "category": "finance"
-      },
-      {
-        "title": "Will Abdul El-Sayed win the 2028 US Presidential Election?",
-        "volume_24h": 107968,
-        "yes_price": 0.02,
-        "category": "finance"
-      },
-      {
-        "title": "US x Iran effective ceasefire continues through December 22, 2026?",
-        "volume_24h": 88573,
-        "yes_price": 0.97,
-        "category": "finance"
-      },
-      {
-        "title": "Israel x Iran ceasefire continues through December 31?",
-        "volume_24h": 80924,
-        "yes_price": 0.94,
-        "category": "finance"
-      },
-      {
-        "title": "Will Raphaël Glucksmann win the 2027 French presidential election?",
-        "volume_24h": 78669,
-        "yes_price": 0.02,
+        "title": "US x Iran effective ceasefire continues through December 31, 2026?",
+        "volume_24h": 146380,
+        "yes_price": 0.69,
         "category": "finance"
       },
       {
         "title": "Will Marine Le Pen win the 2027 French presidential election?",
-        "volume_24h": 78221,
-        "yes_price": 0.48,
+        "volume_24h": 146123,
+        "yes_price": 0.47,
+        "category": "finance"
+      },
+      {
+        "title": "Will Google have the best AI model at the end of December 2026?",
+        "volume_24h": 135412,
+        "yes_price": 0.05,
+        "category": "finance"
+      },
+      {
+        "title": "US x Iran effective ceasefire continues through December 22, 2026?",
+        "volume_24h": 117821,
+        "yes_price": 0.91,
+        "category": "finance"
+      },
+      {
+        "title": "Will Raphaël Glucksmann win the 2027 French presidential election?",
+        "volume_24h": 116965,
+        "yes_price": 0.03,
         "category": "finance"
       }
     ],
@@ -687,7 +676,7 @@
     },
     "news_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: 3 bullish vs 4 bearish signals detected across stock/finance news data."
+      "summary": "Mixed: 1 bullish vs 1 bearish signals detected across stock/finance news data."
     }
   },
   "portfolio": [
@@ -695,31 +684,31 @@
       "symbol": "BKHY",
       "name": "BlackRock High Yield Bond",
       "type": "Bond Income",
-      "price_usd": 45.22,
-      "change_1d": 0.25,
-      "change_1w": 0.62,
-      "change_1m": 0.34,
+      "price_usd": 45.17,
+      "change_1d": -0.11,
+      "change_1w": 0.45,
+      "change_1m": 0.58,
       "high_3m": 46.16,
       "low_3m": 44.91,
       "week52_high": 48.53,
       "week52_low": 44.84,
-      "rsi": 57.2,
+      "rsi": 54.3,
       "div_yield": 7.62,
       "last_div": null,
       "outlook": {
-        "label": "Mild Bullish",
-        "color": "green",
-        "score": 1,
-        "bull_count": 2,
+        "label": "Neutral",
+        "color": "yellow",
+        "score": 0,
+        "bull_count": 1,
         "bear_count": 1,
         "total": 5,
         "confidence": "Low",
         "reasons": [
           "Price above 20-day moving average ↑",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 57.2 — Above neutral, mild upward momentum ↑",
-          "5-day momentum +0.6% — consolidating sideways →",
-          "1-month return +0.3% — range-bound"
+          "RSI 54.3 — In neutral range (45–55)",
+          "5-day momentum +0.5% — consolidating sideways →",
+          "1-month return +0.6% — range-bound"
         ]
       }
     },
@@ -727,15 +716,15 @@
       "symbol": "XYLD",
       "name": "Global X S&P 500 Covered Call",
       "type": "Covered Call Income",
-      "price_usd": 39.68,
-      "change_1d": 0.64,
-      "change_1w": 3.98,
-      "change_1m": 3.36,
+      "price_usd": 39.47,
+      "change_1d": -0.53,
+      "change_1w": 4.32,
+      "change_1m": 6.23,
       "high_3m": 40.87,
       "low_3m": 37.16,
       "week52_high": 42.0,
       "week52_low": 37.68,
-      "rsi": 64.3,
+      "rsi": 60.4,
       "div_yield": 6.56,
       "last_div": null,
       "outlook": {
@@ -749,9 +738,9 @@
         "reasons": [
           "Price above 20-day moving average ↑",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 64.3 — Above neutral, mild upward momentum ↑",
-          "5-day momentum +4.0% — short-term buying pressure ↑",
-          "1-month return +3.4% — sustained uptrend ↑"
+          "RSI 60.4 — Above neutral, mild upward momentum ↑",
+          "5-day momentum +4.3% — short-term buying pressure ↑",
+          "1-month return +6.2% — sustained uptrend ↑"
         ]
       }
     },
@@ -759,15 +748,15 @@
       "symbol": "JEPQ",
       "name": "JPMorgan Nasdaq Equity Premium",
       "type": "Equity Income",
-      "price_usd": 55.3,
-      "change_1d": 0.38,
-      "change_1w": 5.86,
-      "change_1m": 4.34,
+      "price_usd": 54.72,
+      "change_1d": -1.06,
+      "change_1w": 5.57,
+      "change_1m": 8.9,
       "high_3m": 59.98,
       "low_3m": 50.24,
       "week52_high": 61.72,
       "week52_low": 50.525,
-      "rsi": 53.0,
+      "rsi": 50.9,
       "div_yield": 12.73,
       "last_div": null,
       "outlook": {
@@ -781,9 +770,9 @@
         "reasons": [
           "Price above 20-day moving average ↑",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 53.0 — In neutral range (45–55)",
-          "5-day momentum +5.9% — short-term buying pressure ↑",
-          "1-month return +4.3% — sustained uptrend ↑"
+          "RSI 50.9 — In neutral range (45–55)",
+          "5-day momentum +5.6% — short-term buying pressure ↑",
+          "1-month return +8.9% — sustained uptrend ↑"
         ]
       }
     },
@@ -791,15 +780,15 @@
       "symbol": "SCHD",
       "name": "Schwab US Dividend Equity",
       "type": "Dividend Growth",
-      "price_usd": 34.19,
-      "change_1d": 0.0,
-      "change_1w": 1.67,
-      "change_1m": 0.76,
+      "price_usd": 34.28,
+      "change_1d": 0.28,
+      "change_1w": 3.77,
+      "change_1m": 1.82,
       "high_3m": 35.92,
       "low_3m": 32.27,
       "week52_high": 36.38,
       "week52_low": 27.28,
-      "rsi": 39.6,
+      "rsi": 36.9,
       "div_yield": 2.98,
       "last_div": null,
       "outlook": {
@@ -813,9 +802,9 @@
         "reasons": [
           "Price below 20-day moving average ↓",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 39.6 — Below neutral, mild downward pressure ↓",
-          "5-day momentum +1.7% — short-term buying pressure ↑",
-          "1-month return +0.8% — range-bound"
+          "RSI 36.9 — Below neutral, mild downward pressure ↓",
+          "5-day momentum +3.8% — short-term buying pressure ↑",
+          "1-month return +1.8% — range-bound"
         ]
       }
     },
@@ -823,15 +812,15 @@
       "symbol": "QQQM",
       "name": "Invesco Nasdaq 100",
       "type": "Growth",
-      "price_usd": 279.21,
-      "change_1d": 0.23,
-      "change_1w": 7.49,
-      "change_1m": 5.29,
+      "price_usd": 273.96,
+      "change_1d": -1.88,
+      "change_1w": 6.39,
+      "change_1m": 9.24,
       "high_3m": 312.21,
       "low_3m": 250.79,
       "week52_high": 314.115,
       "week52_low": 228.75,
-      "rsi": 53.3,
+      "rsi": 50.1,
       "div_yield": 49.0,
       "last_div": null,
       "outlook": {
@@ -845,9 +834,9 @@
         "reasons": [
           "Price above 20-day moving average ↑",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 53.3 — In neutral range (45–55)",
-          "5-day momentum +7.5% — short-term buying pressure ↑",
-          "1-month return +5.3% — sustained uptrend ↑"
+          "RSI 50.1 — In neutral range (45–55)",
+          "5-day momentum +6.4% — short-term buying pressure ↑",
+          "1-month return +9.2% — sustained uptrend ↑"
         ]
       }
     }
