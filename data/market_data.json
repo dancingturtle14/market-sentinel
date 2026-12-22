@@ -1,84 +1,84 @@
 {
-  "updated_at": "2026-12-21T22:58:03Z",
+  "updated_at": "2026-12-22T03:49:19Z",
   "crypto": {
     "fear_greed": {
-      "value": 14,
+      "value": 12,
       "label": "Extreme Fear",
-      "previous_value": 13,
+      "previous_value": 14,
       "previous_label": "Extreme Fear"
     },
     "prices": [
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price_usd": 45106,
-        "change_24h": -1.81,
-        "market_cap": 907735403901,
-        "volume_24h": 22801561129
+        "price_usd": 45725,
+        "change_24h": 0.35,
+        "market_cap": 920184835237,
+        "volume_24h": 23291489188
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price_usd": 1485.46,
-        "change_24h": -2.53,
-        "market_cap": 181706640693,
-        "volume_24h": 8169284277
+        "price_usd": 1504.6,
+        "change_24h": 0.1,
+        "market_cap": 184051923694,
+        "volume_24h": 7741279170
       },
       {
         "symbol": "BNB",
         "name": "BNB",
-        "price_usd": 441.52,
-        "change_24h": -1.24,
-        "market_cap": 58064074273,
-        "volume_24h": 328938246
+        "price_usd": 446.04,
+        "change_24h": 0.31,
+        "market_cap": 58657327953,
+        "volume_24h": 322427131
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price_usd": 0.755108,
-        "change_24h": -2.0,
-        "market_cap": 48135574265,
-        "volume_24h": 981551964
+        "price_usd": 0.755564,
+        "change_24h": -1.28,
+        "market_cap": 48164636902,
+        "volume_24h": 942754314
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price_usd": 58.02,
-        "change_24h": -1.07,
-        "market_cap": 34575478595,
-        "volume_24h": 1898401843
+        "price_usd": 57.96,
+        "change_24h": -1.72,
+        "market_cap": 34544073780,
+        "volume_24h": 1852825939
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price_usd": 0.04780601,
-        "change_24h": -0.95,
-        "market_cap": 7515323789,
-        "volume_24h": 311128799
+        "price_usd": 0.04806621,
+        "change_24h": -0.02,
+        "market_cap": 7556228232,
+        "volume_24h": 289390428
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price_usd": 7.69,
-        "change_24h": -1.15,
-        "market_cap": 5985396096,
-        "volume_24h": 114883736
+        "price_usd": 7.72,
+        "change_24h": -0.77,
+        "market_cap": 6005969380,
+        "volume_24h": 109578727
       },
       {
         "symbol": "ADA",
         "name": "Cardano",
-        "price_usd": 0.126155,
-        "change_24h": -3.9,
-        "market_cap": 4745367510,
-        "volume_24h": 184116737
+        "price_usd": 0.126279,
+        "change_24h": -3.33,
+        "market_cap": 4750018001,
+        "volume_24h": 186938741
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
         "price_usd": 5.75,
-        "change_24h": -3.05,
-        "market_cap": 2570333907,
-        "volume_24h": 101933187
+        "change_24h": -2.72,
+        "market_cap": 2570314138,
+        "volume_24h": 103448758
       }
     ],
     "top_mentioned": [],
@@ -194,6 +194,48 @@
         "color": "yellow"
       },
       {
+        "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 22 Dec 2026 03:36:21 +0000",
+        "assets": [],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
+      {
+        "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 22 Dec 2026 00:25:54 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Mon, 21 Dec 2026 23:56:36 +0000",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
+        "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Mon, 21 Dec 2026 23:08:15 +0000",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
         "title": "Here’s what happened in crypto today",
         "source": "Cointelegraph",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -202,102 +244,60 @@
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
-      },
-      {
-        "title": "US Congress passes bill to ban prediction market bets on war, death",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 21 Dec 2026 21:40:33 +0000",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "AI models cast doubt on agentic payments gaining traction in 2027",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 21 Dec 2026 21:00:29 +0000",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 21 Dec 2026 20:38:35 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 21 Dec 2026 19:25:26 +0000",
-        "assets": [
-          "SOL"
-        ],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
       }
     ],
     "news_sentiment": {
-      "score": 0.2,
+      "score": 0.067,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
-        "title": "Will Satoshi move any Bitcoin in 2026?",
-        "volume_24h": 371602,
-        "yes_price": 0.02,
-        "category": "crypto"
-      },
-      {
-        "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
-        "volume_24h": 140538,
-        "yes_price": 0.19,
-        "category": "crypto"
-      },
-      {
         "title": "Will the average Ornn H100 rental price in January 2027 be above $3.20?",
-        "volume_24h": 126210,
-        "yes_price": 0.09,
-        "category": "crypto"
-      },
-      {
-        "title": "Will Bitcoin reach $47,500 in December?",
-        "volume_24h": 120280,
-        "yes_price": 0.59,
+        "volume_24h": 125979,
+        "yes_price": 0.1,
         "category": "crypto"
       },
       {
         "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-        "volume_24h": 114464,
-        "yes_price": 0.08,
+        "volume_24h": 119767,
+        "yes_price": 0.06,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Bitcoin reach $47,500 in December?",
+        "volume_24h": 115755,
+        "yes_price": 0.69,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
+        "volume_24h": 112901,
+        "yes_price": 0.18,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Bitcoin dip to $42,500 in December?",
+        "volume_24h": 88208,
+        "yes_price": 0.46,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Bitcoin dip to $35,000 in December?",
+        "volume_24h": 84771,
+        "yes_price": 0.07,
         "category": "crypto"
       },
       {
         "title": "Will Bitcoin dip to $30,000 in December?",
-        "volume_24h": 83466,
+        "volume_24h": 83776,
         "yes_price": 0.03,
         "category": "crypto"
       },
       {
-        "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-        "volume_24h": 70316,
-        "yes_price": 0.26,
-        "category": "crypto"
-      },
-      {
-        "title": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-        "volume_24h": 61472,
-        "yes_price": 0.36,
+        "title": "Will Bitcoin dip to $32,500 in December?",
+        "volume_24h": 77165,
+        "yes_price": 0.04,
         "category": "crypto"
       }
     ],
@@ -316,66 +316,66 @@
     },
     "fourchain": {
       "thread_count": 201,
-      "active_threads": 145,
+      "active_threads": 144,
       "mentions": {
         "BTC": 13,
-        "XRP": 7,
-        "BNB": 2
+        "XRP": 6,
+        "SOL": 1
       },
-      "bullish_hits": 75,
-      "bearish_hits": 39,
-      "bullish_pct": 66,
+      "bullish_hits": 73,
+      "bearish_hits": 42,
+      "bullish_pct": 63,
       "top_coin": "BTC"
     },
     "cg_trending": [
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "rank": 74,
+        "rank": 73,
         "score": 0,
-        "change_24h": -18.63
-      },
-      {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "score": 1,
-        "change_24h": -1.68
+        "change_24h": -19.34
       },
       {
         "symbol": "SOL",
         "name": "Solana",
         "rank": 7,
-        "score": 2,
-        "change_24h": -0.98
+        "score": 1,
+        "change_24h": -1.77
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "rank": 11,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "score": 2,
+        "change_24h": 0.21
+      },
+      {
+        "symbol": "HBAR",
+        "name": "Hedera",
+        "rank": 38,
         "score": 3,
-        "change_24h": -5.63
+        "change_24h": -4.0
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "rank": 10,
         "score": 4,
-        "change_24h": -1.4
+        "change_24h": -2.93
       },
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 102,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "rank": 61,
         "score": 5,
-        "change_24h": -8.55
+        "change_24h": -22.98
       },
       {
-        "symbol": "HOME",
-        "name": "HOME",
-        "rank": 510,
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "rank": 67,
         "score": 6,
-        "change_24h": 123.69
+        "change_24h": -4.22
       }
     ]
   },
@@ -470,14 +470,44 @@
         "color": "red"
       },
       {
-        "title": "Nike ends lifetime deal with Kevin Durant",
+        "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-        "published": "Mon, 21 Dec 2026 22:39:22 GMT",
+        "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+        "published": "Tue, 22 Dec 2026 02:52:26 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
+      },
+      {
+        "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+        "published": "Tue, 22 Dec 2026 03:10:35 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+        "published": "Tue, 22 Dec 2026 02:48:32 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+        "published": "Tue, 22 Dec 2026 01:14:14 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
       },
       {
         "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
@@ -488,6 +518,16 @@
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
+      },
+      {
+        "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+        "published": "Tue, 22 Dec 2026 02:53:49 GMT",
+        "assets": [],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
       },
       {
         "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
@@ -522,40 +562,40 @@
         "color": "green"
       },
       {
-        "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-        "published": "Mon, 21 Dec 2026 14:37:49 GMT",
+        "title": "Is it fair to ask a family member for a loan right before Christmas?",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+        "published": "Tue, 22 Dec 2026 01:35:00 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-        "published": "Mon, 21 Dec 2026 21:13:10 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-        "published": "Sun, 20 Dec 2026 18:18:29 GMT",
+        "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+        "published": "Mon, 21 Dec 2026 23:45:00 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
-        "published": "Mon, 21 Dec 2026 20:06:21 GMT",
+        "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+        "published": "Mon, 21 Dec 2026 23:35:00 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
+        "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+        "published": "Mon, 21 Dec 2026 23:25:00 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -570,104 +610,60 @@
         "sentiment": "Bullish",
         "score": 1.0,
         "color": "green"
-      },
-      {
-        "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-        "published": "Mon, 21 Dec 2026 22:07:00 GMT",
-        "assets": [
-          "NVDA"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
-        "published": "Mon, 21 Dec 2026 21:47:00 GMT",
-        "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
-      },
-      {
-        "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-        "published": "Mon, 21 Dec 2026 21:32:00 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-        "published": "Mon, 21 Dec 2026 21:30:00 GMT",
-        "assets": [
-          "GOOGL"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": 0.133,
+      "score": 0.0,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
-        "title": "Will Russia announce a new forced mobilization by December 31, 2026?",
-        "volume_24h": 351765,
-        "yes_price": 0.03,
-        "category": "finance"
-      },
-      {
         "title": "Will Google have the best AI model at the end of December 2026?",
-        "volume_24h": 116286,
+        "volume_24h": 107734,
         "yes_price": 0.05,
         "category": "finance"
       },
       {
         "title": "Israel x Iran ceasefire continues through December 31?",
-        "volume_24h": 82935,
-        "yes_price": 0.93,
-        "category": "finance"
-      },
-      {
-        "title": "Will David Lisnard win the 2027 French presidential election?",
-        "volume_24h": 82742,
-        "yes_price": 0.29,
-        "category": "finance"
-      },
-      {
-        "title": "Will John McEntee win the 2028 US Presidential Election?",
-        "volume_24h": 81743,
-        "yes_price": 0.02,
-        "category": "finance"
-      },
-      {
-        "title": "Russia x Ukraine ceasefire by December 31, 2026?",
-        "volume_24h": 75211,
-        "yes_price": 0.04,
+        "volume_24h": 83898,
+        "yes_price": 0.94,
         "category": "finance"
       },
       {
         "title": "Will NVIDIA announce bankruptcy by December 31, 2028?",
-        "volume_24h": 69238,
+        "volume_24h": 79740,
         "yes_price": 0.07,
         "category": "finance"
       },
       {
-        "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-        "volume_24h": 63474,
-        "yes_price": 0.84,
+        "title": "Will Raphaël Glucksmann win the 2027 French presidential election?",
+        "volume_24h": 78520,
+        "yes_price": 0.03,
+        "category": "finance"
+      },
+      {
+        "title": "Will JD Vance win the 2028 US Presidential Election?",
+        "volume_24h": 75134,
+        "yes_price": 0.09,
+        "category": "finance"
+      },
+      {
+        "title": "Will Marine Le Pen win the 2027 French presidential election?",
+        "volume_24h": 75101,
+        "yes_price": 0.48,
+        "category": "finance"
+      },
+      {
+        "title": "Will David Lisnard win the 2027 French presidential election?",
+        "volume_24h": 66668,
+        "yes_price": 0.3,
+        "category": "finance"
+      },
+      {
+        "title": "US x Iran effective ceasefire continues through December 22, 2026?",
+        "volume_24h": 65937,
+        "yes_price": 0.95,
         "category": "finance"
       }
     ],
@@ -682,7 +678,7 @@
     },
     "news_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: 2 bullish vs 2 bearish signals detected across stock/finance news data."
+      "summary": "Mixed: 2 bullish vs 3 bearish signals detected across stock/finance news data."
     }
   },
   "portfolio": [
@@ -723,30 +719,30 @@
       "name": "Global X S&P 500 Covered Call",
       "type": "Covered Call Income",
       "price_usd": 39.68,
-      "change_1d": -0.35,
-      "change_1w": 2.96,
-      "change_1m": 2.34,
-      "high_3m": 41.27,
-      "low_3m": 37.52,
+      "change_1d": 0.64,
+      "change_1w": 3.98,
+      "change_1m": 3.36,
+      "high_3m": 40.87,
+      "low_3m": 37.16,
       "week52_high": 42.0,
       "week52_low": 37.68,
-      "rsi": 58.8,
+      "rsi": 64.3,
       "div_yield": 6.56,
       "last_div": null,
       "outlook": {
-        "label": "Mild Bullish",
+        "label": "Bullish",
         "color": "green",
-        "score": 2,
-        "bull_count": 3,
+        "score": 3,
+        "bull_count": 4,
         "bear_count": 1,
         "total": 5,
-        "confidence": "Medium",
+        "confidence": "High",
         "reasons": [
           "Price above 20-day moving average ↑",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 58.8 — Above neutral, mild upward momentum ↑",
-          "5-day momentum +3.0% — short-term buying pressure ↑",
-          "1-month return +2.3% — range-bound"
+          "RSI 64.3 — Above neutral, mild upward momentum ↑",
+          "5-day momentum +4.0% — short-term buying pressure ↑",
+          "1-month return +3.4% — sustained uptrend ↑"
         ]
       }
     },
@@ -819,14 +815,14 @@
       "name": "Invesco Nasdaq 100",
       "type": "Growth",
       "price_usd": 279.21,
-      "change_1d": 0.06,
-      "change_1w": 7.3,
-      "change_1m": 5.11,
-      "high_3m": 312.76,
-      "low_3m": 251.23,
+      "change_1d": 0.23,
+      "change_1w": 7.49,
+      "change_1m": 5.29,
+      "high_3m": 312.21,
+      "low_3m": 250.79,
       "week52_high": 314.115,
       "week52_low": 228.75,
-      "rsi": 52.9,
+      "rsi": 53.3,
       "div_yield": 49.0,
       "last_div": null,
       "outlook": {
@@ -840,9 +836,9 @@
         "reasons": [
           "Price above 20-day moving average ↑",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 52.9 — In neutral range (45–55)",
-          "5-day momentum +7.3% — short-term buying pressure ↑",
-          "1-month return +5.1% — sustained uptrend ↑"
+          "RSI 53.3 — In neutral range (45–55)",
+          "5-day momentum +7.5% — short-term buying pressure ↑",
+          "1-month return +5.3% — sustained uptrend ↑"
         ]
       }
     }
