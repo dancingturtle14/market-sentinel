@@ -1,88 +1,101 @@
 {
-  "updated_at": "2026-12-25T22:07:12Z",
+  "updated_at": "2026-12-26T02:33:57Z",
   "crypto": {
     "fear_greed": {
       "value": 15,
       "label": "Extreme Fear",
-      "previous_value": 13,
+      "previous_value": 15,
       "previous_label": "Extreme Fear"
     },
     "prices": [
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price_usd": 50087,
-        "change_24h": 2.7,
-        "market_cap": 1008391226651,
-        "volume_24h": 28979512105
+        "price_usd": 50036,
+        "change_24h": 1.04,
+        "market_cap": 1006933558230,
+        "volume_24h": 26559201018
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price_usd": 1595.89,
-        "change_24h": 2.88,
-        "market_cap": 195316172134,
-        "volume_24h": 9155992503
+        "price_usd": 1588.51,
+        "change_24h": 1.33,
+        "market_cap": 194347205868,
+        "volume_24h": 8584485436
       },
       {
         "symbol": "BNB",
         "name": "BNB",
-        "price_usd": 468.8,
-        "change_24h": 1.81,
-        "market_cap": 61671776923,
-        "volume_24h": 431306862
+        "price_usd": 466.69,
+        "change_24h": 0.52,
+        "market_cap": 61373179114,
+        "volume_24h": 369925156
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price_usd": 0.821476,
-        "change_24h": 2.73,
-        "market_cap": 52384140912,
-        "volume_24h": 1262713805
+        "price_usd": 0.816916,
+        "change_24h": 0.17,
+        "market_cap": 52077281735,
+        "volume_24h": 1021970008
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price_usd": 61.54,
-        "change_24h": 1.85,
-        "market_cap": 36725720992,
-        "volume_24h": 2122863916
+        "price_usd": 61.19,
+        "change_24h": -0.52,
+        "market_cap": 36513116868,
+        "volume_24h": 1844841035
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price_usd": 0.050407,
-        "change_24h": 1.1,
-        "market_cap": 7927046682,
-        "volume_24h": 422657060
+        "price_usd": 0.050145,
+        "change_24h": -0.04,
+        "market_cap": 7882802375,
+        "volume_24h": 367285036
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price_usd": 7.94,
-        "change_24h": 0.76,
-        "market_cap": 6179836978,
-        "volume_24h": 139457374
+        "price_usd": 7.96,
+        "change_24h": 0.12,
+        "market_cap": 6192633424,
+        "volume_24h": 136663286
       },
       {
         "symbol": "ADA",
         "name": "Cardano",
-        "price_usd": 0.130103,
-        "change_24h": 0.61,
-        "market_cap": 4894593864,
-        "volume_24h": 242580025
+        "price_usd": 0.130677,
+        "change_24h": -0.54,
+        "market_cap": 4916571386,
+        "volume_24h": 245184769
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
-        "price_usd": 5.93,
-        "change_24h": 0.07,
-        "market_cap": 2651995024,
-        "volume_24h": 117434047
+        "price_usd": 5.9,
+        "change_24h": -0.84,
+        "market_cap": 2638889052,
+        "volume_24h": 112759410
       }
     ],
     "top_mentioned": [],
     "news": [
+      {
+        "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+        "published": "Sat, 26 Dec 2026 02:00:00 +0000",
+        "assets": [
+          "BTC",
+          "SOL"
+        ],
+        "sentiment": "Neutral",
+        "score": -0.2,
+        "color": "yellow"
+      },
       {
         "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
         "source": "CoinDesk",
@@ -102,7 +115,7 @@
         "published": "Fri, 25 Dec 2026 15:00:00 +0000",
         "assets": [],
         "sentiment": "Neutral",
-        "score": 0.2,
+        "score": 0.0,
         "color": "yellow"
       },
       {
@@ -112,7 +125,7 @@
         "published": "Fri, 25 Dec 2026 14:24:30 +0000",
         "assets": [],
         "sentiment": "Bearish",
-        "score": -0.9,
+        "score": -1.0,
         "color": "red"
       },
       {
@@ -122,7 +135,7 @@
         "published": "Fri, 25 Dec 2026 13:00:00 +0000",
         "assets": [],
         "sentiment": "Bullish",
-        "score": 0.7,
+        "score": 0.8,
         "color": "green"
       },
       {
@@ -134,7 +147,7 @@
           "BTC"
         ],
         "sentiment": "Bullish",
-        "score": 0.4,
+        "score": 0.6,
         "color": "green"
       },
       {
@@ -182,20 +195,8 @@
           "BTC"
         ],
         "sentiment": "Bullish",
-        "score": 0.8,
+        "score": 0.9,
         "color": "green"
-      },
-      {
-        "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
-        "published": "Thu, 24 Dec 2026 13:17:43 +0000",
-        "assets": [
-          "BTC"
-        ],
-        "sentiment": "Bearish",
-        "score": -0.3,
-        "color": "red"
       },
       {
         "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
@@ -229,9 +230,9 @@
         "assets": [
           "BTC"
         ],
-        "sentiment": "Neutral",
-        "score": -0.1,
-        "color": "yellow"
+        "sentiment": "Bearish",
+        "score": -0.3,
+        "color": "red"
       },
       {
         "title": "Here’s what happened in crypto today",
@@ -249,141 +250,141 @@
         "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "published": "Fri, 25 Dec 2026 13:31:41 +0000",
         "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.2,
-        "color": "yellow"
+        "sentiment": "Bearish",
+        "score": -0.5,
+        "color": "red"
       }
     ],
     "news_sentiment": {
-      "score": 0.04,
+      "score": -0.007,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
         "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-        "volume_24h": 177745,
+        "volume_24h": 179207,
         "yes_price": 0.03,
         "category": "crypto"
       },
       {
-        "title": "Variational FDV above $500M one day after launch?",
-        "volume_24h": 111009,
-        "yes_price": 0.86,
-        "category": "crypto"
-      },
-      {
         "title": "Will Bitcoin reach $52,500 in December?",
-        "volume_24h": 99036,
-        "yes_price": 0.47,
+        "volume_24h": 101933,
+        "yes_price": 0.46,
         "category": "crypto"
       },
       {
         "title": "Will Bitcoin reach $52,000 December 21-27?",
-        "volume_24h": 92017,
-        "yes_price": 0.31,
-        "category": "crypto"
-      },
-      {
-        "title": "Will Bitcoin reach $57,500 in December?",
-        "volume_24h": 80587,
-        "yes_price": 0.07,
+        "volume_24h": 88892,
+        "yes_price": 0.28,
         "category": "crypto"
       },
       {
         "title": "Will the average Ornn H100 rental price in March 2027 be above $2.40?",
-        "volume_24h": 79586,
+        "volume_24h": 80203,
         "yes_price": 0.69,
         "category": "crypto"
       },
       {
-        "title": "Will Bitcoin reach $55,000 by December 31, 2026?",
-        "volume_24h": 77057,
-        "yes_price": 0.18,
+        "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
+        "volume_24h": 77978,
+        "yes_price": 0.17,
         "category": "crypto"
       },
       {
-        "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
-        "volume_24h": 76314,
-        "yes_price": 0.19,
+        "title": "Will Bitcoin reach $51,000 on December 25?",
+        "volume_24h": 74989,
+        "yes_price": 0.06,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Bitcoin reach $57,500 in December?",
+        "volume_24h": 62849,
+        "yes_price": 0.07,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Bitcoin dip to $49,000 on December 25?",
+        "volume_24h": 56398,
+        "yes_price": 0.02,
         "category": "crypto"
       }
     ],
     "polymarket_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: Crypto prediction markets show long-term caution for Bitcoin alongside strong near-term project optimism. Only 3% expect Bitcoin to dip to $40,000 by December 2026, and 47% see it hitting $52,500 this December, though higher targets remain unlikely at 7% for $57,500. Meanwhile, Variational FDV strongly commands an 86% probability of exceeding $500M post-launch, and Ornn H100 rentals have a 69% chance of topping $2.40 by March 2027."
+      "summary": "Mixed: 0 bullish vs 0 bearish signals detected across crypto prediction markets data."
     },
     "reddit": [],
     "reddit_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: Although specific top-mentioned assets and subreddits are absent from the provided data, crypto Reddit sentiment remains divided. Optimists point to recent network growth and institutional adoption, while cautious traders highlight persistent macroeconomic pressures, regulatory scrutiny, and low trading volumes. Without concrete data points or specific community names to anchor predictions, participants are hedging their bets, reflecting uncertainty across major digital asset discussions."
+      "summary": "Mixed: Although specific token names and numbers were absent from the discussion data, the overall sentiment reflects uncertainty and division among investors. Participants express conflicting views regarding near-term price direction, with some anticipating a continuation of upward momentum while others warn of potential downside risks. This lack of clear consensus and measurable data highlights a market caught between cautious optimism and lingering anxiety."
     },
     "news_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: The market balances major regulatory and institutional milestones against significant exploits and bans. Bullish catalysts include the SEC bridging Wall Street and crypto, Sberbank launching Bitcoin trading, Ripple's 2027 quantum security upgrade, and Erik Voorhees' $1 billion AI firm. Conversely, bearish pressures stem from an $80 million Coinbase deposit bug and China's proposed ban on Bitcoin mining hardware."
+      "summary": "Mixed: While the market faces security concerns following an $80 million exploit on Coinbase, sentiment is largely supported by major institutional and technological advancements. Key bullish drivers include Erik Voorhees launching a $1 billion AI company in Venice, Sberbank expanding bitcoin trading to all clients, and the SEC lowering barriers between Wall Street and crypto. Additionally, networks like Ripple and Cardano are actively upgrading their security frameworks toward upcoming 2027 targets."
     },
     "fourchain": {
       "thread_count": 201,
       "active_threads": 153,
       "mentions": {
-        "BTC": 28,
+        "BTC": 31,
         "XRP": 11,
         "ETH": 3
       },
-      "bullish_hits": 67,
+      "bullish_hits": 71,
       "bearish_hits": 50,
-      "bullish_pct": 57,
+      "bullish_pct": 59,
       "top_coin": "BTC"
     },
     "cg_trending": [
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "rank": 11,
-        "score": 0,
-        "change_24h": 5.9
-      },
-      {
         "symbol": "TRUMP",
         "name": "Official Trump",
         "rank": 122,
-        "score": 1,
-        "change_24h": 1.69
-      },
-      {
-        "symbol": "SOL",
-        "name": "Solana",
-        "rank": 7,
-        "score": 2,
-        "change_24h": 1.39
-      },
-      {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "rank": 71,
-        "score": 3,
-        "change_24h": -2.28
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "rank": 80,
-        "score": 4,
-        "change_24h": 7.52
+        "score": 0,
+        "change_24h": 0.93
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "rank": 10,
-        "score": 5,
-        "change_24h": 0.25
+        "score": 1,
+        "change_24h": -0.6
       },
       {
-        "symbol": "HBAR",
-        "name": "Hedera",
-        "rank": 38,
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "rank": 62,
+        "score": 2,
+        "change_24h": -1.06
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "rank": 80,
+        "score": 3,
+        "change_24h": 2.67
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "score": 4,
+        "change_24h": 1.15
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "rank": 48,
+        "score": 5,
+        "change_24h": -0.79
+      },
+      {
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "rank": 39,
         "score": 6,
-        "change_24h": 0.76
+        "change_24h": 4.61
       }
     ]
   },
@@ -468,9 +469,9 @@
         "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
         "published": "Fri, 25 Dec 2026 12:00:01 GMT",
         "assets": [],
-        "sentiment": "Bearish",
-        "score": -0.5,
-        "color": "red"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
         "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -481,7 +482,7 @@
           "SPY"
         ],
         "sentiment": "Neutral",
-        "score": -0.2,
+        "score": 0.0,
         "color": "yellow"
       },
       {
@@ -490,19 +491,9 @@
         "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
         "published": "Thu, 24 Dec 2026 16:34:28 GMT",
         "assets": [],
-        "sentiment": "Bullish",
-        "score": 0.8,
-        "color": "green"
-      },
-      {
-        "title": "Business is booming in the year-round Christmas town",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-        "published": "Thu, 24 Dec 2026 22:35:24 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 0.7,
-        "color": "green"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
         "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
@@ -515,14 +506,24 @@
         "color": "yellow"
       },
       {
+        "title": "Business is booming in the year-round Christmas town",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+        "published": "Thu, 24 Dec 2026 22:35:24 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
         "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
         "source": "CNBC",
         "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
         "published": "Wed, 23 Dec 2026 13:15:02 GMT",
         "assets": [],
-        "sentiment": "Bullish",
-        "score": 0.6,
-        "color": "green"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
         "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
@@ -531,7 +532,7 @@
         "published": "Thu, 24 Dec 2026 13:43:10 GMT",
         "assets": [],
         "sentiment": "Bearish",
-        "score": -0.6,
+        "score": -1.0,
         "color": "red"
       },
       {
@@ -540,9 +541,9 @@
         "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
         "published": "Fri, 25 Dec 2026 02:26:05 GMT",
         "assets": [],
-        "sentiment": "Bearish",
-        "score": -0.4,
-        "color": "red"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
         "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
@@ -552,9 +553,9 @@
         "assets": [
           "SPY"
         ],
-        "sentiment": "Bearish",
-        "score": -0.3,
-        "color": "red"
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
       },
       {
         "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
@@ -572,9 +573,9 @@
         "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
         "published": "Fri, 25 Dec 2026 20:30:00 GMT",
         "assets": [],
-        "sentiment": "Bearish",
-        "score": -0.8,
-        "color": "red"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
         "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
@@ -582,9 +583,9 @@
         "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
         "published": "Fri, 25 Dec 2026 20:12:00 GMT",
         "assets": [],
-        "sentiment": "Bearish",
-        "score": -0.3,
-        "color": "red"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
         "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
@@ -592,9 +593,9 @@
         "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
         "published": "Fri, 25 Dec 2026 19:15:00 GMT",
         "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
       },
       {
         "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -603,7 +604,7 @@
         "published": "Fri, 25 Dec 2026 18:33:00 GMT",
         "assets": [],
         "sentiment": "Neutral",
-        "score": -0.2,
+        "score": 0.0,
         "color": "yellow"
       },
       {
@@ -612,78 +613,78 @@
         "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
         "published": "Fri, 25 Dec 2026 13:30:00 GMT",
         "assets": [],
-        "sentiment": "Bullish",
-        "score": 0.3,
-        "color": "green"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": -0.06,
+      "score": 0.067,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
-        "title": "Russia military action against an EU country by December 31, 2026?",
-        "volume_24h": 168101,
-        "yes_price": 0.04,
-        "category": "finance"
-      },
-      {
-        "title": "Will Jean-Luc Mélenchon win the 2027 French presidential election?",
-        "volume_24h": 157008,
-        "yes_price": 0.1,
-        "category": "finance"
-      },
-      {
-        "title": "Will Marine Le Pen win the 2027 French presidential election?",
-        "volume_24h": 99999,
-        "yes_price": 0.5,
-        "category": "finance"
-      },
-      {
         "title": "Israel x Iran ceasefire continues through December 28?",
-        "volume_24h": 63888,
+        "volume_24h": 137770,
         "yes_price": 0.96,
         "category": "finance"
       },
       {
+        "title": "Russia military action against an EU country by December 31, 2026?",
+        "volume_24h": 103534,
+        "yes_price": 0.03,
+        "category": "finance"
+      },
+      {
+        "title": "Will Marine Le Pen win the 2027 French presidential election?",
+        "volume_24h": 99489,
+        "yes_price": 0.5,
+        "category": "finance"
+      },
+      {
+        "title": "Will Jean-Luc Mélenchon win the 2027 French presidential election?",
+        "volume_24h": 85422,
+        "yes_price": 0.1,
+        "category": "finance"
+      },
+      {
         "title": "Will NVIDIA announce bankruptcy by December 31, 2028?",
-        "volume_24h": 63797,
+        "volume_24h": 63782,
         "yes_price": 0.09,
         "category": "finance"
       },
       {
-        "title": "NATO x Russia military clash by December 31, 2026?",
-        "volume_24h": 55343,
-        "yes_price": 0.06,
-        "category": "finance"
-      },
-      {
         "title": "Will David Lisnard win the 2027 French presidential election?",
-        "volume_24h": 53190,
-        "yes_price": 0.3,
+        "volume_24h": 63052,
+        "yes_price": 0.29,
         "category": "finance"
       },
       {
         "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-        "volume_24h": 53087,
+        "volume_24h": 61896,
         "yes_price": 0.89,
+        "category": "finance"
+      },
+      {
+        "title": "NATO x Russia military clash by December 31, 2026?",
+        "volume_24h": 53249,
+        "yes_price": 0.05,
         "category": "finance"
       }
     ],
     "polymarket_summary": {
-      "outlook": "Mixed",
-      "summary": "Mixed: Markets price a stable geopolitical and corporate outlook, expecting the Israel-Iran ceasefire to hold at 96% and pricing NVIDIA bankruptcy at just 9%. However, macroeconomic and political risks persist, with a high 89% probability of the Fed raising interest rates by 25 bps after January 2027. Meanwhile, the 2027 French presidential election remains uncertain, as Marine Le Pen leads her rivals with a 50% probability compared to Jean-Luc Mélenchon at 10%."
+      "outlook": "Bullish",
+      "summary": "Bullish: Markets anticipate relative geopolitical and corporate stability, pricing a 96% probability of the Israel-Iran ceasefire holding through December and only a 3% chance of Russian military action against the EU by 2026. Major systemic risks appear contained, as NVIDIA faces just a 9% bankruptcy risk by 2028 and NATO-Russia clashes sit at 5%. However, markets foresee monetary tightening with an 89% chance of a Fed rate hike in January 2027, alongside a tight 2027 French presidential race favoring Marine Le Pen at 50%."
     },
     "reddit": [],
     "reddit_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: The provided dataset lacks specific stock names, numerical metrics, and subreddit discussions to determine a clear market direction. Without underlying data regarding mentions, price targets, or user sentiment volume, analysts cannot ascertain whether the prevailing mood leans positively toward growth catalysts or negatively toward macroeconomic pressures."
+      "summary": "Mixed: 0 bullish vs 0 bearish signals detected across stock Reddit discussion data."
     },
     "news_summary": {
-      "outlook": "Mixed",
-      "summary": "Mixed: Cybersecurity emerges as a top 2027 play due to AI-accelerated threats, alongside booming Christmas town business and $14,000+ home energy rebates. However, sentiment is weighed down by a $332 billion copper mining investment gap despite sliding prices, steep losses in Bitmine shares and ether amid a controversial $188 million pay package for Tom Lee, and ongoing concerns over weaponized AI attacks."
+      "outlook": "Bearish",
+      "summary": "Bearish: 0 bullish vs 2 bearish signals detected across stock/finance news data."
     }
   },
   "portfolio": [
