@@ -1,84 +1,84 @@
 {
-  "updated_at": "2026-12-27T22:06:01Z",
+  "updated_at": "2026-12-28T02:19:07Z",
   "crypto": {
     "fear_greed": {
-      "value": 16,
+      "value": 13,
       "label": "Extreme Fear",
-      "previous_value": 15,
+      "previous_value": 16,
       "previous_label": "Extreme Fear"
     },
     "prices": [
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price_usd": 49627,
-        "change_24h": 0.67,
-        "market_cap": 998712004706,
-        "volume_24h": 16030379833
+        "price_usd": 48690,
+        "change_24h": -0.99,
+        "market_cap": 979783233175,
+        "volume_24h": 18976379849
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price_usd": 1584.74,
-        "change_24h": 0.54,
-        "market_cap": 193878501690,
-        "volume_24h": 5314098532
+        "price_usd": 1564.15,
+        "change_24h": -0.78,
+        "market_cap": 191339500796,
+        "volume_24h": 6165218097
       },
       {
         "symbol": "BNB",
         "name": "BNB",
-        "price_usd": 466.96,
-        "change_24h": 0.22,
-        "market_cap": 61408540931,
-        "volume_24h": 271467371
+        "price_usd": 461.65,
+        "change_24h": -0.91,
+        "market_cap": 60714053105,
+        "volume_24h": 301084170
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price_usd": 0.798534,
-        "change_24h": -0.75,
-        "market_cap": 50903818477,
-        "volume_24h": 627883603
+        "price_usd": 0.783835,
+        "change_24h": -1.99,
+        "market_cap": 49959473748,
+        "volume_24h": 728388679
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price_usd": 60.25,
-        "change_24h": 0.43,
-        "market_cap": 35949720798,
-        "volume_24h": 1152342769
+        "price_usd": 59.47,
+        "change_24h": -0.17,
+        "market_cap": 35485687700,
+        "volume_24h": 1364697544
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price_usd": 0.04847266,
-        "change_24h": -1.0,
-        "market_cap": 7620123144,
-        "volume_24h": 252420097
+        "price_usd": 0.04787033,
+        "change_24h": -0.96,
+        "market_cap": 7522993736,
+        "volume_24h": 297415762
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price_usd": 7.78,
-        "change_24h": -0.38,
-        "market_cap": 6051373347,
-        "volume_24h": 98139280
+        "price_usd": 7.66,
+        "change_24h": -1.43,
+        "market_cap": 5959210721,
+        "volume_24h": 111469409
       },
       {
         "symbol": "ADA",
         "name": "Cardano",
-        "price_usd": 0.125179,
-        "change_24h": -1.44,
-        "market_cap": 4709431312,
-        "volume_24h": 180767621
+        "price_usd": 0.12389,
+        "change_24h": -1.62,
+        "market_cap": 4660398967,
+        "volume_24h": 208265383
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
-        "price_usd": 5.75,
-        "change_24h": 0.25,
-        "market_cap": 2572564636,
-        "volume_24h": 84013642
+        "price_usd": 5.67,
+        "change_24h": -0.87,
+        "market_cap": 2534920987,
+        "volume_24h": 92097999
       }
     ],
     "top_mentioned": [],
@@ -197,6 +197,18 @@
         "color": "yellow"
       },
       {
+        "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Mon, 28 Dec 2026 01:41:23 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
+      {
         "title": "The $10B question: Where is crypto safe after 2026?",
         "source": "Cointelegraph",
         "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -237,70 +249,42 @@
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
-      },
-      {
-        "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Sat, 26 Dec 2026 12:00:00 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": 0.0,
+      "score": 0.067,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
-        "title": "Will Bitcoin reach $52,000 December 21-27?",
-        "volume_24h": 94565,
-        "yes_price": 0.03,
-        "category": "crypto"
-      },
-      {
         "title": "Will Bitcoin dip to $48,000 December 21-27?",
-        "volume_24h": 79418,
-        "yes_price": 0.08,
-        "category": "crypto"
-      },
-      {
-        "title": "Will Bitcoin dip to $49,000 on December 27?",
-        "volume_24h": 72923,
-        "yes_price": 0.43,
+        "volume_24h": 111499,
+        "yes_price": 0.18,
         "category": "crypto"
       },
       {
         "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-        "volume_24h": 71318,
-        "yes_price": 0.02,
-        "category": "crypto"
-      },
-      {
-        "title": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-        "volume_24h": 58598,
-        "yes_price": 0.23,
-        "category": "crypto"
-      },
-      {
-        "title": "Will the average Ornn B200 rental price in January 2027 be above $8.00?",
-        "volume_24h": 53772,
-        "yes_price": 0.39,
+        "volume_24h": 78815,
+        "yes_price": 0.03,
         "category": "crypto"
       },
       {
         "title": "Will Bitcoin reach $52,500 in December?",
-        "volume_24h": 53340,
-        "yes_price": 0.35,
+        "volume_24h": 64844,
+        "yes_price": 0.21,
         "category": "crypto"
       },
       {
-        "title": "Will Bitcoin reach $51,000 on December 27?",
-        "volume_24h": 52484,
-        "yes_price": 0.15,
+        "title": "Will Bitcoin dip to $48,000 on December 27?",
+        "volume_24h": 57579,
+        "yes_price": 0.19,
+        "category": "crypto"
+      },
+      {
+        "title": "Will the average Ornn B200 rental price in January 2027 be above $8.00?",
+        "volume_24h": 57244,
+        "yes_price": 0.4,
         "category": "crypto"
       }
     ],
@@ -319,66 +303,66 @@
     },
     "fourchain": {
       "thread_count": 201,
-      "active_threads": 157,
+      "active_threads": 151,
       "mentions": {
-        "BTC": 25,
         "XRP": 24,
+        "BTC": 22,
         "BNB": 4
       },
-      "bullish_hits": 71,
+      "bullish_hits": 72,
       "bearish_hits": 44,
       "bullish_pct": 62,
-      "top_coin": "BTC"
+      "top_coin": "XRP"
     },
     "cg_trending": [
       {
-        "symbol": "CHONK",
-        "name": "Le Chonk",
-        "rank": 679,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
         "score": 0,
-        "change_24h": 508989.85
+        "change_24h": -1.16
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
         "rank": 11,
         "score": 1,
-        "change_24h": 0.07
-      },
-      {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "rank": 58,
-        "score": 2,
-        "change_24h": 7.92
-      },
-      {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "score": 3,
-        "change_24h": 0.8
+        "change_24h": -1.78
       },
       {
         "symbol": "SOL",
         "name": "Solana",
         "rank": 7,
+        "score": 2,
+        "change_24h": -0.74
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "rank": 2,
+        "score": 3,
+        "change_24h": -1.12
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "rank": 59,
         "score": 4,
-        "change_24h": 0.52
+        "change_24h": 4.13
       },
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 98,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "rank": 37,
         "score": 5,
-        "change_24h": -0.8
+        "change_24h": -1.33
       },
       {
-        "symbol": "XLM",
-        "name": "Stellar",
-        "rank": 21,
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "rank": 253,
         "score": 6,
-        "change_24h": -0.99
+        "change_24h": 127.23
       }
     ]
   },
@@ -413,6 +397,11 @@
         "symbol": "TSLA",
         "price_usd": 393.52,
         "change_24h": -0.13
+      },
+      {
+        "symbol": "AAPL",
+        "price_usd": 345.67,
+        "change_24h": 0.95
       },
       {
         "symbol": "MSFT",
@@ -453,10 +442,20 @@
     "top_mentioned": [],
     "news": [
       {
-        "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+        "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-        "published": "Sun, 27 Dec 2026 06:00:01 GMT",
+        "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+        "published": "Sun, 27 Dec 2026 22:45:36 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Trump says he will let export-control bill become law without his signature",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+        "published": "Sun, 27 Dec 2026 22:58:31 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -473,20 +472,20 @@
         "color": "green"
       },
       {
-        "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+        "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-        "published": "Sat, 26 Dec 2026 21:04:40 GMT",
+        "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+        "published": "Mon, 28 Dec 2026 01:54:58 GMT",
         "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
-        "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+        "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-        "published": "Sat, 26 Dec 2026 06:00:01 GMT",
+        "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+        "published": "Sun, 27 Dec 2026 06:00:01 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -503,26 +502,34 @@
         "color": "yellow"
       },
       {
-        "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+        "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-        "published": "Fri, 25 Dec 2026 00:22:25 GMT",
-        "assets": [
-          "SPY"
-        ],
+        "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+        "published": "Sat, 26 Dec 2026 06:00:01 GMT",
+        "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+        "title": "Japan’s megabanks are betting billions on India’s credit boom",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
-        "published": "Wed, 23 Dec 2026 13:15:02 GMT",
+        "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+        "published": "Mon, 28 Dec 2026 02:01:54 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
+      },
+      {
+        "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+        "published": "Tue, 22 Dec 2026 23:45:21 GMT",
+        "assets": [],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
       },
       {
         "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
@@ -535,20 +542,40 @@
         "color": "yellow"
       },
       {
-        "title": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
-        "published": "Sun, 27 Dec 2026 14:15:01 GMT",
+        "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+        "published": "Mon, 28 Dec 2026 01:02:00 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-        "published": "Thu, 24 Dec 2026 14:18:35 GMT",
+        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "published": "Mon, 28 Dec 2026 00:30:00 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+        "published": "Mon, 28 Dec 2026 00:15:00 GMT",
+        "assets": [],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
+      {
+        "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+        "published": "Sun, 27 Dec 2026 22:56:00 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -563,100 +590,60 @@
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
-      },
-      {
-        "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-        "published": "Sun, 27 Dec 2026 18:29:00 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-        "published": "Sun, 27 Dec 2026 17:00:00 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-        "published": "Sun, 27 Dec 2026 16:45:00 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-        "published": "Sun, 27 Dec 2026 16:25:00 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": 0.067,
+      "score": 0.2,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
         "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-        "volume_24h": 343713,
-        "yes_price": 0.92,
+        "volume_24h": 460030,
+        "yes_price": 0.9,
         "category": "finance"
       },
       {
         "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-        "volume_24h": 157025,
-        "yes_price": 0.07,
-        "category": "finance"
-      },
-      {
-        "title": "US x Iran effective ceasefire continues through December 31, 2026?",
-        "volume_24h": 135202,
-        "yes_price": 0.89,
-        "category": "finance"
-      },
-      {
-        "title": "Will Jon Ossoff win the 2028 US Presidential Election?",
-        "volume_24h": 125432,
-        "yes_price": 0.16,
+        "volume_24h": 349925,
+        "yes_price": 0.1,
         "category": "finance"
       },
       {
         "title": "Will Trump veto the chip export bill?",
-        "volume_24h": 124484,
-        "yes_price": 0.19,
-        "category": "finance"
-      },
-      {
-        "title": "Will Jean-Luc Mélenchon win the 2027 French presidential election?",
-        "volume_24h": 115494,
+        "volume_24h": 176244,
         "yes_price": 0.09,
         "category": "finance"
       },
       {
-        "title": "US x Iran effective ceasefire continues through January 8, 2027?",
-        "volume_24h": 84136,
-        "yes_price": 0.76,
+        "title": "Will Jon Ossoff win the 2028 US Presidential Election?",
+        "volume_24h": 160357,
+        "yes_price": 0.16,
         "category": "finance"
       },
       {
         "title": "Israel x Iran ceasefire continues through December 31?",
-        "volume_24h": 69790,
+        "volume_24h": 156076,
         "yes_price": 0.94,
+        "category": "finance"
+      },
+      {
+        "title": "US x Iran effective ceasefire continues through December 31, 2026?",
+        "volume_24h": 148826,
+        "yes_price": 0.9,
+        "category": "finance"
+      },
+      {
+        "title": "Will Jean-Luc Mélenchon win the 2027 French presidential election?",
+        "volume_24h": 121248,
+        "yes_price": 0.09,
+        "category": "finance"
+      },
+      {
+        "title": "Israel x Iran ceasefire continues through December 28?",
+        "volume_24h": 90526,
+        "yes_price": 0.97,
         "category": "finance"
       }
     ],
@@ -670,8 +657,8 @@
       "summary": "Mixed: 0 bullish vs 0 bearish signals detected across stock Reddit discussion data."
     },
     "news_summary": {
-      "outlook": "Mixed",
-      "summary": "Mixed: 2 bullish vs 2 bearish signals detected across stock/finance news data."
+      "outlook": "Bullish",
+      "summary": "Bullish: 2 bullish vs 0 bearish signals detected across stock/finance news data."
     }
   },
   "portfolio": [
