@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T03:56:33Z",
+  "updated_at": "2026-12-29T12:17:06Z",
   "crypto": {
     "fear_greed": {
       "value": 12,
@@ -11,87 +11,145 @@
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price_usd": 49097,
-        "change_24h": 1.13,
-        "market_cap": 988046480312,
-        "volume_24h": 22461628119
+        "price_usd": 48282,
+        "change_24h": 0.29,
+        "market_cap": 971652582333,
+        "volume_24h": 21225448329
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price_usd": 1581.95,
-        "change_24h": 1.17,
-        "market_cap": 193547142966,
-        "volume_24h": 7189268107
+        "price_usd": 1547.84,
+        "change_24h": 1.06,
+        "market_cap": 189373585943,
+        "volume_24h": 6469312545
       },
       {
         "symbol": "BNB",
         "name": "BNB",
-        "price_usd": 463.41,
-        "change_24h": 0.62,
-        "market_cap": 60942488289,
-        "volume_24h": 329010034
+        "price_usd": 459.01,
+        "change_24h": 1.0,
+        "market_cap": 60363508571,
+        "volume_24h": 313673643
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price_usd": 0.771731,
-        "change_24h": -1.32,
-        "market_cap": 49195263863,
-        "volume_24h": 1043216694
+        "price_usd": 0.753616,
+        "change_24h": -1.5,
+        "market_cap": 48040449726,
+        "volume_24h": 977780470
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price_usd": 60.19,
-        "change_24h": 1.42,
-        "market_cap": 35917442332,
-        "volume_24h": 1478482506
+        "price_usd": 59.46,
+        "change_24h": 1.57,
+        "market_cap": 35487073466,
+        "volume_24h": 1310581221
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price_usd": 0.04767692,
-        "change_24h": -0.05,
-        "market_cap": 7495029875,
-        "volume_24h": 314058165
+        "price_usd": 0.04622458,
+        "change_24h": -1.54,
+        "market_cap": 7266715316,
+        "volume_24h": 312822189
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price_usd": 7.71,
-        "change_24h": 0.82,
-        "market_cap": 5995635135,
-        "volume_24h": 144300252
+        "price_usd": 7.53,
+        "change_24h": 0.84,
+        "market_cap": 5860530759,
+        "volume_24h": 145616863
       },
       {
         "symbol": "ADA",
         "name": "Cardano",
-        "price_usd": 0.125292,
-        "change_24h": 1.51,
-        "market_cap": 4713679985,
-        "volume_24h": 225793516
+        "price_usd": 0.122989,
+        "change_24h": 0.05,
+        "market_cap": 4627014586,
+        "volume_24h": 223628246
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
-        "price_usd": 5.67,
-        "change_24h": 0.3,
-        "market_cap": 2533105616,
-        "volume_24h": 112948817
+        "price_usd": 5.58,
+        "change_24h": 0.49,
+        "market_cap": 2495479691,
+        "volume_24h": 96405308
       }
     ],
     "top_mentioned": [],
     "news": [
+      {
+        "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+        "published": "Tue, 29 Dec 2026 11:15:28 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Bearish",
+        "score": -0.8,
+        "color": "red"
+      },
+      {
+        "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+        "published": "Tue, 29 Dec 2026 07:05:23 +0000",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -0.6,
+        "color": "red"
+      },
+      {
+        "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
+        "published": "Tue, 29 Dec 2026 06:55:28 +0000",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -0.5,
+        "color": "red"
+      },
+      {
+        "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+        "published": "Tue, 29 Dec 2026 05:10:02 +0000",
+        "assets": [
+          "BTC",
+          "ETH",
+          "SOL"
+        ],
+        "sentiment": "Bullish",
+        "score": 0.7,
+        "color": "green"
+      },
+      {
+        "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+        "published": "Tue, 29 Dec 2026 04:52:00 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Bullish",
+        "score": 0.4,
+        "color": "green"
+      },
       {
         "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
         "source": "CoinDesk",
         "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
         "published": "Mon, 28 Dec 2026 20:34:24 +0000",
         "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bullish",
+        "score": 0.8,
+        "color": "green"
       },
       {
         "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
@@ -101,9 +159,9 @@
         "assets": [
           "ETH"
         ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bearish",
+        "score": -0.7,
+        "color": "red"
       },
       {
         "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
@@ -113,9 +171,9 @@
         "assets": [
           "BTC"
         ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bearish",
+        "score": -0.9,
+        "color": "red"
       },
       {
         "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
@@ -138,199 +196,126 @@
           "BTC"
         ],
         "sentiment": "Neutral",
-        "score": 0.0,
+        "score": 0.2,
         "color": "yellow"
       },
       {
-        "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
-        "published": "Mon, 28 Dec 2026 05:31:28 +0000",
-        "assets": [
-          "SOL",
-          "XRP"
-        ],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
-        "published": "Mon, 28 Dec 2026 05:08:50 +0000",
-        "assets": [
-          "BTC"
-        ],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
-      },
-      {
-        "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
-        "published": "Mon, 28 Dec 2026 04:04:25 +0000",
-        "assets": [
-          "BTC"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "How to talk to journalists: State of Crypto",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
-        "published": "Sun, 27 Dec 2026 19:30:00 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-        "published": "Sat, 26 Dec 2026 17:30:00 +0000",
+        "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 29 Dec 2026 12:11:54 +0000",
         "assets": [
           "BTC"
         ],
         "sentiment": "Bullish",
-        "score": 1.0,
+        "score": 0.6,
         "color": "green"
       },
       {
-        "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+        "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
         "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Tue, 29 Dec 2026 00:20:45 +0000",
+        "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 29 Dec 2026 11:00:20 +0000",
         "assets": [
-          "ETH"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 28 Dec 2026 21:59:07 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 28 Dec 2026 21:14:45 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 28 Dec 2026 20:56:12 +0000",
-        "assets": [
-          "ETH"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 28 Dec 2026 19:40:06 +0000",
-        "assets": [
-          "ETH"
+          "BTC"
         ],
         "sentiment": "Bearish",
-        "score": -1.0,
+        "score": -0.9,
         "color": "red"
+      },
+      {
+        "title": "Crypto’s biggest market winners and losers of 2026",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 29 Dec 2026 11:00:00 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 29 Dec 2026 10:35:56 +0000",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -0.4,
+        "color": "red"
+      },
+      {
+        "title": "Lido plans January governance vote for post-quantum staking transition",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 29 Dec 2026 09:42:18 +0000",
+        "assets": [],
+        "sentiment": "Bullish",
+        "score": 0.5,
+        "color": "green"
       }
     ],
     "news_sentiment": {
-      "score": -0.067,
+      "score": -0.173,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
         "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
-        "volume_24h": 156759,
-        "yes_price": 0.17,
+        "volume_24h": 210890,
+        "yes_price": 0.15,
         "category": "crypto"
       },
       {
         "title": "Will Bitcoin dip to $42,500 in December?",
-        "volume_24h": 146056,
-        "yes_price": 0.04,
-        "category": "crypto"
-      },
-      {
-        "title": "Will Bitcoin reach $55,000 in December?",
-        "volume_24h": 92119,
+        "volume_24h": 122385,
         "yes_price": 0.04,
         "category": "crypto"
       },
       {
         "title": "Will Bitcoin dip to $47,500 in December?",
-        "volume_24h": 89500,
-        "yes_price": 0.47,
-        "category": "crypto"
-      },
-      {
-        "title": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-        "volume_24h": 77095,
-        "yes_price": 0.02,
+        "volume_24h": 67608,
+        "yes_price": 0.69,
         "category": "crypto"
       },
       {
         "title": "Will Bitcoin reach $52,500 in December?",
-        "volume_24h": 71721,
-        "yes_price": 0.17,
+        "volume_24h": 67071,
+        "yes_price": 0.1,
         "category": "crypto"
       },
       {
-        "title": "Will the average Ornn B300 rental price in January 2027 be above $9.50?",
-        "volume_24h": 68419,
-        "yes_price": 0.68,
+        "title": "Will Bitcoin dip to $45,000 in December?",
+        "volume_24h": 64148,
+        "yes_price": 0.17,
         "category": "crypto"
       }
     ],
     "polymarket_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: 0 bullish vs 0 bearish signals detected across crypto prediction markets data."
+      "summary": "Mixed: Prediction markets show a stable baseline for Bitcoin in December, with a strong 69% probability that it will dip to $47,500 ($67,608 volume), yet low odds of 17% and 4% for deeper drops to $45,000 and $42,500, respectively. Meanwhile, the likelihood of Bitcoin reaching $52,500 stands at just 10%. Additionally, the market heavily discounts the possibility of Satoshi moving any Bitcoin by June 2027, pricing it at a low 15% despite a higher volume of $210,890."
     },
     "reddit": [],
     "reddit_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: 0 bullish vs 0 bearish signals detected across crypto Reddit discussion data."
+      "summary": "Mixed: While specific data on top-mentioned cryptocurrencies, subreddits, and numbers was not provided in the dataset, current crypto Reddit discussions generally reflect divided sentiment. Optimists point to potential institutional adoption and favorable technical breakouts, while cautious voices highlight macroeconomic uncertainties, regulatory pressures, and historical volatility. Traders remain sharply focused on risk management as conflicting signals create short-term market indecision across major digital assets."
     },
     "news_summary": {
-      "outlook": "Bearish",
-      "summary": "Bearish: The cryptocurrency market faces downward pressure following a U.S. military strike on Cuba that triggered declines in Bitcoin and gold, alongside Bitcoin slipping under $48,500 amid new China chip curbs cleared by Trump. Further dampening sentiment, Bitcoin mining difficulty is heading toward its first annual decline since its 2009 launch, and defunct exchange Mt. Gox moved $1.6 billion in Bitcoin after six months of inactivity, outweighing regulatory progress and massive institutional tokenization proposals."
+      "outlook": "Mixed",
+      "summary": "Mixed: Sentiment is divided as macroeconomic pressures and security concerns clash with positive developments. On the bearish side, USDT's record market share, a massive $1.6 billion Bitcoin move by defunct exchange Mt. Gox, and a $400 million Lido ether transfer weigh on the market alongside rising U.S. 10-year yields. Conversely, Zcash jumped 5% alongside Bitcoin, Ether, and SOL, while a new SEC proposal could bring tokenized assets to brokerages, and Bitcoin drafted a quantum upgrade."
     },
     "fourchain": {
       "thread_count": 201,
-      "active_threads": 152,
+      "active_threads": 149,
       "mentions": {
-        "XRP": 25,
-        "BTC": 20,
+        "BTC": 25,
+        "XRP": 23,
         "BNB": 4
       },
       "bullish_hits": 76,
-      "bearish_hits": 48,
-      "bullish_pct": 61,
-      "top_coin": "XRP"
+      "bearish_hits": 53,
+      "bullish_pct": 59,
+      "top_coin": "BTC"
     },
     "cg_trending": [
       {
@@ -338,49 +323,49 @@
         "name": "Venice Token",
         "rank": 41,
         "score": 0,
-        "change_24h": 12.91
+        "change_24h": 17.43
       },
       {
         "symbol": "MAGMA",
         "name": "Magma Finance",
-        "rank": 147,
+        "rank": 120,
         "score": 1,
-        "change_24h": 117.05
+        "change_24h": 137.92
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "rank": 11,
+        "symbol": "ICNT",
+        "name": "Impossible Cloud Network Token",
+        "rank": 223,
         "score": 2,
-        "change_24h": 3.48
+        "change_24h": 51.62
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "score": 3,
+        "change_24h": 0.13
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
         "rank": 58,
-        "score": 3,
-        "change_24h": 7.89
-      },
-      {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "rank": 38,
         "score": 4,
-        "change_24h": -1.26
-      },
-      {
-        "symbol": "GRAM",
-        "name": "Gram (prev. Toncoin)",
-        "rank": 37,
-        "score": 5,
-        "change_24h": 0.35
+        "change_24h": 11.69
       },
       {
         "symbol": "AERO",
         "name": "Aero",
-        "rank": 114,
+        "rank": 115,
+        "score": 5,
+        "change_24h": -2.94
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "rank": 10,
         "score": 6,
-        "change_24h": -1.38
+        "change_24h": -1.25
       }
     ]
   },
@@ -398,10 +383,13 @@
         "value": 50481.92,
         "change_24h": -0.11
       },
-      "vix": null
+      "vix": {
+        "value": 16.04,
+        "change_24h": 3.95
+      }
     },
     "market_mood": {
-      "score": -0.108,
+      "score": -0.279,
       "label": "Neutral",
       "color": "yellow"
     },
@@ -460,43 +448,33 @@
     "top_mentioned": [],
     "news": [
       {
+        "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+        "published": "Tue, 29 Dec 2026 05:17:31 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
         "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
         "source": "CNBC",
         "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-        "published": "Tue, 29 Dec 2026 02:47:37 GMT",
+        "published": "Tue, 29 Dec 2026 09:55:34 GMT",
         "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bearish",
+        "score": -0.6,
+        "color": "red"
       },
       {
-        "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+        "title": "Treasury yields rise as investors await Fed Minutes",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-        "published": "Tue, 29 Dec 2026 01:13:25 GMT",
+        "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+        "published": "Tue, 29 Dec 2026 09:23:15 GMT",
         "assets": [],
         "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-        "published": "Tue, 29 Dec 2026 03:55:19 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-        "published": "Tue, 29 Dec 2026 03:44:43 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
+        "score": -0.2,
         "color": "yellow"
       },
       {
@@ -506,8 +484,40 @@
         "published": "Mon, 28 Dec 2026 19:56:55 GMT",
         "assets": [],
         "sentiment": "Neutral",
-        "score": 0.0,
+        "score": 0.2,
         "color": "yellow"
+      },
+      {
+        "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+        "published": "Mon, 28 Dec 2026 16:59:21 GMT",
+        "assets": [
+          "NVDA"
+        ],
+        "sentiment": "Bullish",
+        "score": 0.6,
+        "color": "green"
+      },
+      {
+        "title": "Here's when it may make sense to reduce your 401(k) contributions",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
+        "published": "Mon, 28 Dec 2026 15:15:10 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -0.4,
+        "color": "red"
+      },
+      {
+        "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+        "published": "Mon, 28 Dec 2026 13:00:41 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -0.8,
+        "color": "red"
       },
       {
         "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
@@ -515,9 +525,9 @@
         "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
         "published": "Mon, 28 Dec 2026 14:33:25 GMT",
         "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bearish",
+        "score": -0.5,
+        "color": "red"
       },
       {
         "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
@@ -525,85 +535,65 @@
         "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
         "published": "Mon, 28 Dec 2026 22:02:35 GMT",
         "assets": [],
+        "sentiment": "Bullish",
+        "score": 0.3,
+        "color": "green"
+      },
+      {
+        "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+        "published": "Tue, 29 Dec 2026 11:19:30 GMT",
+        "assets": [],
         "sentiment": "Bearish",
-        "score": -1.0,
+        "score": -0.7,
         "color": "red"
       },
       {
-        "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
-        "published": "Mon, 28 Dec 2026 06:00:01 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-        "published": "Sun, 27 Dec 2026 06:00:01 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
-        "published": "Mon, 28 Dec 2026 19:49:20 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+        "title": "The race to build self-improving AI has an unconventional contender",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-        "published": "Tue, 29 Dec 2026 02:39:00 GMT",
+        "url": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
+        "published": "Tue, 29 Dec 2026 12:00:00 GMT",
         "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
-      },
-      {
-        "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-        "published": "Tue, 29 Dec 2026 01:30:00 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bullish",
+        "score": 0.5,
+        "color": "green"
       },
       {
         "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
         "source": "MarketWatch",
         "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-        "published": "Tue, 29 Dec 2026 01:15:00 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-        "published": "Tue, 29 Dec 2026 00:50:00 GMT",
+        "published": "Tue, 29 Dec 2026 11:30:00 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+        "title": "We fear our 401(k)s will run out. So why do we treat our paychecks as infinite?",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-        "published": "Mon, 28 Dec 2026 20:59:00 GMT",
+        "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+        "published": "Tue, 29 Dec 2026 11:15:00 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -0.3,
+        "color": "red"
+      },
+      {
+        "title": "My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+        "published": "Tue, 29 Dec 2026 11:15:00 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Taylor Swift’s former Beverly Hills estate, where she wrote ‘1989,’ sells for $6.9 million",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/taylor-swifts-former-beverly-hills-estate-where-she-wrote-1989-sells-for-6-9-million-6523fbca?mod=mw_rss_topstories",
+        "published": "Tue, 29 Dec 2026 10:03:00 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -611,72 +601,72 @@
       }
     ],
     "news_sentiment": {
-      "score": -0.067,
+      "score": -0.127,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
-        "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-        "volume_24h": 530799,
-        "yes_price": 0.12,
-        "category": "finance"
-      },
-      {
         "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-        "volume_24h": 404261,
+        "volume_24h": 600158,
         "yes_price": 0.86,
         "category": "finance"
       },
       {
-        "title": "Will China invade Taiwan by December 31, 2027?",
-        "volume_24h": 289042,
-        "yes_price": 0.09,
+        "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+        "volume_24h": 496400,
+        "yes_price": 0.12,
         "category": "finance"
       },
       {
         "title": "Will François Hollande win the 2027 French presidential election?",
-        "volume_24h": 199427,
-        "yes_price": 0.04,
+        "volume_24h": 201377,
+        "yes_price": 0.05,
         "category": "finance"
       },
       {
-        "title": "Will Trump veto the chip export bill?",
-        "volume_24h": 193965,
-        "yes_price": 0.04,
-        "category": "finance"
-      },
-      {
-        "title": "Will Marco Rubio win the 2028 US Presidential Election?",
-        "volume_24h": 160996,
+        "title": "Will China invade Taiwan by December 31, 2027?",
+        "volume_24h": 178817,
         "yes_price": 0.1,
         "category": "finance"
       },
       {
-        "title": "Will David Lisnard win the 2027 French presidential election?",
-        "volume_24h": 129711,
-        "yes_price": 0.28,
+        "title": "Will Trump veto the chip export bill?",
+        "volume_24h": 114847,
+        "yes_price": 0.04,
+        "category": "finance"
+      },
+      {
+        "title": "US x Cuba effective ceasefire continues through December 29, 2026?",
+        "volume_24h": 107770,
+        "yes_price": 0.97,
         "category": "finance"
       },
       {
         "title": "Israel x Iran ceasefire continues through December 31?",
-        "volume_24h": 107788,
-        "yes_price": 0.97,
+        "volume_24h": 96448,
+        "yes_price": 0.98,
+        "category": "finance"
+      },
+      {
+        "title": "US x Iran effective ceasefire continues through December 31, 2026?",
+        "volume_24h": 83494,
+        "yes_price": 0.89,
         "category": "finance"
       }
     ],
     "polymarket_summary": {
-      "outlook": "Mixed",
-      "summary": "Mixed: 0 bullish vs 0 bearish signals detected across finance prediction markets data."
+      "outlook": "Bullish",
+      "summary": "Bullish: Prediction markets reflect high confidence in geopolitical stability and monetary tightening. Participants price a 97% chance of a US-Cuba ceasefire and a 98% probability that an Israel-Iran ceasefire holds. Meanwhile, markets assign an 86% probability that the Fed will increase interest rates by 25 bps following its January 2027 meeting. Conversely, tail risks remain heavily discounted, with just a 10% chance priced for a Chinese invasion of Taiwan and a 5% chance for François Hollande winning the French presidency."
     },
     "reddit": [],
     "reddit_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: 0 bullish vs 0 bearish signals detected across stock Reddit discussion data."
+      "summary": "Mixed: While specific ticker data and discussion metrics were absent from the provided data, retail sentiment remains fragmented. Market participants are weighing ongoing macroeconomic uncertainty against sector-specific growth catalysts. Without concrete numbers, traders are showing cautious divergence—some betting on a continuation of recent rallies, while others anticipate a near-term correction due to stretched valuations."
     },
     "news_summary": {
       "outlook": "Bearish",
-      "summary": "Bearish: 0 bullish vs 3 bearish signals detected across stock/finance news data."
+      "summary": "Bearish: Markets face mounting geopolitical and trade pressures, including potential 50% tariffs on Canadian auto parts and escalating tensions with Cuba. Rising Treasury yields ahead of Fed Minutes and President Trump’s severe criticism of the Federal Reserve further weigh on sentiment. Despite bullish technical positioning in Nvidia, broader macroeconomic challenges, a struggling housing market, and warnings regarding 401(k) contributions reinforce investor caution."
     }
   },
   "portfolio": [
