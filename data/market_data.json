@@ -1,84 +1,84 @@
 {
-  "updated_at": "2026-12-31T20:06:46Z",
+  "updated_at": "2027-01-01T01:33:24Z",
   "crypto": {
     "fear_greed": {
       "value": 19,
       "label": "Extreme Fear",
-      "previous_value": 10,
+      "previous_value": 19,
       "previous_label": "Extreme Fear"
     },
     "prices": [
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price_usd": 49251,
-        "change_24h": 1.84,
-        "market_cap": 991443425043,
-        "volume_24h": 33146434183
+        "price_usd": 49132,
+        "change_24h": -4.03,
+        "market_cap": 988759160119,
+        "volume_24h": 26987606375
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price_usd": 1587.7,
-        "change_24h": 1.81,
-        "market_cap": 194334856928,
-        "volume_24h": 10636012274
+        "price_usd": 1587.98,
+        "change_24h": -3.48,
+        "market_cap": 194297976703,
+        "volume_24h": 8843709803
       },
       {
         "symbol": "BNB",
         "name": "BNB",
-        "price_usd": 460.85,
-        "change_24h": 1.27,
-        "market_cap": 60625638267,
-        "volume_24h": 675892457
+        "price_usd": 461.76,
+        "change_24h": -2.31,
+        "market_cap": 60725230306,
+        "volume_24h": 570422182
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price_usd": 0.740439,
-        "change_24h": -0.47,
-        "market_cap": 47209265157,
-        "volume_24h": 1365754191
+        "price_usd": 0.737822,
+        "change_24h": -4.52,
+        "market_cap": 47033640434,
+        "volume_24h": 1176608072
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price_usd": 59.41,
-        "change_24h": 1.07,
-        "market_cap": 35468462184,
-        "volume_24h": 3292695072
+        "price_usd": 59.51,
+        "change_24h": -3.2,
+        "market_cap": 35522422436,
+        "volume_24h": 2868619330
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price_usd": 0.04598417,
-        "change_24h": 0.48,
-        "market_cap": 7230931751,
-        "volume_24h": 373514485
+        "price_usd": 0.04593727,
+        "change_24h": -4.2,
+        "market_cap": 7221547881,
+        "volume_24h": 319819380
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price_usd": 7.41,
-        "change_24h": 0.37,
-        "market_cap": 5776108869,
-        "volume_24h": 211867771
+        "price_usd": 7.36,
+        "change_24h": -6.44,
+        "market_cap": 5728921683,
+        "volume_24h": 187869311
       },
       {
         "symbol": "ADA",
         "name": "Cardano",
-        "price_usd": 0.123793,
-        "change_24h": 0.95,
-        "market_cap": 4660415413,
-        "volume_24h": 434126612
+        "price_usd": 0.123646,
+        "change_24h": -5.44,
+        "market_cap": 4652478739,
+        "volume_24h": 369729713
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
-        "price_usd": 5.5,
-        "change_24h": -0.15,
-        "market_cap": 2459698245,
-        "volume_24h": 179580822
+        "price_usd": 5.48,
+        "change_24h": -5.63,
+        "market_cap": 2451002824,
+        "volume_24h": 153401083
       }
     ],
     "top_mentioned": [],
@@ -258,45 +258,33 @@
     },
     "polymarket": [
       {
-        "title": "Will Bitcoin dip to $47,500 in December?",
-        "volume_24h": 242245,
-        "yes_price": 0.04,
-        "category": "crypto"
-      },
-      {
         "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
-        "volume_24h": 108385,
+        "volume_24h": 108834,
         "yes_price": 0.17,
         "category": "crypto"
       },
       {
-        "title": "Will the average Ornn B300 rental price in January 2027 be above $9.00?",
-        "volume_24h": 79504,
-        "yes_price": 0.71,
-        "category": "crypto"
-      },
-      {
         "title": "Will the price of Bitcoin be above $48,000 on January 1?",
-        "volume_24h": 74844,
+        "volume_24h": 73051,
         "yes_price": 0.87,
         "category": "crypto"
       },
       {
-        "title": "Will Bitcoin reach $52,000 December 28-January 3?",
-        "volume_24h": 70993,
-        "yes_price": 0.23,
+        "title": "Will Satoshi move any Bitcoin by December 31, 2027?",
+        "volume_24h": 72514,
+        "yes_price": 0.25,
         "category": "crypto"
       },
       {
-        "title": "Will Satoshi move any Bitcoin by December 31, 2027?",
-        "volume_24h": 67845,
-        "yes_price": 0.26,
+        "title": "Will the average Ornn B200 rental price in January 2027 be above $7.50?",
+        "volume_24h": 66986,
+        "yes_price": 0.55,
         "category": "crypto"
       },
       {
         "title": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
-        "volume_24h": 62403,
-        "yes_price": 0.42,
+        "volume_24h": 65792,
+        "yes_price": 0.35,
         "category": "crypto"
       }
     ],
@@ -315,147 +303,106 @@
     },
     "fourchain": {
       "thread_count": 201,
-      "active_threads": 130,
+      "active_threads": 134,
       "mentions": {
-        "BTC": 37,
-        "XRP": 16,
+        "BTC": 38,
+        "XRP": 12,
         "ETH": 3
       },
-      "bullish_hits": 58,
-      "bearish_hits": 56,
-      "bullish_pct": 51,
+      "bullish_hits": 55,
+      "bearish_hits": 64,
+      "bullish_pct": 46,
       "top_coin": "BTC"
     },
     "cg_trending": [
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "rank": 10,
+        "symbol": "TRUMP",
+        "name": "Official Trump",
+        "rank": 124,
         "score": 0,
-        "change_24h": 7.98
+        "change_24h": -5.66
       },
       {
-        "symbol": "MAGMA",
-        "name": "Magma Finance",
-        "rank": 101,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 82,
         "score": 1,
-        "change_24h": -41.79
-      },
-      {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "score": 2,
-        "change_24h": 1.91
+        "change_24h": 2.7
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
         "rank": 42,
+        "score": 2,
+        "change_24h": -3.42
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "rank": 10,
         "score": 3,
-        "change_24h": 2.06
+        "change_24h": -1.15
       },
       {
-        "symbol": "SUI",
-        "name": "Sui",
-        "rank": 36,
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "rank": 98,
         "score": 4,
-        "change_24h": 1.71
+        "change_24h": -29.03
       },
       {
-        "symbol": "MON",
-        "name": "Monad",
-        "rank": 132,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
         "score": 5,
-        "change_24h": -2.97
+        "change_24h": -4.54
       },
       {
-        "symbol": "CC",
-        "name": "Canton",
-        "rank": 21,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "rank": 44,
         "score": 6,
-        "change_24h": 3.7
+        "change_24h": -6.13
       }
     ]
   },
   "stocks": {
     "indices": {
       "sp500": {
-        "value": 7252.81,
-        "change_24h": -1.07
+        "value": 7265.61,
+        "change_24h": -0.9
       },
       "nasdaq": {
-        "value": 24440.6,
-        "change_24h": -1.17
+        "value": 24493.17,
+        "change_24h": -0.96
       },
       "dow": {
-        "value": 49447.75,
-        "change_24h": -1.03
+        "value": 49520.78,
+        "change_24h": -0.88
       },
       "vix": {
-        "value": 18.4,
-        "change_24h": 9.39
+        "value": 17.69,
+        "change_24h": 5.17
       }
     },
     "market_mood": {
-      "score": -0.659,
+      "score": -0.593,
       "label": "Bearish",
       "color": "red"
     },
-    "prices": [
-      {
-        "symbol": "NVDA",
-        "price_usd": 134.65,
-        "change_24h": -1.48
-      },
-      {
-        "symbol": "TSLA",
-        "price_usd": 389.05,
-        "change_24h": 0.39
-      },
-      {
-        "symbol": "AAPL",
-        "price_usd": 337.13,
-        "change_24h": -0.84
-      },
-      {
-        "symbol": "MSFT",
-        "price_usd": 456.15,
-        "change_24h": -1.3
-      },
-      {
-        "symbol": "GOOGL",
-        "price_usd": 280.43,
-        "change_24h": -0.57
-      },
-      {
-        "symbol": "AMZN",
-        "price_usd": 269.79,
-        "change_24h": -0.75
-      },
-      {
-        "symbol": "META",
-        "price_usd": 700.33,
-        "change_24h": -0.69
-      },
-      {
-        "symbol": "AMD",
-        "price_usd": 464.11,
-        "change_24h": -1.89
-      },
-      {
-        "symbol": "PLTR",
-        "price_usd": 209.96,
-        "change_24h": -1.39
-      },
-      {
-        "symbol": "COIN",
-        "price_usd": 93.9,
-        "change_24h": 0.64
-      }
-    ],
+    "prices": [],
     "top_mentioned": [],
     "news": [
+      {
+        "title": "Trump hikes Canada auto tariffs to 35%",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+        "published": "Thu, 31 Dec 2026 23:22:08 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
       {
         "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
         "source": "CNBC",
@@ -467,14 +414,14 @@
         "color": "yellow"
       },
       {
-        "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+        "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-        "published": "Thu, 31 Dec 2026 19:21:31 GMT",
+        "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+        "published": "Thu, 31 Dec 2026 21:18:13 GMT",
         "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
         "title": "Energy investing outlook for 2027: Four themes to watch",
@@ -487,24 +434,34 @@
         "color": "yellow"
       },
       {
-        "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+        "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
-        "published": "Thu, 31 Dec 2026 16:20:58 GMT",
+        "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+        "published": "Thu, 31 Dec 2026 17:45:33 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+        "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-        "published": "Thu, 31 Dec 2026 17:37:44 GMT",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+        "published": "Thu, 31 Dec 2026 20:07:56 GMT",
         "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
+      {
+        "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+        "published": "Thu, 31 Dec 2026 19:21:31 GMT",
+        "assets": [],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
       },
       {
         "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
@@ -527,72 +484,10 @@
         "color": "yellow"
       },
       {
-        "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+        "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-        "published": "Thu, 31 Dec 2026 18:06:35 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Nike: Just buy it — for less, says Mike Khouw",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
-        "published": "Thu, 31 Dec 2026 13:28:05 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Google says the Gemini hack was material. It hasn’t said why",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-        "published": "Wed, 30 Dec 2026 18:24:15 GMT",
-        "assets": [
-          "GOOGL"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 20:00:00 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 19:21:00 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 18:43:00 GMT",
-        "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
-      },
-      {
-        "title": "How the stock market has been transformed heading into 2027",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 18:16:00 GMT",
+        "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+        "published": "Thu, 31 Dec 2026 16:20:58 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -602,65 +497,105 @@
         "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
         "source": "MarketWatch",
         "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 18:15:00 GMT",
+        "published": "Thu, 31 Dec 2026 23:45:00 GMT",
         "assets": [],
         "sentiment": "Bearish",
         "score": -1.0,
         "color": "red"
+      },
+      {
+        "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+        "published": "Thu, 31 Dec 2026 23:31:00 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+        "published": "Thu, 31 Dec 2026 23:15:00 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+        "published": "Thu, 31 Dec 2026 23:07:00 GMT",
+        "assets": [],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
+      {
+        "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+        "published": "Thu, 31 Dec 2026 20:59:00 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": 0.0,
+      "score": 0.133,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
         "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-        "volume_24h": 662125,
+        "volume_24h": 756557,
         "yes_price": 0.91,
         "category": "finance"
       },
       {
+        "title": "Israel x Iran ceasefire continues through January 2, 2027?",
+        "volume_24h": 279201,
+        "yes_price": 0.82,
+        "category": "finance"
+      },
+      {
+        "title": "Israel x Iran ceasefire continues through January 1, 2027?",
+        "volume_24h": 262973,
+        "yes_price": 0.92,
+        "category": "finance"
+      },
+      {
         "title": "Will China invade Taiwan by December 31, 2027?",
-        "volume_24h": 286639,
+        "volume_24h": 243846,
         "yes_price": 0.1,
         "category": "finance"
       },
       {
         "title": "US x Cuba effective ceasefire continues through December 31, 2026?",
-        "volume_24h": 216610,
-        "yes_price": 0.98,
-        "category": "finance"
-      },
-      {
-        "title": "Israel x Iran ceasefire continues through January 2, 2027?",
-        "volume_24h": 172127,
-        "yes_price": 0.77,
+        "volume_24h": 190609,
+        "yes_price": 0.97,
         "category": "finance"
       },
       {
         "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-        "volume_24h": 168915,
+        "volume_24h": 167642,
         "yes_price": 0.09,
         "category": "finance"
       },
       {
         "title": "Will François Hollande win the 2027 French presidential election?",
-        "volume_24h": 168490,
-        "yes_price": 0.07,
+        "volume_24h": 164197,
+        "yes_price": 0.06,
         "category": "finance"
       },
       {
-        "title": "Israel x Iran ceasefire continues through January 1, 2027?",
-        "volume_24h": 147589,
-        "yes_price": 0.88,
-        "category": "finance"
-      },
-      {
-        "title": "US x Cuba effective ceasefire continues through January 15, 2027?",
-        "volume_24h": 110713,
-        "yes_price": 0.67,
+        "title": "Israel x Iran ceasefire continues through January 3, 2027?",
+        "volume_24h": 136289,
+        "yes_price": 0.77,
         "category": "finance"
       }
     ],
@@ -674,8 +609,8 @@
       "summary": "Mixed: 0 bullish vs 0 bearish signals detected across stock Reddit discussion data."
     },
     "news_summary": {
-      "outlook": "Mixed",
-      "summary": "Mixed: 2 bullish vs 3 bearish signals detected across stock/finance news data."
+      "outlook": "Bullish",
+      "summary": "Bullish: 3 bullish vs 0 bearish signals detected across stock/finance news data."
     }
   },
   "portfolio": [
@@ -683,31 +618,31 @@
       "symbol": "BKHY",
       "name": "BlackRock High Yield Bond",
       "type": "Bond Income",
-      "price_usd": 44.54,
-      "change_1d": -0.57,
-      "change_1w": -1.6,
-      "change_1m": -1.21,
+      "price_usd": 44.79,
+      "change_1d": -0.31,
+      "change_1w": -0.93,
+      "change_1m": -0.57,
       "high_3m": 45.74,
-      "low_3m": 44.54,
+      "low_3m": 44.79,
       "week52_high": 48.51,
       "week52_low": 44.5351,
-      "rsi": 36.5,
+      "rsi": 37.9,
       "div_yield": 7.62,
       "last_div": null,
       "outlook": {
         "label": "Bearish",
         "color": "red",
-        "score": -4,
+        "score": -3,
         "bull_count": 0,
-        "bear_count": 4,
+        "bear_count": 3,
         "total": 5,
-        "confidence": "High",
+        "confidence": "Medium",
         "reasons": [
           "Price below 20-day moving average ↓",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 36.5 — Below neutral, mild downward pressure ↓",
-          "5-day momentum -1.6% — short-term selling pressure ↓",
-          "1-month return -1.2% — range-bound"
+          "RSI 37.9 — Below neutral, mild downward pressure ↓",
+          "5-day momentum -0.9% — consolidating sideways →",
+          "1-month return -0.6% — range-bound"
         ]
       }
     },
@@ -715,15 +650,15 @@
       "symbol": "XYLD",
       "name": "Global X S&P 500 Covered Call",
       "type": "Covered Call Income",
-      "price_usd": 38.44,
-      "change_1d": -0.44,
-      "change_1w": -3.22,
-      "change_1m": -0.71,
+      "price_usd": 38.61,
+      "change_1d": -2.99,
+      "change_1w": -2.33,
+      "change_1m": 0.16,
       "high_3m": 40.87,
       "low_3m": 37.16,
       "week52_high": 42.0,
       "week52_low": 37.68,
-      "rsi": 52.5,
+      "rsi": 49.4,
       "div_yield": 6.56,
       "last_div": null,
       "outlook": {
@@ -737,9 +672,9 @@
         "reasons": [
           "Price below 20-day moving average ↓",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 52.5 — In neutral range (45–55)",
-          "5-day momentum -3.2% — short-term selling pressure ↓",
-          "1-month return -0.7% — range-bound"
+          "RSI 49.4 — In neutral range (45–55)",
+          "5-day momentum -2.3% — short-term selling pressure ↓",
+          "1-month return +0.2% — range-bound"
         ]
       }
     },
@@ -747,31 +682,31 @@
       "symbol": "JEPQ",
       "name": "JPMorgan Nasdaq Equity Premium",
       "type": "Equity Income",
-      "price_usd": 53.92,
-      "change_1d": -2.22,
-      "change_1w": -2.66,
-      "change_1m": -1.43,
+      "price_usd": 55.15,
+      "change_1d": -0.49,
+      "change_1w": 0.42,
+      "change_1m": 2.3,
       "high_3m": 59.98,
       "low_3m": 50.24,
       "week52_high": 61.72,
       "week52_low": 50.525,
-      "rsi": 60.9,
+      "rsi": 58.9,
       "div_yield": 12.73,
       "last_div": null,
       "outlook": {
-        "label": "Mild Bearish",
-        "color": "red",
-        "score": -2,
-        "bull_count": 1,
-        "bear_count": 3,
+        "label": "Mild Bullish",
+        "color": "green",
+        "score": 1,
+        "bull_count": 2,
+        "bear_count": 1,
         "total": 5,
-        "confidence": "Medium",
+        "confidence": "Low",
         "reasons": [
-          "Price below 20-day moving average ↓",
+          "Price above 20-day moving average ↑",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 60.9 — Above neutral, mild upward momentum ↑",
-          "5-day momentum -2.7% — short-term selling pressure ↓",
-          "1-month return -1.4% — range-bound"
+          "RSI 58.9 — Above neutral, mild upward momentum ↑",
+          "5-day momentum +0.4% — consolidating sideways →",
+          "1-month return +2.3% — range-bound"
         ]
       }
     },
@@ -779,31 +714,31 @@
       "symbol": "SCHD",
       "name": "Schwab US Dividend Equity",
       "type": "Dividend Growth",
-      "price_usd": 34.48,
-      "change_1d": -0.66,
-      "change_1w": -0.09,
-      "change_1m": -1.63,
+      "price_usd": 34.71,
+      "change_1d": -0.74,
+      "change_1w": 1.08,
+      "change_1m": -1.28,
       "high_3m": 35.92,
-      "low_3m": 32.27,
+      "low_3m": 32.39,
       "week52_high": 36.38,
       "week52_low": 27.28,
-      "rsi": 51.7,
+      "rsi": 44.6,
       "div_yield": 2.98,
       "last_div": null,
       "outlook": {
-        "label": "Neutral",
-        "color": "yellow",
-        "score": 0,
+        "label": "Mild Bearish",
+        "color": "red",
+        "score": -1,
         "bull_count": 1,
-        "bear_count": 1,
+        "bear_count": 2,
         "total": 5,
         "confidence": "Low",
         "reasons": [
           "Price above 20-day moving average ↑",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 51.7 — In neutral range (45–55)",
-          "5-day momentum -0.1% — consolidating sideways →",
-          "1-month return -1.6% — range-bound"
+          "RSI 44.6 — Below neutral, mild downward pressure ↓",
+          "5-day momentum +1.1% — consolidating sideways →",
+          "1-month return -1.3% — range-bound"
         ]
       }
     },
@@ -811,31 +746,31 @@
       "symbol": "QQQM",
       "name": "Invesco Nasdaq 100",
       "type": "Growth",
-      "price_usd": 272.35,
-      "change_1d": -1.23,
-      "change_1w": -2.35,
-      "change_1m": -1.1,
+      "price_usd": 275.75,
+      "change_1d": -0.75,
+      "change_1w": 0.05,
+      "change_1m": 1.99,
       "high_3m": 312.21,
       "low_3m": 250.79,
       "week52_high": 314.115,
       "week52_low": 228.75,
-      "rsi": 63.1,
+      "rsi": 56.7,
       "div_yield": 49.0,
       "last_div": null,
       "outlook": {
-        "label": "Neutral",
-        "color": "yellow",
-        "score": 0,
+        "label": "Mild Bullish",
+        "color": "green",
+        "score": 1,
         "bull_count": 2,
-        "bear_count": 2,
+        "bear_count": 1,
         "total": 5,
         "confidence": "Low",
         "reasons": [
           "Price above 20-day moving average ↑",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 63.1 — Above neutral, mild upward momentum ↑",
-          "5-day momentum -2.3% — short-term selling pressure ↓",
-          "1-month return -1.1% — range-bound"
+          "RSI 56.7 — Above neutral, mild upward momentum ↑",
+          "5-day momentum +0.1% — consolidating sideways →",
+          "1-month return +2.0% — range-bound"
         ]
       }
     }
