@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:34:08Z",
+  "updated_at": "2027-01-01T18:02:33Z",
   "crypto": {
     "fear_greed": {
       "value": 19,
@@ -11,78 +11,98 @@
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price_usd": 49500,
-        "change_24h": -2.49,
-        "market_cap": 996131241267,
-        "volume_24h": 22987447174
+        "price_usd": 49149,
+        "change_24h": 0.1,
+        "market_cap": 989204076907,
+        "volume_24h": 16616579229
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price_usd": 1607.32,
-        "change_24h": -1.37,
-        "market_cap": 196640685573,
-        "volume_24h": 7552252023
+        "price_usd": 1618.02,
+        "change_24h": 2.35,
+        "market_cap": 197982799968,
+        "volume_24h": 5622732541
       },
       {
         "symbol": "BNB",
         "name": "BNB",
-        "price_usd": 463.62,
-        "change_24h": -1.84,
-        "market_cap": 60956228117,
-        "volume_24h": 500524585
+        "price_usd": 464.79,
+        "change_24h": 0.85,
+        "market_cap": 61119150585,
+        "volume_24h": 416907546
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price_usd": 0.745383,
-        "change_24h": -1.48,
-        "market_cap": 47509688958,
-        "volume_24h": 1038858315
+        "price_usd": 0.75162,
+        "change_24h": 1.98,
+        "market_cap": 47918121369,
+        "volume_24h": 727349245
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price_usd": 60.35,
-        "change_24h": -0.01,
-        "market_cap": 36012090911,
-        "volume_24h": 2345538005
+        "price_usd": 60.92,
+        "change_24h": 2.69,
+        "market_cap": 36357989351,
+        "volume_24h": 1473123323
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price_usd": 0.04639955,
-        "change_24h": -2.96,
-        "market_cap": 7293678843,
-        "volume_24h": 265602352
+        "price_usd": 0.04630338,
+        "change_24h": 0.57,
+        "market_cap": 7279988791,
+        "volume_24h": 219346309
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price_usd": 7.49,
-        "change_24h": -2.27,
-        "market_cap": 5824930911,
-        "volume_24h": 170066103
+        "price_usd": 7.56,
+        "change_24h": 2.88,
+        "market_cap": 5883051997,
+        "volume_24h": 150586853
       },
       {
         "symbol": "ADA",
         "name": "Cardano",
-        "price_usd": 0.125458,
-        "change_24h": -2.54,
-        "market_cap": 4720628587,
-        "volume_24h": 316696450
+        "price_usd": 0.128609,
+        "change_24h": 4.01,
+        "market_cap": 4840789027,
+        "volume_24h": 290663668
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
-        "price_usd": 5.57,
-        "change_24h": -1.63,
-        "market_cap": 2489038733,
-        "volume_24h": 131745644
+        "price_usd": 5.66,
+        "change_24h": 3.01,
+        "market_cap": 2531184593,
+        "volume_24h": 102291845
       }
     ],
     "top_mentioned": [],
     "news": [
+      {
+        "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+        "published": "Fri, 01 Jan 2027 16:13:16 +0000",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -0.5,
+        "color": "red"
+      },
+      {
+        "title": "10 outrageous forecasts for 2027",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+        "published": "Fri, 01 Jan 2027 15:46:53 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
       {
         "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
         "source": "CoinDesk",
@@ -92,7 +112,7 @@
           "BTC"
         ],
         "sentiment": "Bearish",
-        "score": -1.0,
+        "score": -0.9,
         "color": "red"
       },
       {
@@ -121,9 +141,9 @@
         "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
         "published": "Thu, 31 Dec 2026 07:29:15 +0000",
         "assets": [],
-        "sentiment": "Neutral",
-        "score": -0.2,
-        "color": "yellow"
+        "sentiment": "Bearish",
+        "score": -0.3,
+        "color": "red"
       },
       {
         "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
@@ -147,7 +167,7 @@
           "TON"
         ],
         "sentiment": "Bullish",
-        "score": 0.6,
+        "score": 0.4,
         "color": "green"
       },
       {
@@ -157,7 +177,7 @@
         "published": "Wed, 30 Dec 2026 19:32:04 +0000",
         "assets": [],
         "sentiment": "Bearish",
-        "score": -0.9,
+        "score": -0.8,
         "color": "red"
       },
       {
@@ -167,62 +187,38 @@
         "published": "Wed, 30 Dec 2026 16:47:55 +0000",
         "assets": [],
         "sentiment": "Bullish",
-        "score": 0.7,
+        "score": 0.8,
         "color": "green"
       },
       {
-        "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
-        "published": "Wed, 30 Dec 2026 15:11:40 +0000",
-        "assets": [
-          "SOL"
-        ],
+        "title": "Where crypto’s biggest predictions went wrong in 2026",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 01 Jan 2027 17:13:39 +0000",
+        "assets": [],
         "sentiment": "Bearish",
-        "score": -0.9,
+        "score": -0.5,
         "color": "red"
       },
       {
-        "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
-        "published": "Wed, 30 Dec 2026 15:00:53 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.1,
-        "color": "yellow"
-      },
-      {
-        "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+        "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
         "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Thu, 31 Dec 2026 18:00:00 +0000",
-        "assets": [
-          "SOL"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.2,
-        "color": "yellow"
-      },
-      {
-        "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Thu, 31 Dec 2026 17:32:01 +0000",
+        "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 01 Jan 2027 16:14:13 +0000",
         "assets": [
           "BTC"
         ],
-        "sentiment": "Bearish",
-        "score": -0.4,
-        "color": "red"
+        "sentiment": "Neutral",
+        "score": -0.2,
+        "color": "yellow"
       },
       {
-        "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+        "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
         "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Thu, 31 Dec 2026 16:59:29 +0000",
+        "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 01 Jan 2027 13:33:03 +0000",
         "assets": [
-          "ETH"
+          "BTC"
         ],
         "sentiment": "Bearish",
         "score": -0.9,
@@ -232,22 +228,22 @@
         "title": "Here’s what happened in crypto today",
         "source": "Cointelegraph",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Thu, 31 Dec 2026 14:10:18 +0000",
+        "published": "Fri, 01 Jan 2027 13:31:03 +0000",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+        "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
         "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Thu, 31 Dec 2026 12:40:29 +0000",
+        "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 01 Jan 2027 12:20:41 +0000",
         "assets": [
-          "LINK"
+          "BTC"
         ],
         "sentiment": "Bearish",
-        "score": -0.9,
+        "score": -0.7,
         "color": "red"
       }
     ],
@@ -258,129 +254,129 @@
     },
     "polymarket": [
       {
-        "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
-        "volume_24h": 123516,
-        "yes_price": 0.17,
-        "category": "crypto"
-      },
-      {
-        "title": "Will the price of Bitcoin be above $48,000 on January 1?",
-        "volume_24h": 111895,
-        "yes_price": 0.98,
-        "category": "crypto"
-      },
-      {
-        "title": "Will the average Ornn B200 rental price in January 2027 be above $7.50?",
-        "volume_24h": 91037,
-        "yes_price": 0.58,
-        "category": "crypto"
-      },
-      {
-        "title": "Will the price of Bitcoin be above $50,000 on January 1?",
-        "volume_24h": 84488,
-        "yes_price": 0.23,
-        "category": "crypto"
-      },
-      {
-        "title": "Will the average Ornn B300 rental price in March 2027 be above $9.00?",
-        "volume_24h": 66475,
-        "yes_price": 0.61,
-        "category": "crypto"
-      },
-      {
-        "title": "Will the average Ornn B300 rental price in February 2027 be above $11.00?",
-        "volume_24h": 61367,
-        "yes_price": 0.18,
+        "title": "Will CMI declare a Millennium Prize Problem solved by December 31, 2027?",
+        "volume_24h": 307876,
+        "yes_price": 0.09,
         "category": "crypto"
       },
       {
         "title": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
-        "volume_24h": 48674,
-        "yes_price": 0.72,
+        "volume_24h": 87082,
+        "yes_price": 0.77,
         "category": "crypto"
       },
       {
-        "title": "Bitcoin Up or Down on January 1?",
-        "volume_24h": 41487,
-        "yes_price": 0.76,
+        "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
+        "volume_24h": 81600,
+        "yes_price": 0.17,
+        "category": "crypto"
+      },
+      {
+        "title": "Will the average Ornn B300 rental price in February 2027 be above $11.00?",
+        "volume_24h": 59778,
+        "yes_price": 0.2,
+        "category": "crypto"
+      },
+      {
+        "title": "Will the average Ornn B200 rental price in January 2027 be above $7.50?",
+        "volume_24h": 56946,
+        "yes_price": 0.57,
+        "category": "crypto"
+      },
+      {
+        "title": "Will the average Ornn B200 rental price in February 2027 be above $7.50?",
+        "volume_24h": 54172,
+        "yes_price": 0.54,
+        "category": "crypto"
+      },
+      {
+        "title": "Will the average Ornn B300 rental price in January 2027 be above $9.00?",
+        "volume_24h": 48371,
+        "yes_price": 0.81,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Bitcoin dip to $35,000 in January?",
+        "volume_24h": 48151,
+        "yes_price": 0.09,
         "category": "crypto"
       }
     ],
     "polymarket_summary": {
-      "outlook": "Mixed",
-      "summary": "Mixed: Sentiment favors strong near-term Bitcoin stability, with 98% predicting BTC above $48,000 and 76% expecting an upward move on January 1, though longer-term confidence drops to 23% for $50,000. Meanwhile, hardware rental markets show varied optimism, led by Ornn H100 at 72% for exceeding $2.50 in January 2027 and Ornn B300 at 61% for surpassing $9.00 in March 2027, contrasting with a low 17% probability of Satoshi moving Bitcoin by June 2027."
+      "outlook": "Bullish",
+      "summary": "Bullish: Crypto markets show strong confidence in hardware infrastructure, with high probabilities for Ornn B300 rental prices exceeding $9.00 in January (81%) and H100 rentals surpassing $2.50 (77%). Meanwhile, macro crash fears remain subdued, as a Bitcoin dip to $35,000 sits at just 9%. Sentiment regarding historical milestones is similarly skeptical, with Satoshi moving Bitcoin at 17% and CMI solving a Millennium Prize Problem at 9%."
     },
     "reddit": [],
     "reddit_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: The discussion data lacks specific subreddits, metrics, and token names, resulting in an inconclusive market overview. While general crypto chatter typically balances enthusiasm for upcoming network upgrades and institutional adoption against persistent regulatory fears and macroeconomic headwinds, the absence of concrete numerical data and community identifiers in this dataset prevents a definitive bullish or bearish classification."
+      "summary": "Mixed: The data provided contains no specific mentions of numbers, cryptocurrency names, or subreddit discussions, making it impossible to gauge a definitive market direction. While user sentiment typically fluctuates based on macroeconomic factors and token-specific updates, the absence of concrete metrics in this dataset leaves overall market momentum unclear."
     },
     "news_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: Market sentiment reflects conflicting forces. Bearish pressure stems from a melting bond market, Trump’s copper tariffs, potential Iran strikes, and hawkish FOMC minutes dragging down the Nasdaq. Conversely, bullish momentum is driven by Bitcoin jumping above $51,000 alongside strong performances from ZEC and DASH. Additional support comes from progress on the Waystone quantum upgrade, New York's GENIUS-compliant stablecoin regime, and a stabilizing outlook for financial advisors."
+      "summary": "Mixed: While Bitcoin jumped above $51,000 alongside rallies in ZEC and DASH, and developers moved toward a quantum upgrade consensus, broader macro and regulatory headwinds weigh heavily. Sentiment is pressured by potential Senate banking gatekeeping, a bond market meltdown on New Year's Eve amid Trump's copper tariffs and threatened Iran strikes, and urgent NSA warnings regarding post-quantum encryption vulnerabilities."
     },
     "fourchain": {
       "thread_count": 201,
-      "active_threads": 133,
+      "active_threads": 139,
       "mentions": {
-        "BTC": 38,
-        "XRP": 12,
+        "BTC": 34,
+        "XRP": 11,
         "ETH": 3
       },
-      "bullish_hits": 55,
-      "bearish_hits": 66,
-      "bullish_pct": 45,
+      "bullish_hits": 58,
+      "bearish_hits": 67,
+      "bullish_pct": 46,
       "top_coin": "BTC"
     },
     "cg_trending": [
       {
-        "symbol": "ETH",
-        "name": "Ethereum",
-        "rank": 2,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "rank": 39,
         "score": 0,
-        "change_24h": -1.67
+        "change_24h": 12.61
+      },
+      {
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "rank": 78,
+        "score": 1,
+        "change_24h": 41.12
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "rank": 54,
+        "score": 2,
+        "change_24h": 6.43
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "rank": 24,
+        "score": 3,
+        "change_24h": 6.97
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "score": 1,
-        "change_24h": -2.66
+        "score": 4,
+        "change_24h": 0.37
       },
       {
-        "symbol": "TURBO",
-        "name": "Turbo",
-        "rank": 438,
-        "score": 2,
-        "change_24h": -3.14
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "rank": 11,
+        "score": 5,
+        "change_24h": 5.05
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
         "rank": 10,
-        "score": 3,
-        "change_24h": -1.55
-      },
-      {
-        "symbol": "MAGMA",
-        "name": "Magma Finance",
-        "rank": 89,
-        "score": 4,
-        "change_24h": -41.82
-      },
-      {
-        "symbol": "APT",
-        "name": "Aptos",
-        "rank": 118,
-        "score": 5,
-        "change_24h": -3.14
-      },
-      {
-        "symbol": "SKYAI",
-        "name": "SkyAI",
-        "rank": 828,
         "score": 6,
-        "change_24h": -16.57
+        "change_24h": 2.59
       }
     ]
   },
@@ -470,13 +466,26 @@
         "color": "red"
       },
       {
+        "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "published": "Fri, 01 Jan 2027 17:22:10 GMT",
+        "assets": [
+          "GOOGL",
+          "META"
+        ],
+        "sentiment": "Bearish",
+        "score": -0.4,
+        "color": "red"
+      },
+      {
         "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
         "source": "CNBC",
         "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
         "published": "Fri, 01 Jan 2027 05:01:01 GMT",
         "assets": [],
         "sentiment": "Bearish",
-        "score": -0.6,
+        "score": -0.7,
         "color": "red"
       },
       {
@@ -486,7 +495,7 @@
         "published": "Fri, 01 Jan 2027 08:05:30 GMT",
         "assets": [],
         "sentiment": "Bearish",
-        "score": -0.4,
+        "score": -0.5,
         "color": "red"
       },
       {
@@ -496,7 +505,7 @@
         "published": "Thu, 31 Dec 2026 17:03:21 GMT",
         "assets": [],
         "sentiment": "Bearish",
-        "score": -0.6,
+        "score": -0.7,
         "color": "red"
       },
       {
@@ -506,8 +515,28 @@
         "published": "Thu, 31 Dec 2026 21:18:13 GMT",
         "assets": [],
         "sentiment": "Bullish",
-        "score": 0.5,
+        "score": 0.4,
         "color": "green"
+      },
+      {
+        "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+        "published": "Thu, 31 Dec 2026 06:00:01 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -0.6,
+        "color": "red"
+      },
+      {
+        "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+        "published": "Wed, 30 Dec 2026 04:51:27 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -0.8,
+        "color": "red"
       },
       {
         "title": "Energy investing outlook for 2027: Four themes to watch",
@@ -526,84 +555,54 @@
         "published": "Thu, 31 Dec 2026 17:45:33 GMT",
         "assets": [],
         "sentiment": "Bearish",
+        "score": -0.9,
+        "color": "red"
+      },
+      {
+        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "published": "Fri, 01 Jan 2027 17:45:00 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
         "score": -0.8,
         "color": "red"
       },
       {
-        "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-        "published": "Thu, 31 Dec 2026 20:07:56 GMT",
+        "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+        "published": "Fri, 01 Jan 2027 17:22:00 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+        "published": "Fri, 01 Jan 2027 17:15:00 GMT",
         "assets": [],
         "sentiment": "Bullish",
-        "score": 0.7,
+        "score": 0.8,
         "color": "green"
-      },
-      {
-        "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-        "published": "Thu, 31 Dec 2026 06:00:01 GMT",
-        "assets": [],
-        "sentiment": "Bearish",
-        "score": -0.5,
-        "color": "red"
-      },
-      {
-        "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-        "published": "Wed, 30 Dec 2026 04:51:27 GMT",
-        "assets": [],
-        "sentiment": "Bearish",
-        "score": -0.8,
-        "color": "red"
-      },
-      {
-        "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 23:45:00 GMT",
-        "assets": [],
-        "sentiment": "Bearish",
-        "score": -0.4,
-        "color": "red"
       },
       {
         "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
         "source": "MarketWatch",
         "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 23:31:00 GMT",
+        "published": "Fri, 01 Jan 2027 17:00:00 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+        "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 23:15:00 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 23:07:00 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 20:59:00 GMT",
+        "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+        "published": "Fri, 01 Jan 2027 16:01:00 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -611,72 +610,72 @@
       }
     ],
     "news_sentiment": {
-      "score": -0.247,
-      "label": "Neutral",
-      "color": "yellow"
+      "score": -0.333,
+      "label": "Bearish",
+      "color": "red"
     },
     "polymarket": [
       {
-        "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-        "volume_24h": 787458,
-        "yes_price": 0.92,
+        "title": "Israel x Iran ceasefire continues through January 2, 2027?",
+        "volume_24h": 1059350,
+        "yes_price": 0.59,
         "category": "finance"
       },
       {
         "title": "Israel x Iran ceasefire continues through January 1, 2027?",
-        "volume_24h": 443036,
-        "yes_price": 0.92,
-        "category": "finance"
-      },
-      {
-        "title": "Israel x Iran ceasefire continues through January 2, 2027?",
-        "volume_24h": 377049,
-        "yes_price": 0.82,
+        "volume_24h": 943423,
+        "yes_price": 0.91,
         "category": "finance"
       },
       {
         "title": "Will China invade Taiwan by December 31, 2027?",
-        "volume_24h": 360689,
-        "yes_price": 0.1,
+        "volume_24h": 455653,
+        "yes_price": 0.09,
+        "category": "finance"
+      },
+      {
+        "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+        "volume_24h": 381467,
+        "yes_price": 0.92,
         "category": "finance"
       },
       {
         "title": "Israel x Iran ceasefire continues through January 3, 2027?",
-        "volume_24h": 215977,
-        "yes_price": 0.8,
+        "volume_24h": 370607,
+        "yes_price": 0.57,
         "category": "finance"
       },
       {
-        "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-        "volume_24h": 191973,
-        "yes_price": 0.07,
+        "title": "Will JD Vance win the 2028 US Presidential Election?",
+        "volume_24h": 287863,
+        "yes_price": 0.11,
         "category": "finance"
       },
       {
-        "title": "Russia military action against an EU country by December 31, 2027?",
-        "volume_24h": 110886,
-        "yes_price": 0.33,
+        "title": "Iran leadership change by January 31, 2027?",
+        "volume_24h": 207339,
+        "yes_price": 0.09,
         "category": "finance"
       },
       {
-        "title": "Israel x Iran ceasefire continues through January 4, 2027?",
-        "volume_24h": 106290,
-        "yes_price": 0.74,
+        "title": "US x Iran effective ceasefire continues through January 2, 2027?",
+        "volume_24h": 203635,
+        "yes_price": 0.59,
         "category": "finance"
       }
     ],
     "polymarket_summary": {
-      "outlook": "Bullish",
-      "summary": "Bullish: Markets price in a stable geopolitical outlook with an 82% to 92% probability of the Israel-Iran ceasefire holding through early January 2027 and a low 10% chance of a China-Taiwan invasion. Meanwhile, investors overwhelmingly anticipate a 25 bps Federal Reserve interest rate hike at 92%, signaling confidence in macroeconomic tightening despite lingering tail risks of Russian EU aggression priced at 33%."
+      "outlook": "Mixed",
+      "summary": "Mixed: 0 bullish vs 0 bearish signals detected across finance prediction markets data."
     },
     "reddit": [],
     "reddit_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: Despite no specific stock names or numbers provided in the current discussion data, sentiment remains divided. Optimists highlight resilient consumer spending and potential interest rate cuts, while pessimists point to slowing economic growth, persistent inflation, and uncertain sector earnings. Without concrete volume metrics or ticker mentions, traders are adopting a cautious, wait-and-see approach ahead of upcoming macroeconomic reports."
+      "summary": "Mixed: 0 bullish vs 0 bearish signals detected across stock Reddit discussion data."
     },
     "news_summary": {
-      "outlook": "Bearish",
-      "summary": "Bearish: Markets face mounting geopolitical and inflationary pressures, driven by Trump’s 35% Canada auto tariffs, potential Iran strikes—which pushed oil prices to their biggest annual gain in 5 years—and Houthi Red Sea mine deployments. Additional headwinds include 2027 forecasts for El Niño-driven food and shipping inflation, prolonged Middle East conflict, and China's Taiwan drills. Sentiment is only slightly offset by the FAA's AI stake deal with Air Space Intelligence."
+      "outlook": "Bullish",
+      "summary": "Bullish: 3 bullish vs 1 bearish signals detected across stock/finance news data."
     }
   },
   "portfolio": [
@@ -691,7 +690,7 @@
       "high_3m": 45.74,
       "low_3m": 44.54,
       "week52_high": 48.51,
-      "week52_low": 44.5351,
+      "week52_low": 44.53,
       "rsi": 36.6,
       "div_yield": 7.62,
       "last_div": null,
