@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T23:59:55Z",
+  "updated_at": "2027-01-02T05:53:57Z",
   "crypto": {
     "fear_greed": {
-      "value": 19,
+      "value": 12,
       "label": "Extreme Fear",
       "previous_value": 19,
       "previous_label": "Extreme Fear"
@@ -11,78 +11,90 @@
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price_usd": 47386,
-        "change_24h": -3.96,
-        "market_cap": 953610723883,
-        "volume_24h": 18687677655
+        "price_usd": 46808,
+        "change_24h": -4.7,
+        "market_cap": 941746247354,
+        "volume_24h": 20874358502
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price_usd": 1549.79,
-        "change_24h": -2.99,
-        "market_cap": 189624888330,
-        "volume_24h": 6384585952
+        "price_usd": 1523.23,
+        "change_24h": -4.39,
+        "market_cap": 186358689129,
+        "volume_24h": 7422263687
       },
       {
         "symbol": "BNB",
         "name": "BNB",
-        "price_usd": 449.89,
-        "change_24h": -2.87,
-        "market_cap": 59163875469,
-        "volume_24h": 441978611
+        "price_usd": 445.25,
+        "change_24h": -3.6,
+        "market_cap": 58548641759,
+        "volume_24h": 485401638
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price_usd": 0.730217,
-        "change_24h": -1.22,
-        "market_cap": 46548845091,
-        "volume_24h": 768421755
+        "price_usd": 0.717467,
+        "change_24h": -3.01,
+        "market_cap": 45727444944,
+        "volume_24h": 946545266
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price_usd": 58.62,
-        "change_24h": -1.9,
-        "market_cap": 34998181036,
-        "volume_24h": 1623434125
+        "price_usd": 57.29,
+        "change_24h": -4.31,
+        "market_cap": 34202013638,
+        "volume_24h": 1910866056
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price_usd": 0.04401626,
-        "change_24h": -4.56,
-        "market_cap": 6919556972,
-        "volume_24h": 312070988
+        "price_usd": 0.04366985,
+        "change_24h": -5.15,
+        "market_cap": 6864460066,
+        "volume_24h": 375880984
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price_usd": 7.22,
-        "change_24h": -2.57,
-        "market_cap": 5614117553,
-        "volume_24h": 170460257
+        "price_usd": 7.08,
+        "change_24h": -4.16,
+        "market_cap": 5510983209,
+        "volume_24h": 187020008
       },
       {
         "symbol": "ADA",
         "name": "Cardano",
-        "price_usd": 0.122547,
-        "change_24h": -1.75,
-        "market_cap": 4611119435,
-        "volume_24h": 299248229
+        "price_usd": 0.118835,
+        "change_24h": -4.23,
+        "market_cap": 4470652096,
+        "volume_24h": 312080803
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
-        "price_usd": 5.41,
-        "change_24h": -1.75,
-        "market_cap": 2421213948,
-        "volume_24h": 115248634
+        "price_usd": 5.3,
+        "change_24h": -3.45,
+        "market_cap": 2372103023,
+        "volume_24h": 139028092
       }
     ],
     "top_mentioned": [],
     "news": [
+      {
+        "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+        "published": "Sat, 02 Jan 2027 02:25:08 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
       {
         "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
         "source": "CoinDesk",
@@ -181,16 +193,6 @@
         "color": "red"
       },
       {
-        "title": "New York says new stablecoin regime meets GENIUS Act standards",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
-        "published": "Wed, 30 Dec 2026 16:47:55 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
         "title": "Where crypto’s biggest predictions went wrong in 2026",
         "source": "Cointelegraph",
         "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -248,57 +250,57 @@
       }
     ],
     "news_sentiment": {
-      "score": -0.2,
+      "score": -0.267,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
         "title": "Will CMI declare a Millennium Prize Problem solved by December 31, 2027?",
-        "volume_24h": 334250,
-        "yes_price": 0.1,
-        "category": "crypto"
-      },
-      {
-        "title": "Will Bitcoin dip to $47,000 on January 1?",
-        "volume_24h": 107265,
-        "yes_price": 0.52,
+        "volume_24h": 345259,
+        "yes_price": 0.09,
         "category": "crypto"
       },
       {
         "title": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
-        "volume_24h": 101193,
-        "yes_price": 0.77,
-        "category": "crypto"
-      },
-      {
-        "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
-        "volume_24h": 89014,
-        "yes_price": 0.17,
+        "volume_24h": 112582,
+        "yes_price": 0.76,
         "category": "crypto"
       },
       {
         "title": "Will the price of Bitcoin be above $46,000 on January 2?",
-        "volume_24h": 76344,
-        "yes_price": 0.84,
+        "volume_24h": 112478,
+        "yes_price": 0.79,
         "category": "crypto"
       },
       {
-        "title": "Will Bitcoin dip to $40,000 in January?",
-        "volume_24h": 75674,
-        "yes_price": 0.34,
+        "title": "Will the price of Bitcoin be above $48,000 on January 2?",
+        "volume_24h": 96518,
+        "yes_price": 0.11,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
+        "volume_24h": 95874,
+        "yes_price": 0.17,
         "category": "crypto"
       },
       {
         "title": "Will Bitcoin dip to $35,000 in January?",
-        "volume_24h": 67326,
+        "volume_24h": 89395,
         "yes_price": 0.14,
         "category": "crypto"
       },
       {
-        "title": "Will the average Ornn B300 rental price in January 2027 be above $9.00?",
-        "volume_24h": 65139,
-        "yes_price": 0.79,
+        "title": "Will Bitcoin dip to $40,000 in January?",
+        "volume_24h": 84313,
+        "yes_price": 0.38,
+        "category": "crypto"
+      },
+      {
+        "title": "Will Bitcoin dip to $44,000 December 28-January 3?",
+        "volume_24h": 84023,
+        "yes_price": 0.21,
         "category": "crypto"
       }
     ],
@@ -313,70 +315,70 @@
     },
     "news_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: 2 bullish vs 2 bearish signals detected across crypto news data."
+      "summary": "Mixed: 2 bullish vs 3 bearish signals detected across crypto news data."
     },
     "fourchain": {
       "thread_count": 201,
-      "active_threads": 143,
+      "active_threads": 145,
       "mentions": {
-        "BTC": 19,
-        "XRP": 12,
-        "ETH": 3
+        "BTC": 21,
+        "XRP": 11,
+        "ETH": 2
       },
-      "bullish_hits": 57,
-      "bearish_hits": 60,
-      "bullish_pct": 49,
+      "bullish_hits": 55,
+      "bearish_hits": 59,
+      "bullish_pct": 48,
       "top_coin": "BTC"
     },
     "cg_trending": [
       {
-        "symbol": "TRUMP",
-        "name": "Official Trump",
-        "rank": 124,
-        "score": 0,
-        "change_24h": -3.79
-      },
-      {
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
+        "score": 0,
+        "change_24h": -4.49
+      },
+      {
+        "symbol": "SKYAI",
+        "name": "SkyAI",
+        "rank": 718,
         "score": 1,
-        "change_24h": -4.07
+        "change_24h": 18.76
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "rank": 42,
+        "symbol": "AVNT",
+        "name": "Veranta",
+        "rank": 703,
         "score": 2,
-        "change_24h": 4.95
+        "change_24h": 14.33
       },
       {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "rank": 11,
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "rank": 79,
         "score": 3,
-        "change_24h": 0.0
+        "change_24h": 20.49
       },
       {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "rank": 45,
+        "symbol": "PI",
+        "name": "Pi Network",
+        "rank": 76,
         "score": 4,
-        "change_24h": -6.87
-      },
-      {
-        "symbol": "QNT",
-        "name": "Quant",
-        "rank": 43,
-        "score": 5,
-        "change_24h": 4.8
+        "change_24h": 0.7
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "rank": 84,
+        "rank": 82,
+        "score": 5,
+        "change_24h": -1.88
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "rank": 56,
         "score": 6,
-        "change_24h": -5.27
+        "change_24h": -2.46
       }
     ]
   },
@@ -402,11 +404,6 @@
       "color": "red"
     },
     "prices": [
-      {
-        "symbol": "NVDA",
-        "price_usd": 134.85,
-        "change_24h": -1.33
-      },
       {
         "symbol": "TSLA",
         "price_usd": 389.99,
@@ -459,7 +456,7 @@
         "title": "Trump says the U.S. has launched airstrikes against Iran",
         "source": "CNBC",
         "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-        "published": "Fri, 01 Jan 2027 23:57:34 GMT",
+        "published": "Sat, 02 Jan 2027 01:47:44 GMT",
         "assets": [],
         "sentiment": "Bullish",
         "score": 1.0,
@@ -559,6 +556,16 @@
         "color": "green"
       },
       {
+        "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+        "published": "Sat, 02 Jan 2027 02:26:00 GMT",
+        "assets": [],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
+      {
         "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
         "source": "MarketWatch",
         "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
@@ -597,69 +604,59 @@
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
-      },
-      {
-        "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-        "published": "Fri, 01 Jan 2027 17:22:00 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": 0.167,
+      "score": 0.233,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
-        "title": "Israel x Iran ceasefire continues through January 1, 2027?",
-        "volume_24h": 5480524,
-        "yes_price": 0.96,
-        "category": "finance"
-      },
-      {
         "title": "Iran leadership change by January 31, 2027?",
-        "volume_24h": 987486,
-        "yes_price": 0.6,
+        "volume_24h": 1674798,
+        "yes_price": 0.74,
         "category": "finance"
       },
       {
         "title": "Will China invade Taiwan by December 31, 2027?",
-        "volume_24h": 974023,
+        "volume_24h": 1064876,
         "yes_price": 0.09,
         "category": "finance"
       },
       {
         "title": "Will the Iranian regime fall by March 31, 2027?",
-        "volume_24h": 373595,
-        "yes_price": 0.08,
+        "volume_24h": 569839,
+        "yes_price": 0.06,
         "category": "finance"
       },
       {
         "title": "Iran leadership change by December 31, 2027?",
-        "volume_24h": 329877,
-        "yes_price": 0.72,
-        "category": "finance"
-      },
-      {
-        "title": "Will JD Vance win the 2028 US Presidential Election?",
-        "volume_24h": 298787,
-        "yes_price": 0.11,
+        "volume_24h": 497134,
+        "yes_price": 0.89,
         "category": "finance"
       },
       {
         "title": "Iran leadership change by June 30, 2027?",
-        "volume_24h": 296739,
-        "yes_price": 0.68,
+        "volume_24h": 383113,
+        "yes_price": 0.81,
+        "category": "finance"
+      },
+      {
+        "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+        "volume_24h": 319763,
+        "yes_price": 0.09,
+        "category": "finance"
+      },
+      {
+        "title": "Will JD Vance win the 2028 US Presidential Election?",
+        "volume_24h": 303986,
+        "yes_price": 0.1,
         "category": "finance"
       },
       {
         "title": "Will the Iranian regime fall before 2028?",
-        "volume_24h": 278180,
+        "volume_24h": 297399,
         "yes_price": 0.23,
         "category": "finance"
       }
